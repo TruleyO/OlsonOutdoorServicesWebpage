@@ -2,7 +2,14 @@
 /* =========================================================
    OLSON OUTDOOR SERVICES LLC
    AUTOMATIC RECURRING HOLIDAY SYSTEM
+
    Shared JavaScript — holidays.js
+   VERSION 2.0 — ENHANCED CHRISTMAS
+
+   All 11 approved holidays retained.
+   Minnesota time zone.
+   Automatic annual scheduling.
+   Enhanced Christmas artwork and homepage snowfall.
 ========================================================= */
 
 (function () {
@@ -12,9 +19,9 @@
   const TIME_ZONE = "America/Chicago";
   const DAY = 86400000;
 
-  /* =====================================
+  /* =====================================================
      APPROVED HOLIDAY GREETINGS
-  ===================================== */
+  ===================================================== */
 
   const holidays = {
 
@@ -122,9 +129,9 @@
 
   };
 
-  /* =====================================
+  /* =====================================================
      MINNESOTA DATE
-  ===================================== */
+  ===================================================== */
 
   function getMinnesotaDate() {
 
@@ -165,9 +172,9 @@
 
   }
 
-  /* =====================================
+  /* =====================================================
      DATE CALCULATION UTILITIES
-  ===================================== */
+  ===================================================== */
 
   function dateValue(year, month, day) {
     return Date.UTC(year, month - 1, day);
@@ -206,10 +213,10 @@
 
   }
 
-  /* =====================================
+  /* =====================================================
      AUTOMATIC EASTER CALCULATION
      Gregorian Easter Sunday
-  ===================================== */
+  ===================================================== */
 
   function getEaster(year) {
 
@@ -236,10 +243,10 @@
 
   }
 
-  /* =====================================
+  /* =====================================================
      AUTOMATIC HOLIDAY SCHEDULE
      All date ranges are inclusive.
-  ===================================== */
+  ===================================================== */
 
   function getActiveHoliday() {
 
@@ -341,15 +348,13 @@
       return "thanksgiving";
     }
 
-    /* NO ACTIVE HOLIDAY */
-
     return null;
 
   }
 
-  /* =====================================
+  /* =====================================================
      BUILT-IN AMERICAN FLAG GRAPHIC
-  ===================================== */
+  ===================================================== */
 
   function americanFlag() {
 
@@ -394,9 +399,9 @@
 
   }
 
-  /* =====================================
-     BUILT-IN HOLIDAY GRAPHICS
-  ===================================== */
+  /* =====================================================
+     ORIGINAL HOLIDAY GRAPHICS
+  ===================================================== */
 
   const graphics = {
 
@@ -488,9 +493,9 @@
 
   }
 
-  /* =====================================
-     CREATE STATIC DECORATIONS
-  ===================================== */
+  /* =====================================================
+     ORIGINAL STATIC HOLIDAY DECORATIONS
+  ===================================================== */
 
   function createDecorations(config, accentOnly) {
 
@@ -557,9 +562,9 @@
 
   }
 
-  /* =====================================
-     CREATE ANIMATED HOLIDAY PARTICLES
-  ===================================== */
+  /* =====================================================
+     ORIGINAL HOLIDAY PARTICLE ANIMATIONS
+  ===================================================== */
 
   function createParticles(config) {
 
@@ -623,36 +628,1214 @@
 
   }
 
-  /* =====================================
+  /* =====================================================
+     ENHANCED CHRISTMAS SYSTEM
+
+     Approved design:
+     - Balanced, elegant and festive
+     - Naturally draped evergreen garland
+     - Warm white and gold Christmas lights
+     - Occasional red and green lights
+     - Balanced red and gold ornaments
+     - Natural evergreen tree groupings
+     - Moderate full-homepage snowfall
+  ===================================================== */
+
+  /* CREATE REPEATABLE NATURAL ARTWORK */
+
+  function seededRandom(seed) {
+
+    let state = seed >>> 0;
+
+    return function () {
+
+      state = (
+        Math.imul(1664525, state) +
+        1013904223
+      ) >>> 0;
+
+      return state / 4294967296;
+
+    };
+
+  }
+
+  function rounded(value) {
+    return Number(value.toFixed(2));
+  }
+
+  /* =====================================================
+     CHRISTMAS LIGHTS
+
+     Most remain illuminated.
+     Selected lights twinkle independently.
+  ===================================================== */
+
+  function christmasLight(x, y, size, index, random) {
+
+    const colors = [
+      "#FFF4D0",
+      "#FFE5A2",
+      "#F3C56B",
+      "#FFF0BF",
+      "#D95D59",
+      "#FFF4D0",
+      "#FFE5A2",
+      "#8ED3A4",
+      "#FFF0BF"
+    ];
+
+    const color = colors[index % colors.length];
+
+    const twinkle =
+      index % 4 === 0 ||
+      index % 9 === 0;
+
+    const className = twinkle
+      ? "oos-christmas-bulb oos-christmas-twinkle"
+      : "oos-christmas-bulb";
+
+    const duration =
+      rounded(3.8 + random() * 4);
+
+    const delay =
+      rounded(-random() * 7);
+
+    return `
+      <g
+        class="${className}"
+        style="--light-duration:${duration}s;
+               --light-delay:${delay}s">
+
+        <circle
+          cx="${rounded(x)}"
+          cy="${rounded(y)}"
+          r="${rounded(size * 3.8)}"
+          fill="${color}"
+          opacity=".08"/>
+
+        <circle
+          cx="${rounded(x)}"
+          cy="${rounded(y)}"
+          r="${rounded(size * 2.3)}"
+          fill="${color}"
+          opacity=".16"/>
+
+        <circle
+          cx="${rounded(x)}"
+          cy="${rounded(y)}"
+          r="${rounded(size * 1.35)}"
+          fill="${color}"
+          opacity=".4"/>
+
+        <circle
+          cx="${rounded(x)}"
+          cy="${rounded(y)}"
+          r="${rounded(size)}"
+          fill="${color}"/>
+
+        <circle
+          cx="${rounded(x - size * .2)}"
+          cy="${rounded(y - size * .2)}"
+          r="${rounded(size * .35)}"
+          fill="#FFFFFF"
+          opacity=".85"/>
+
+      </g>
+    `;
+
+  }
+
+  /* =====================================================
+     DETAILED EVERGREEN SPRIGS
+  ===================================================== */
+
+  function evergreenSprig(length, random) {
+
+    let artwork = "";
+
+    const greens = [
+      "#173D2C",
+      "#254C35",
+      "#315C40",
+      "#3D6C48",
+      "#517D51",
+      "#70966B",
+      "#284D38"
+    ];
+
+    artwork += `
+      <path
+        d="M0 0 Q${length * .48} -3 ${length} 2"
+        stroke="#594F36"
+        stroke-width="1.8"
+        fill="none"
+        stroke-linecap="round"/>
+    `;
+
+    for (let i = 0; i < 15; i++) {
+
+      const t = (i + 1) / 16;
+
+      const x = length * t;
+
+      const needle =
+        (5 + random() * 10) *
+        (1 - t * .5);
+
+      const sweep =
+        5 + random() * 8;
+
+      const colorA =
+        greens[Math.floor(random() * greens.length)];
+
+      const colorB =
+        greens[Math.floor(random() * greens.length)];
+
+      artwork += `
+        <path
+          d="M${rounded(x)} 0
+             Q${rounded(x + sweep * .4)}
+              ${rounded(-needle * .6)}
+              ${rounded(x + sweep)}
+              ${rounded(-needle)}"
+          stroke="${colorA}"
+          stroke-width="${rounded(1 + random() * .65)}"
+          stroke-linecap="round"
+          fill="none"/>
+
+        <path
+          d="M${rounded(x)} 1
+             Q${rounded(x + sweep * .3)}
+              ${rounded(needle * .6)}
+              ${rounded(x + sweep * .85)}
+              ${rounded(needle)}"
+          stroke="${colorB}"
+          stroke-width="${rounded(1 + random() * .65)}"
+          stroke-linecap="round"
+          fill="none"/>
+      `;
+
+    }
+
+    return artwork;
+
+  }
+
+  /* =====================================================
+     RED AND GOLD CHRISTMAS ORNAMENTS
+  ===================================================== */
+
+  function christmasOrnament(
+    x,
+    y,
+    size,
+    color,
+    gradientId,
+    hangerTop
+  ) {
+
+    const highlight =
+      color === "red" ? "#FFD1B5" : "#FFF5CE";
+
+    return `
+      <g>
+
+        <path
+          d="M${x} ${hangerTop}
+             V${y - size - 5}"
+          stroke="#DCC58A"
+          stroke-width=".8"
+          fill="none"
+          opacity=".85"/>
+
+        <rect
+          x="${x - size * .28}"
+          y="${y - size - 5}"
+          width="${size * .56}"
+          height="5"
+          rx="1.2"
+          fill="#D8BC79"/>
+
+        <circle
+          cx="${x}"
+          cy="${y}"
+          r="${size}"
+          fill="url(#${gradientId})"
+          stroke="#D1B77A"
+          stroke-width=".45"/>
+
+        <ellipse
+          cx="${x - size * .34}"
+          cy="${y - size * .37}"
+          rx="${size * .17}"
+          ry="${size * .34}"
+          fill="${highlight}"
+          opacity=".5"
+          transform="rotate(28 ${x} ${y})"/>
+
+        <path
+          d="M${x - size * .77} ${y + size * .18}
+             Q${x} ${y + size * .57}
+              ${x + size * .77} ${y + size * .18}"
+          stroke="#F3D398"
+          stroke-width=".7"
+          fill="none"
+          opacity=".65"/>
+
+      </g>
+    `;
+
+  }
+
+  /* =====================================================
+     FULL-WIDTH DRAPED EVERGREEN GARLAND
+  ===================================================== */
+
+  function createChristmasGarland() {
+
+    const container = document.createElement("div");
+
+    container.className = "oos-christmas-garland";
+
+    container.setAttribute("aria-hidden", "true");
+
+    const random = seededRandom(120626);
+
+    const width = 1200;
+
+    function garlandY(x) {
+
+      return (
+        6 +
+        Math.pow(
+          Math.sin((x / width) * Math.PI * 3),
+          2
+        ) * 25
+      );
+
+    }
+
+    let svg = `
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 1200 100"
+        preserveAspectRatio="none"
+        aria-hidden="true"
+        focusable="false">
+
+        <defs>
+
+          <radialGradient
+            id="oosGarlandRed"
+            cx="32%" cy="25%" r="80%">
+
+            <stop offset="0%" stop-color="#E68A78"/>
+            <stop offset="40%" stop-color="#B74542"/>
+            <stop offset="100%" stop-color="#69252C"/>
+
+          </radialGradient>
+
+          <radialGradient
+            id="oosGarlandGold"
+            cx="30%" cy="25%" r="85%">
+
+            <stop offset="0%" stop-color="#FFF0BA"/>
+            <stop offset="45%" stop-color="#D3AA58"/>
+            <stop offset="100%" stop-color="#8D682F"/>
+
+          </radialGradient>
+
+        </defs>
+    `;
+
+    /* DARK EVERGREEN FOUNDATION */
+
+    let foundation = "M0 " + garlandY(0);
+
+    for (let x = 0; x <= width; x += 6) {
+
+      foundation +=
+        " L" + x + " " + rounded(garlandY(x));
+
+    }
+
+    svg += `
+      <path
+        d="${foundation}"
+        stroke="#193B2B"
+        stroke-width="22"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        fill="none"/>
+
+      <path
+        d="${foundation}"
+        stroke="#38573A"
+        stroke-width="9"
+        stroke-linecap="round"
+        fill="none"/>
+    `;
+
+    /* LAYERED EVERGREEN FOLIAGE */
+
+    for (let x = -12; x <= width + 12; x += 9) {
+
+      const y = garlandY(x);
+
+      const length = 20 + random() * 18;
+
+      const angleA = 12 + random() * 42;
+      const angleB = 140 + random() * 32;
+
+      svg += `
+        <g transform="translate(
+          ${rounded(x)}
+          ${rounded(y)}
+        ) rotate(${rounded(angleA)})">
+
+          ${evergreenSprig(length, random)}
+
+        </g>
+
+        <g transform="translate(
+          ${rounded(x)}
+          ${rounded(y - 3)}
+        ) rotate(${rounded(angleB)})">
+
+          ${evergreenSprig(length * .85, random)}
+
+        </g>
+      `;
+
+    }
+
+    /* ADD SELECTED SNOW-DUSTED BRANCHES */
+
+    for (let x = 10; x < width; x += 37) {
+
+      if (random() > .65) {
+
+        const y = garlandY(x) - 4;
+
+        svg += `
+          <path
+            d="M${x - 7} ${rounded(y)}
+               Q${x} ${rounded(y - 5)}
+                ${x + 10} ${rounded(y - 1)}"
+            stroke="#DDE8E6"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            fill="none"
+            opacity=".42"/>
+        `;
+
+      }
+
+    }
+
+    /* CHRISTMAS LIGHT STRING */
+
+    svg += `
+      <path
+        d="${foundation}"
+        stroke="#8D7947"
+        stroke-width=".9"
+        fill="none"
+        opacity=".65"/>
+    `;
+
+    let lightIndex = 0;
+
+    for (let x = 8; x <= width; x += 18) {
+
+      const y =
+        garlandY(x) +
+        (random() * 12 - 1);
+
+      svg += christmasLight(
+        x,
+        y,
+        1.8 + random() * .65,
+        lightIndex,
+        random
+      );
+
+      lightIndex++;
+
+    }
+
+    /* BALANCED RED AND GOLD HANGING ORNAMENTS */
+
+    const ornaments = [
+      [65,  "red",  10],
+      [145, "gold", 8],
+      [260, "red",  9],
+      [345, "gold", 10],
+      [455, "red",  8],
+      [550, "gold", 10],
+      [650, "red",  10],
+      [745, "gold", 8],
+      [855, "red",  10],
+      [940, "gold", 9],
+      [1055, "red", 8],
+      [1135, "gold", 10]
+    ];
+
+    ornaments.forEach(function (item) {
+
+      const x = item[0];
+      const color = item[1];
+      const size = item[2];
+
+      const startY = garlandY(x) + 3;
+
+      const y =
+        Math.min(
+          79,
+          startY + 19 + random() * 8
+        );
+
+      svg += christmasOrnament(
+        x,
+        rounded(y),
+        size,
+        color,
+        color === "red"
+          ? "oosGarlandRed"
+          : "oosGarlandGold",
+        rounded(startY)
+      );
+
+    });
+
+    svg += "</svg>";
+
+    container.innerHTML = svg;
+
+    return container;
+
+  }
+
+  /* =====================================================
+     CHRISTMAS TREE STAR
+  ===================================================== */
+
+  function christmasStar(x, y, radius) {
+
+    let points = "";
+
+    for (let i = 0; i < 10; i++) {
+
+      const angle =
+        -Math.PI / 2 + i * Math.PI / 5;
+
+      const r =
+        i % 2 === 0 ? radius : radius * .43;
+
+      points +=
+        rounded(x + Math.cos(angle) * r) +
+        "," +
+        rounded(y + Math.sin(angle) * r) +
+        " ";
+
+    }
+
+    return `
+      <g class="oos-christmas-tree-star">
+
+        <circle
+          cx="${x}"
+          cy="${y}"
+          r="${radius * 2}"
+          fill="#E8C475"
+          opacity=".08"/>
+
+        <polygon
+          points="${points}"
+          fill="#F4D48A"
+          stroke="#FFF0BF"
+          stroke-width=".5"/>
+
+      </g>
+    `;
+
+  }
+
+  /* =====================================================
+     DETAILED EVERGREEN TREE ARTWORK
+  ===================================================== */
+
+  function evergreenTree(
+    x,
+    baseline,
+    height,
+    decorated,
+    snowCovered,
+    seed
+  ) {
+
+    const random = seededRandom(seed);
+
+    const halfWidth = height * .32;
+
+    const top = baseline - height;
+
+    let tree = `
+      <g>
+
+        <ellipse
+          cx="${x}"
+          cy="${baseline + 1}"
+          rx="${halfWidth * .82}"
+          ry="7"
+          fill="#071A2D"
+          opacity=".35"/>
+
+        <rect
+          x="${x - height * .021}"
+          y="${baseline - height * .13}"
+          width="${height * .042}"
+          height="${height * .16}"
+          fill="#71523D"/>
+    `;
+
+    const layers = 20;
+
+    /* BUILD NATURAL, OVERLAPPING TREE BRANCHES */
+
+    for (let row = layers - 1; row >= 0; row--) {
+
+      const t = (row + 1) / layers;
+
+      const y = top + height * t * .91;
+
+      const spread =
+        halfWidth *
+        Math.pow(t, .87) *
+        (.86 + random() * .14);
+
+      const tierHeight =
+        height * (.12 + random() * .035);
+
+      const dark =
+        row % 2 === 0
+          ? "#214B38"
+          : "#2C5940";
+
+      tree += `
+        <path
+          d="M${rounded(x)}
+              ${rounded(y - tierHeight)}
+
+             Q${rounded(x - spread * .42)}
+              ${rounded(y - tierHeight * .25)}
+              ${rounded(x - spread)}
+              ${rounded(y + tierHeight * .45)}
+
+             Q${rounded(x - spread * .58)}
+              ${rounded(y + tierHeight * .25)}
+              ${rounded(x - spread * .32)}
+              ${rounded(y + tierHeight * .5)}
+
+             Q${rounded(x)}
+              ${rounded(y + tierHeight * .68)}
+              ${rounded(x + spread * .32)}
+              ${rounded(y + tierHeight * .5)}
+
+             Q${rounded(x + spread * .58)}
+              ${rounded(y + tierHeight * .25)}
+              ${rounded(x + spread)}
+              ${rounded(y + tierHeight * .45)}
+
+             Q${rounded(x + spread * .42)}
+              ${rounded(y - tierHeight * .25)}
+              ${rounded(x)}
+              ${rounded(y - tierHeight)} Z"
+
+          fill="${dark}"/>
+      `;
+
+      /* INDIVIDUAL NEEDLE AND BRANCH TEXTURES */
+
+      for (let branch = 0; branch < 12; branch++) {
+
+        const direction =
+          branch % 2 === 0 ? -1 : 1;
+
+        const position =
+          random() * .72 + .15;
+
+        const startX =
+          x + direction * spread * position * .4;
+
+        const startY =
+          y - tierHeight * random() * .45;
+
+        const endX =
+          x + direction * spread * position;
+
+        const endY =
+          y + tierHeight * (.13 + random() * .3);
+
+        const branchColor = [
+          "#315D43",
+          "#4C7550",
+          "#638760",
+          "#7B9870",
+          "#244C39"
+        ][Math.floor(random() * 5)];
+
+        tree += `
+          <path
+            d="M${rounded(startX)} ${rounded(startY)}
+               Q${rounded((startX + endX) / 2)}
+                ${rounded(startY + tierHeight * .24)}
+                ${rounded(endX)}
+                ${rounded(endY)}"
+
+            stroke="${branchColor}"
+            stroke-width="${rounded(1 + random())}"
+            stroke-linecap="round"
+            fill="none"/>
+        `;
+
+        /* SMALL EVERGREEN NEEDLES */
+
+        for (let n = 0; n < 4; n++) {
+
+          const f = (n + 1) / 5;
+
+          const nx =
+            startX + (endX - startX) * f;
+
+          const ny =
+            startY + (endY - startY) * f;
+
+          const needle =
+            Math.max(
+              2,
+              height * .025 * (1 - f * .5)
+            );
+
+          tree += `
+            <path
+              d="M${rounded(nx)} ${rounded(ny)}
+                 l${rounded(direction * needle)}
+                  ${rounded(-needle * .45)}
+
+                 M${rounded(nx)} ${rounded(ny)}
+                 l${rounded(direction * needle)}
+                  ${rounded(needle * .65)}"
+
+              stroke="${branchColor}"
+              stroke-width=".8"
+              stroke-linecap="round"
+              fill="none"/>
+          `;
+
+        }
+
+      }
+
+      /* LIGHT SNOW RESTING ON SELECTED BRANCHES */
+
+      if (snowCovered && row % 3 === 0) {
+
+        const snowWidth =
+          spread * (.58 + random() * .15);
+
+        tree += `
+          <path
+            d="M${rounded(x - snowWidth)}
+                ${rounded(y + tierHeight * .08)}
+
+               Q${rounded(x - snowWidth * .3)}
+                ${rounded(y - tierHeight * .12)}
+                ${rounded(x)}
+                ${rounded(y + tierHeight * .03)}
+
+               Q${rounded(x + snowWidth * .3)}
+                ${rounded(y - tierHeight * .12)}
+                ${rounded(x + snowWidth)}
+                ${rounded(y + tierHeight * .08)}"
+
+            stroke="#DAE7E8"
+            stroke-width="${rounded(height * .012)}"
+            stroke-linecap="round"
+            opacity=".68"
+            fill="none"/>
+        `;
+
+      }
+
+    }
+
+    /* DECORATE THE MAIN CHRISTMAS TREE */
+
+    if (decorated) {
+
+      let lightIndex = 0;
+
+      const lightRows = 12;
+
+      for (let row = 0; row < lightRows; row++) {
+
+        const t =
+          (row + 2) / (lightRows + 2);
+
+        const y =
+          top + height * t * .94;
+
+        const spread =
+          halfWidth * t * .83;
+
+        const lightsInRow =
+          Math.max(2, Math.round(t * 7));
+
+        for (let i = 0; i < lightsInRow; i++) {
+
+          const fraction =
+            lightsInRow === 1
+              ? 0
+              : i / (lightsInRow - 1);
+
+          const lx =
+            x - spread +
+            fraction * spread * 2 +
+            (random() - .5) * 6;
+
+          const ly =
+            y + (random() - .5) * 8;
+
+          tree += christmasLight(
+            lx,
+            ly,
+            1.4 + random() * .65,
+            lightIndex,
+            random
+          );
+
+          lightIndex++;
+
+        }
+
+      }
+
+      /* RED AND GOLD TREE ORNAMENTS */
+
+      for (let i = 0; i < 19; i++) {
+
+        const t = .24 + random() * .64;
+
+        const spread = halfWidth * t * .74;
+
+        const ox =
+          x + (random() * 2 - 1) * spread;
+
+        const oy =
+          top + height * t;
+
+        const size =
+          2.6 + random() * 2;
+
+        const color =
+          i % 3 === 0
+            ? "#D8B56B"
+            : "#B84743";
+
+        tree += `
+          <g>
+
+            <rect
+              x="${rounded(ox - 1)}"
+              y="${rounded(oy - size - 1)}"
+              width="2"
+              height="2.5"
+              fill="#DDC58B"/>
+
+            <circle
+              cx="${rounded(ox)}"
+              cy="${rounded(oy)}"
+              r="${rounded(size)}"
+              fill="${color}"
+              stroke="#E5C78B"
+              stroke-width=".35"/>
+
+            <circle
+              cx="${rounded(ox - size * .3)}"
+              cy="${rounded(oy - size * .3)}"
+              r="${rounded(size * .24)}"
+              fill="#FFF0C9"
+              opacity=".55"/>
+
+          </g>
+        `;
+
+      }
+
+      tree += christmasStar(
+        x,
+        top - 2,
+        height * .045
+      );
+
+    }
+
+    tree += "</g>";
+
+    return tree;
+
+  }
+
+  /* =====================================================
+     NATURAL EVERGREEN TREE GROUPINGS
+     One decorated tree with smaller snowy evergreens.
+  ===================================================== */
+
+  function createChristmasTrees(side) {
+
+    const container = document.createElement("div");
+
+    container.className =
+      "oos-christmas-trees " +
+      "oos-christmas-trees-" + side;
+
+    container.setAttribute("aria-hidden", "true");
+
+    const isLeft = side === "left";
+
+    let svg = `
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 330 260"
+        preserveAspectRatio="${isLeft ? "xMinYMax" : "xMaxYMax"} meet"
+        aria-hidden="true"
+        focusable="false">
+
+        <ellipse
+          cx="165"
+          cy="254"
+          rx="157"
+          ry="8"
+          fill="#AFC9D9"
+          opacity=".09"/>
+    `;
+
+    if (!isLeft) {
+
+      svg += '<g transform="translate(330 0) scale(-1 1)">';
+
+    }
+
+    /* BACKGROUND EVERGREENS */
+
+    svg += evergreenTree(
+      29,
+      249,
+      135,
+      false,
+      true,
+      1201
+    );
+
+    svg += evergreenTree(
+      229,
+      249,
+      155,
+      false,
+      true,
+      1202
+    );
+
+    /* MAIN DECORATED CHRISTMAS TREE */
+
+    svg += evergreenTree(
+      117,
+      253,
+      220,
+      true,
+      false,
+      isLeft ? 2026 : 2027
+    );
+
+    /* SMALL FOREGROUND EVERGREEN */
+
+    svg += evergreenTree(
+      268,
+      255,
+      91,
+      false,
+      true,
+      1204
+    );
+
+    if (!isLeft) {
+
+      svg += "</g>";
+
+    }
+
+    svg += "</svg>";
+
+    container.innerHTML = svg;
+
+    return container;
+
+  }
+
+  /* =====================================================
+     ASSEMBLE ENHANCED CHRISTMAS ARTWORK
+  ===================================================== */
+
+  function createEnhancedChristmasArt() {
+
+    const artwork = document.createElement("div");
+
+    artwork.className = "oos-christmas-art";
+
+    artwork.setAttribute("aria-hidden", "true");
+
+    const ground = document.createElement("div");
+
+    ground.className = "oos-christmas-ground";
+
+    artwork.appendChild(ground);
+
+    artwork.appendChild(
+      createChristmasTrees("left")
+    );
+
+    artwork.appendChild(
+      createChristmasTrees("right")
+    );
+
+    artwork.appendChild(
+      createChristmasGarland()
+    );
+
+    return artwork;
+
+  }
+
+  /* =====================================================
+     FULL-HOMEPAGE CHRISTMAS SNOWFALL
+
+     Moderate snowfall.
+     Different sizes, speeds and transparency.
+     Natural sideways movement.
+     No interference with links or buttons.
+  ===================================================== */
+
+  function createChristmasSnowfall() {
+
+    const existing = document.getElementById(
+      "oosChristmasSnowfall"
+    );
+
+    if (existing) {
+      return existing;
+    }
+
+    const layer = document.createElement("div");
+
+    layer.id = "oosChristmasSnowfall";
+
+    layer.className = "oos-christmas-snowfall";
+
+    layer.setAttribute("aria-hidden", "true");
+
+    layer.dataset.motion =
+      motionPaused() ? "off" : "on";
+
+    const fragment =
+      document.createDocumentFragment();
+
+    /* MODERATE SNOWFALL DENSITY */
+
+    const count = 85;
+
+    for (let i = 0; i < count; i++) {
+
+      const flake = document.createElement("span");
+
+      flake.className = "oos-christmas-snowflake";
+
+      const depth = Math.random();
+
+      let size;
+      let opacity;
+      let duration;
+
+      /* DISTANT SMALL SNOWFLAKES */
+
+      if (depth < .4) {
+
+        flake.dataset.depth = "far";
+
+        size = 1.3 + Math.random() * 1.8;
+
+        opacity = .3 + Math.random() * .27;
+
+        duration = 17 + Math.random() * 10;
+
+      /* MIDDLE-DISTANCE SNOWFLAKES */
+
+      } else if (depth < .86) {
+
+        flake.dataset.depth = "middle";
+
+        size = 2.3 + Math.random() * 2.7;
+
+        opacity = .42 + Math.random() * .32;
+
+        duration = 12 + Math.random() * 9;
+
+      /* LARGER FOREGROUND SNOWFLAKES */
+
+      } else {
+
+        flake.dataset.depth = "near";
+
+        size = 4.5 + Math.random() * 2.5;
+
+        opacity = .45 + Math.random() * .3;
+
+        duration = 9 + Math.random() * 7;
+
+      }
+
+      const drift =
+        (Math.random() * 2 - 1) * 90;
+
+      flake.style.setProperty(
+        "--snow-x",
+        (Math.random() * 100) + "%"
+      );
+
+      flake.style.setProperty(
+        "--snow-size",
+        rounded(size) + "px"
+      );
+
+      flake.style.setProperty(
+        "--snow-opacity",
+        rounded(opacity)
+      );
+
+      flake.style.setProperty(
+        "--snow-duration",
+        rounded(duration) + "s"
+      );
+
+      flake.style.setProperty(
+        "--snow-delay",
+        rounded(-Math.random() * duration) + "s"
+      );
+
+      flake.style.setProperty(
+        "--snow-drift",
+        rounded(drift) + "px"
+      );
+
+      fragment.appendChild(flake);
+
+    }
+
+    layer.appendChild(fragment);
+
+    document.body.appendChild(layer);
+
+    return layer;
+
+  }
+
+  /* REMOVE SNOW WHEN CHRISTMAS IS NOT ACTIVE */
+
+  function removeChristmasSnowfall() {
+
+    const snowfall = document.getElementById(
+      "oosChristmasSnowfall"
+    );
+
+    if (snowfall) {
+      snowfall.remove();
+    }
+
+    document.body.removeAttribute(
+      "data-oos-holiday-motion"
+    );
+
+  }
+
+  /* =====================================================
      ANIMATION ACCESSIBILITY PREFERENCES
-  ===================================== */
+  ===================================================== */
 
   function motionPaused() {
 
     try {
+
       return localStorage.getItem(
         "oos-holiday-motion"
       ) === "off";
+
     } catch (error) {
+
       return false;
+
     }
 
   }
+
+  /* SYNCHRONIZE ALL CHRISTMAS ANIMATIONS */
+
+  function applyMotionPreference(banner, paused) {
+
+    const state = paused ? "off" : "on";
+
+    banner.dataset.motion = state;
+
+    const snowfall = document.getElementById(
+      "oosChristmasSnowfall"
+    );
+
+    if (snowfall) {
+
+      snowfall.dataset.motion = state;
+
+      document.body.dataset.oosHolidayMotion =
+        state;
+
+    }
+
+  }
+
+  /* PAUSE OR ENABLE ANIMATION BUTTON */
 
   function createMotionControl(banner) {
 
     const button = document.createElement("button");
 
     button.type = "button";
+
     button.className = "oos-holiday-motion";
 
     function setMotion(paused) {
 
-      banner.dataset.motion =
-        paused ? "off" : "on";
+      applyMotionPreference(banner, paused);
 
       button.textContent =
-        paused ? "Enable animation" : "Pause animation";
+        paused
+          ? "Enable animation"
+          : "Pause animation";
+
+      button.setAttribute(
+        "aria-label",
+        paused
+          ? "Enable holiday animations"
+          : "Pause holiday animations"
+      );
 
     }
 
@@ -660,7 +1843,8 @@
 
     button.addEventListener("click", function () {
 
-      const pause = banner.dataset.motion !== "off";
+      const pause =
+        banner.dataset.motion !== "off";
 
       setMotion(pause);
 
@@ -673,7 +1857,7 @@
 
       } catch (error) {
 
-        // The control works without local storage.
+        // Animation control still works.
 
       }
 
@@ -683,15 +1867,18 @@
 
   }
 
-  /* =====================================
+  /* =====================================================
      BUILD HOLIDAY BANNER
-  ===================================== */
+  ===================================================== */
 
   function buildBanner(key, mode) {
 
     const config = holidays[key];
 
     const accentOnly = mode === "accent";
+
+    const enhancedChristmas =
+      key === "christmas" && !accentOnly;
 
     const banner = document.createElement(
       accentOnly ? "div" : "section"
@@ -705,18 +1892,21 @@
         : "oos-holiday-full");
 
     banner.dataset.holiday = key;
+
     banner.dataset.effect = config.effect;
 
     banner.dataset.motion =
       motionPaused() ? "off" : "on";
 
-    banner.appendChild(
-      createDecorations(config, accentOnly)
-    );
+    /* SMALL SECONDARY-PAGE DECORATIONS */
 
     if (accentOnly) {
 
       banner.setAttribute("aria-hidden", "true");
+
+      banner.appendChild(
+        createDecorations(config, true)
+      );
 
       return banner;
 
@@ -727,9 +1917,29 @@
       config.title
     );
 
-    banner.appendChild(
-      createParticles(config)
-    );
+    /* ENHANCED CHRISTMAS OR ORIGINAL HOLIDAY ART */
+
+    if (enhancedChristmas) {
+
+      banner.dataset.enhanced = "true";
+
+      banner.appendChild(
+        createEnhancedChristmasArt()
+      );
+
+    } else {
+
+      banner.appendChild(
+        createDecorations(config, false)
+      );
+
+      banner.appendChild(
+        createParticles(config)
+      );
+
+    }
+
+    /* HOLIDAY GREETING CONTENT */
 
     const content = document.createElement("div");
 
@@ -738,16 +1948,19 @@
     const kicker = document.createElement("p");
 
     kicker.className = "oos-holiday-kicker";
+
     kicker.textContent = config.kicker;
 
     const title = document.createElement("h2");
 
     title.className = "oos-holiday-title";
+
     title.textContent = config.title;
 
     const message = document.createElement("p");
 
     message.className = "oos-holiday-message";
+
     message.textContent = config.message;
 
     const signature = document.createElement("span");
@@ -758,8 +1971,11 @@
       "— Olson Outdoor Services LLC —";
 
     content.appendChild(kicker);
+
     content.appendChild(title);
+
     content.appendChild(message);
+
     content.appendChild(signature);
 
     banner.appendChild(content);
@@ -772,7 +1988,7 @@
 
   }
 
-  /* =====================================
+  /* =====================================================
      OPTIONAL HOLIDAY PREVIEW SYSTEM
 
      ?previewHoliday=new-year
@@ -787,7 +2003,9 @@
      ?previewHoliday=veterans
      ?previewHoliday=christmas
      ?previewHoliday=none
-  ===================================== */
+
+     Normal visitors use automatic holiday dates.
+  ===================================================== */
 
   function selectedHoliday() {
 
@@ -815,9 +2033,9 @@
 
   }
 
-  /* =====================================
-     ACTIVATE HOLIDAY SYSTEM
-  ===================================== */
+  /* =====================================================
+     ACTIVATE THE AUTOMATIC HOLIDAY SYSTEM
+  ===================================================== */
 
   function updateHoliday() {
 
@@ -825,7 +2043,11 @@
       document.body.dataset.oosHolidays;
 
     if (mode !== "full" && mode !== "accent") {
+
+      removeChristmasSnowfall();
+
       return;
+
     }
 
     const key = selectedHoliday();
@@ -833,26 +2055,58 @@
     const existing =
       document.getElementById("oosHolidayBanner");
 
+    const enhancedChristmas =
+      key === "christmas" && mode === "full";
+
+    /* NO ACTIVE HOLIDAY */
+
     if (!key) {
 
       if (existing) {
         existing.remove();
       }
 
+      removeChristmasSnowfall();
+
       return;
 
     }
+
+    /* DO NOT REBUILD AN ALREADY ACTIVE BANNER */
 
     if (
       existing &&
       existing.dataset.holiday === key
     ) {
+
+      if (enhancedChristmas) {
+
+        createChristmasSnowfall();
+
+        applyMotionPreference(
+          existing,
+          existing.dataset.motion === "off"
+        );
+
+      } else {
+
+        removeChristmasSnowfall();
+
+      }
+
       return;
+
     }
+
+    /* REMOVE THE PREVIOUS HOLIDAY */
 
     if (existing) {
       existing.remove();
     }
+
+    removeChristmasSnowfall();
+
+    /* LOCATE THE WEBSITE HEADER */
 
     const header =
       document.querySelector(".site-header") ||
@@ -862,6 +2116,8 @@
       return;
     }
 
+    /* INSERT THE CURRENT HOLIDAY BANNER */
+
     const banner = buildBanner(key, mode);
 
     header.insertAdjacentElement(
@@ -869,31 +2125,56 @@
       banner
     );
 
+    /* ACTIVATE FULL-HOMEPAGE CHRISTMAS SNOW */
+
+    if (enhancedChristmas) {
+
+      createChristmasSnowfall();
+
+      applyMotionPreference(
+        banner,
+        banner.dataset.motion === "off"
+      );
+
+    }
+
   }
 
-  /* =====================================
+  /* =====================================================
      INITIALIZE AUTOMATIC HOLIDAYS
-  ===================================== */
+  ===================================================== */
 
   function initialize() {
 
     updateHoliday();
 
-    // Recheck the date every minute.
+    /* RECHECK DATE EVERY MINUTE */
 
-    window.setInterval(updateHoliday, 60000);
+    window.setInterval(
+      updateHoliday,
+      60000
+    );
 
-    // Recheck when returning to an open tab.
+    /* RECHECK WHEN RETURNING TO AN OPEN TAB */
 
     document.addEventListener(
       "visibilitychange",
       function () {
 
         if (!document.hidden) {
+
           updateHoliday();
+
         }
 
       }
+    );
+
+    /* HANDLE BROWSER HISTORY NAVIGATION */
+
+    window.addEventListener(
+      "popstate",
+      updateHoliday
     );
 
   }
@@ -913,4 +2194,7 @@
 
 })();
 
-/* END OF OOS AUTOMATIC HOLIDAY SYSTEM */
+/* =========================================================
+   END OF OOS AUTOMATIC HOLIDAY SYSTEM
+   VERSION 2.0 — ENHANCED CHRISTMAS
+========================================================= */
