@@ -4,12 +4,14 @@
    AUTOMATIC RECURRING HOLIDAY SYSTEM
 
    Shared JavaScript — holidays.js
-   VERSION 2.0 — ENHANCED CHRISTMAS
+   VERSION 2.1 — SITEWIDE CHRISTMAS
 
    All 11 approved holidays retained.
    Minnesota time zone.
    Automatic annual scheduling.
-   Enhanced Christmas artwork and homepage snowfall.
+   Enhanced Christmas artwork.
+   Moderate snowfall across all four pages.
+   Shared animation accessibility preferences.
 ========================================================= */
 
 (function () {
@@ -202,9 +204,7 @@
 
   function lastWeekday(year, month, weekday) {
 
-    const last = new Date(
-      Date.UTC(year, month, 0)
-    );
+    const last = new Date(Date.UTC(year, month, 0));
 
     const offset =
       (last.getUTCDay() - weekday + 7) % 7;
@@ -259,15 +259,9 @@
     const today = dateValue(year, month, day);
 
     const easter = getEaster(year);
-
-    const memorial =
-      lastWeekday(year, 5, 1);
-
-    const labor =
-      nthWeekday(year, 9, 1, 1);
-
-    const thanksgiving =
-      nthWeekday(year, 11, 4, 4);
+    const memorial = lastWeekday(year, 5, 1);
+    const labor = nthWeekday(year, 9, 1, 1);
+    const thanksgiving = nthWeekday(year, 11, 4, 4);
 
     /* CHRISTMAS: DECEMBER 1–25 */
 
@@ -520,12 +514,8 @@
     for (let i = 0; i < count; i++) {
 
       const icon = document.createElement("span");
-
-      const symbol =
-        config.symbols[i % config.symbols.length];
-
-      const position =
-        positions[i % positions.length];
+      const symbol = config.symbols[i % config.symbols.length];
+      const position = positions[i % positions.length];
 
       icon.className = "oos-holiday-symbol";
       icon.dataset.symbol = symbol;
@@ -537,20 +527,9 @@
           : position[0] + "%"
       );
 
-      icon.style.setProperty(
-        "--symbol-y",
-        position[1] + "%"
-      );
-
-      icon.style.setProperty(
-        "--symbol-size",
-        position[2] + "px"
-      );
-
-      icon.style.setProperty(
-        "--symbol-rotation",
-        position[3] + "deg"
-      );
+      icon.style.setProperty("--symbol-y", position[1] + "%");
+      icon.style.setProperty("--symbol-size", position[2] + "px");
+      icon.style.setProperty("--symbol-rotation", position[3] + "deg");
 
       icon.innerHTML = graphic(symbol);
 
@@ -589,9 +568,7 @@
         ? 2 + Math.random() * 10
         : 88 + Math.random() * 10;
 
-      particle.style.setProperty(
-        "--particle-x", x + "%"
-      );
+      particle.style.setProperty("--particle-x", x + "%");
 
       particle.style.setProperty(
         "--particle-y",
@@ -632,13 +609,13 @@
      ENHANCED CHRISTMAS SYSTEM
 
      Approved design:
-     - Balanced, elegant and festive
-     - Naturally draped evergreen garland
-     - Warm white and gold Christmas lights
-     - Occasional red and green lights
-     - Balanced red and gold ornaments
-     - Natural evergreen tree groupings
-     - Moderate full-homepage snowfall
+     Balanced, elegant and festive.
+     Naturally draped evergreen garland.
+     Warm white and gold Christmas lights.
+     Occasional red and green lights.
+     Red and gold hanging ornaments.
+     Natural evergreen tree groupings on homepage.
+     Moderate snowfall across all four pages.
   ===================================================== */
 
   /* CREATE REPEATABLE NATURAL ARTWORK */
@@ -695,11 +672,8 @@
       ? "oos-christmas-bulb oos-christmas-twinkle"
       : "oos-christmas-bulb";
 
-    const duration =
-      rounded(3.8 + random() * 4);
-
-    const delay =
-      rounded(-random() * 7);
+    const duration = rounded(3.8 + random() * 4);
+    const delay = rounded(-random() * 7);
 
     return `
       <g
@@ -776,15 +750,13 @@
     for (let i = 0; i < 15; i++) {
 
       const t = (i + 1) / 16;
-
       const x = length * t;
 
       const needle =
         (5 + random() * 10) *
         (1 - t * .5);
 
-      const sweep =
-        5 + random() * 8;
+      const sweep = 5 + random() * 8;
 
       const colorA =
         greens[Math.floor(random() * greens.length)];
@@ -890,6 +862,8 @@
 
   /* =====================================================
      FULL-WIDTH DRAPED EVERGREEN GARLAND
+
+     Used on all four website pages.
   ===================================================== */
 
   function createChristmasGarland() {
@@ -901,7 +875,6 @@
     container.setAttribute("aria-hidden", "true");
 
     const random = seededRandom(120626);
-
     const width = 1200;
 
     function garlandY(x) {
@@ -1068,17 +1041,17 @@
     /* BALANCED RED AND GOLD HANGING ORNAMENTS */
 
     const ornaments = [
-      [65,  "red",  10],
-      [145, "gold", 8],
-      [260, "red",  9],
-      [345, "gold", 10],
-      [455, "red",  8],
-      [550, "gold", 10],
-      [650, "red",  10],
-      [745, "gold", 8],
-      [855, "red",  10],
-      [940, "gold", 9],
-      [1055, "red", 8],
+      [65,   "red",  10],
+      [145,  "gold",  8],
+      [260,  "red",   9],
+      [345,  "gold", 10],
+      [455,  "red",   8],
+      [550,  "gold", 10],
+      [650,  "red",  10],
+      [745,  "gold",  8],
+      [855,  "red",  10],
+      [940,  "gold",  9],
+      [1055, "red",   8],
       [1135, "gold", 10]
     ];
 
@@ -1090,11 +1063,10 @@
 
       const startY = garlandY(x) + 3;
 
-      const y =
-        Math.min(
-          79,
-          startY + 19 + random() * 8
-        );
+      const y = Math.min(
+        79,
+        startY + 19 + random() * 8
+      );
 
       svg += christmasOrnament(
         x,
@@ -1164,6 +1136,8 @@
 
   /* =====================================================
      DETAILED EVERGREEN TREE ARTWORK
+
+     Homepage only.
   ===================================================== */
 
   function evergreenTree(
@@ -1490,7 +1464,9 @@
 
   /* =====================================================
      NATURAL EVERGREEN TREE GROUPINGS
+
      One decorated tree with smaller snowy evergreens.
+     Homepage only.
   ===================================================== */
 
   function createChristmasTrees(side) {
@@ -1586,9 +1562,15 @@
 
   /* =====================================================
      ASSEMBLE ENHANCED CHRISTMAS ARTWORK
+
+     FULL MODE:
+     Garland, trees and snowy ground.
+
+     ACCENT MODE:
+     Illuminated garland and ornaments.
   ===================================================== */
 
-  function createEnhancedChristmasArt() {
+  function createEnhancedChristmasArt(accentOnly) {
 
     const artwork = document.createElement("div");
 
@@ -1596,19 +1578,27 @@
 
     artwork.setAttribute("aria-hidden", "true");
 
-    const ground = document.createElement("div");
+    /* HOMEPAGE EXCLUSIVE DECORATIONS */
 
-    ground.className = "oos-christmas-ground";
+    if (!accentOnly) {
 
-    artwork.appendChild(ground);
+      const ground = document.createElement("div");
 
-    artwork.appendChild(
-      createChristmasTrees("left")
-    );
+      ground.className = "oos-christmas-ground";
 
-    artwork.appendChild(
-      createChristmasTrees("right")
-    );
+      artwork.appendChild(ground);
+
+      artwork.appendChild(
+        createChristmasTrees("left")
+      );
+
+      artwork.appendChild(
+        createChristmasTrees("right")
+      );
+
+    }
+
+    /* GARLAND APPEARS ON EVERY PAGE */
 
     artwork.appendChild(
       createChristmasGarland()
@@ -1619,12 +1609,19 @@
   }
 
   /* =====================================================
-     FULL-HOMEPAGE CHRISTMAS SNOWFALL
+     SITEWIDE CHRISTMAS SNOWFALL
 
-     Moderate snowfall.
+     Approved Option A:
+     Moderate snowfall on all four pages.
+
+     Homepage
+     About OOS
+     Services
+     Request an Estimate
+
      Different sizes, speeds and transparency.
      Natural sideways movement.
-     No interference with links or buttons.
+     No interference with links or form controls.
   ===================================================== */
 
   function createChristmasSnowfall() {
@@ -1651,7 +1648,7 @@
     const fragment =
       document.createDocumentFragment();
 
-    /* MODERATE SNOWFALL DENSITY */
+    /* CONSISTENT MODERATE SNOWFALL DENSITY */
 
     const count = 85;
 
@@ -1770,6 +1767,8 @@
 
   /* =====================================================
      ANIMATION ACCESSIBILITY PREFERENCES
+
+     Preferences are shared across all website pages.
   ===================================================== */
 
   function motionPaused() {
@@ -1811,7 +1810,9 @@
 
   }
 
-  /* PAUSE OR ENABLE ANIMATION BUTTON */
+  /* =====================================================
+     PAUSE OR ENABLE ANIMATION BUTTON
+  ===================================================== */
 
   function createMotionControl(banner) {
 
@@ -1840,6 +1841,46 @@
     }
 
     setMotion(motionPaused());
+
+    /* RESPECT OPERATING SYSTEM MOTION PREFERENCES */
+
+    if (typeof window.matchMedia === "function") {
+
+      const reducedMotion = window.matchMedia(
+        "(prefers-reduced-motion: reduce)"
+      );
+
+      const updateMotionControlVisibility = function () {
+
+        button.style.display =
+          reducedMotion.matches ? "none" : "";
+
+      };
+
+      updateMotionControlVisibility();
+
+      if (
+        typeof reducedMotion.addEventListener === "function"
+      ) {
+
+        reducedMotion.addEventListener(
+          "change",
+          updateMotionControlVisibility
+        );
+
+      } else if (
+        typeof reducedMotion.addListener === "function"
+      ) {
+
+        reducedMotion.addListener(
+          updateMotionControlVisibility
+        );
+
+      }
+
+    }
+
+    /* SAVE VISITOR ANIMATION PREFERENCE */
 
     button.addEventListener("click", function () {
 
@@ -1878,7 +1919,7 @@
     const accentOnly = mode === "accent";
 
     const enhancedChristmas =
-      key === "christmas" && !accentOnly;
+      key === "christmas";
 
     const banner = document.createElement(
       accentOnly ? "div" : "section"
@@ -1898,19 +1939,53 @@
     banner.dataset.motion =
       motionPaused() ? "off" : "on";
 
-    /* SMALL SECONDARY-PAGE DECORATIONS */
+    /* ===================================================
+       SECONDARY PAGE DECORATIONS
+
+       Christmas receives the enhanced illuminated
+       garland, ornaments and animation controls.
+
+       All other holiday accents remain unchanged.
+    =================================================== */
 
     if (accentOnly) {
 
-      banner.setAttribute("aria-hidden", "true");
+      if (enhancedChristmas) {
 
-      banner.appendChild(
-        createDecorations(config, true)
-      );
+        banner.dataset.enhanced = "true";
+
+        banner.setAttribute("role", "group");
+
+        banner.setAttribute(
+          "aria-label",
+          "Christmas decorations"
+        );
+
+        banner.appendChild(
+          createEnhancedChristmasArt(true)
+        );
+
+        banner.appendChild(
+          createMotionControl(banner)
+        );
+
+      } else {
+
+        banner.setAttribute("aria-hidden", "true");
+
+        banner.appendChild(
+          createDecorations(config, true)
+        );
+
+      }
 
       return banner;
 
     }
+
+    /* ===================================================
+       FULL HOMEPAGE HOLIDAY BANNER
+    =================================================== */
 
     banner.setAttribute(
       "aria-label",
@@ -1924,7 +1999,7 @@
       banner.dataset.enhanced = "true";
 
       banner.appendChild(
-        createEnhancedChristmasArt()
+        createEnhancedChristmasArt(false)
       );
 
     } else {
@@ -2056,7 +2131,7 @@
       document.getElementById("oosHolidayBanner");
 
     const enhancedChristmas =
-      key === "christmas" && mode === "full";
+      key === "christmas";
 
     /* NO ACTIVE HOLIDAY */
 
@@ -2083,10 +2158,51 @@
 
         createChristmasSnowfall();
 
-        applyMotionPreference(
-          existing,
-          existing.dataset.motion === "off"
+        /* RESTORE SAVED ANIMATION PREFERENCES */
+
+        let paused =
+          existing.dataset.motion === "off";
+
+        try {
+
+          const saved = localStorage.getItem(
+            "oos-holiday-motion"
+          );
+
+          if (saved === "on" || saved === "off") {
+
+            paused = saved === "off";
+
+          }
+
+        } catch (error) {
+
+          // Retain current page preference if storage
+          // is unavailable.
+
+        }
+
+        applyMotionPreference(existing, paused);
+
+        const control = existing.querySelector(
+          ".oos-holiday-motion"
         );
+
+        if (control) {
+
+          control.textContent =
+            paused
+              ? "Enable animation"
+              : "Pause animation";
+
+          control.setAttribute(
+            "aria-label",
+            paused
+              ? "Enable holiday animations"
+              : "Pause holiday animations"
+          );
+
+        }
 
       } else {
 
@@ -2125,7 +2241,12 @@
       banner
     );
 
-    /* ACTIVATE FULL-HOMEPAGE CHRISTMAS SNOW */
+    /* ===================================================
+       ACTIVATE SITEWIDE CHRISTMAS SNOW
+
+       Both full and accent page modes receive
+       the same moderate snowfall.
+    =================================================== */
 
     if (enhancedChristmas) {
 
@@ -2170,6 +2291,28 @@
       }
     );
 
+    /* RECHECK WHEN A CACHED PAGE IS RESTORED */
+
+    window.addEventListener(
+      "pageshow",
+      updateHoliday
+    );
+
+    /* SYNCHRONIZE ANIMATION PREFERENCES BETWEEN TABS */
+
+    window.addEventListener(
+      "storage",
+      function (event) {
+
+        if (event.key === "oos-holiday-motion") {
+
+          updateHoliday();
+
+        }
+
+      }
+    );
+
     /* HANDLE BROWSER HISTORY NAVIGATION */
 
     window.addEventListener(
@@ -2178,6 +2321,10 @@
     );
 
   }
+
+  /* =====================================================
+     START WHEN THE WEBSITE IS READY
+  ===================================================== */
 
   if (document.readyState === "loading") {
 
@@ -2196,5 +2343,12 @@
 
 /* =========================================================
    END OF OOS AUTOMATIC HOLIDAY SYSTEM
-   VERSION 2.0 — ENHANCED CHRISTMAS
+
+   VERSION 2.1 — SITEWIDE CHRISTMAS
+
+   All 11 automatic holiday schedules retained.
+   Homepage Christmas artwork retained.
+   Illuminated garlands on all four pages.
+   Moderate sitewide Christmas snowfall.
+   Shared animation accessibility preferences.
 ========================================================= */
