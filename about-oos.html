@@ -9,10 +9,15 @@
 <title>About OOS | Olson Outdoor Services LLC</title>
 <meta name="description" content="Meet the family, people, and values behind Olson Outdoor Services LLC. Discover a Minnesota family story rooted in craftsmanship, dedication, and personal service.">
 
+<!-- AUTOMATIC HOLIDAY SYSTEM -->
+<link rel="stylesheet" href="holidays.css">
+<script src="holidays.js" defer></script>
+
 <style>
 /* ==========================================
    OLSON OUTDOOR SERVICES BRAND
 ========================================== */
+
 :root {
   --cream: #F6EFE6;
   --navy: #102C54;
@@ -74,6 +79,7 @@ p { margin: 0 0 22px; }
 /* ==========================================
    HEADER AND NAVIGATION
 ========================================== */
+
 .site-header {
   position: sticky;
   top: 0;
@@ -149,6 +155,7 @@ p { margin: 0 0 22px; }
 /* ==========================================
    BUTTONS
 ========================================== */
+
 .button {
   display: inline-flex;
   align-items: center;
@@ -209,6 +216,7 @@ p { margin: 0 0 22px; }
 /* ==========================================
    ABOUT HERO
 ========================================== */
+
 .hero {
   display: grid;
   grid-template-columns: 56% 44%;
@@ -298,6 +306,7 @@ p { margin: 0 0 22px; }
 /* ==========================================
    INTRODUCTION — MORE THAN AN ABOUT PAGE
 ========================================== */
+
 .story-welcome {
   padding: 85px 7%;
   background: var(--cream);
@@ -339,6 +348,7 @@ p { margin: 0 0 22px; }
 /* ==========================================
    CHAPTER NAVIGATION
 ========================================== */
+
 .chapter-nav {
   padding: 25px 6%;
   background: white;
@@ -371,6 +381,7 @@ p { margin: 0 0 22px; }
 /* ==========================================
    MAIN STORY SECTIONS
 ========================================== */
+
 .section { padding: 95px 7%; }
 
 .container {
@@ -414,6 +425,7 @@ p { margin: 0 0 22px; }
 /* ==========================================
    FAMILY PHOTOGRAPHS
 ========================================== */
+
 .history-grid {
   display: grid;
   grid-template-columns: 1.25fr .75fr;
@@ -464,6 +476,7 @@ p { margin: 0 0 22px; }
 /* ==========================================
    FATHER'S QUOTATION
 ========================================== */
+
 .quote-section {
   padding: 90px 7%;
   text-align: center;
@@ -522,6 +535,7 @@ blockquote {
 /* ==========================================
    MEMORY HIGHLIGHTS
 ========================================== */
+
 .memory-highlight {
   max-width: 790px;
   margin: 40px auto;
@@ -552,6 +566,7 @@ blockquote {
 /* ==========================================
    DEBRA JONES PORTRAIT AND DRAGONFLY
 ========================================== */
+
 .mother-tribute {
   display: grid;
   grid-template-columns: minmax(230px,.78fr) minmax(0,1.22fr);
@@ -622,6 +637,7 @@ blockquote {
 /* ==========================================
    OWNER'S STORY
 ========================================== */
+
 .owner-section { background: white; }
 
 .owner-heading {
@@ -671,6 +687,7 @@ blockquote {
 /* ==========================================
    PERSONAL ACKNOWLEDGMENTS
 ========================================== */
+
 .thanks-section { background: var(--pale-sage); }
 
 .thanks-inner {
@@ -719,6 +736,7 @@ blockquote {
 .special-thanks p:last-child { margin-bottom: 0; }
 
 /* SPECIAL DEDICATION TO DAENA */
+
 .son-tribute {
   border-left: 4px solid var(--navy);
   background: #F6F4EF;
@@ -755,6 +773,7 @@ blockquote {
 /* ==========================================
    STORY ENDING
 ========================================== */
+
 .ending { background: var(--cream); }
 
 .ending-emphasis {
@@ -783,6 +802,7 @@ blockquote {
 /* ==========================================
    CONTACT
 ========================================== */
+
 .contact-section {
   padding: 95px 7%;
   background: var(--navy);
@@ -817,6 +837,7 @@ blockquote {
 /* ==========================================
    FOOTER
 ========================================== */
+
 footer {
   padding: 30px 6%;
   text-align: center;
@@ -835,7 +856,9 @@ footer a {
 /* ==========================================
    MOBILE RESPONSIVENESS
 ========================================== */
+
 @media (max-width: 1050px) {
+
   .desktop-nav { gap: 15px; }
   .brand img { width: 155px; }
   .hero-left { padding: 65px 38px; }
@@ -843,9 +866,11 @@ footer a {
 
   .history-grid,
   .owner-grid { gap: 35px; }
+
 }
 
 @media (max-width: 800px) {
+
   .nav-inner {
     min-height: 78px;
     padding: 5px 5%;
@@ -933,9 +958,11 @@ footer a {
   }
 
   .quote-section { padding: 80px 7%; }
+
 }
 
 @media (max-width: 480px) {
+
   .story-text { font-size: 16px; }
   .hero-left p { font-size: 16px; }
   .action-row .button { width: 100%; }
@@ -951,21 +978,27 @@ footer a {
   .special-thanks { padding: 23px 20px; }
   .mother-portrait { max-width: 280px; }
   .welcome-content { padding: 28px 22px; }
+
 }
 
 @media (prefers-reduced-motion: reduce) {
+
   html { scroll-behavior: auto; }
   .button { transition: none; }
+
 }
+
 </style>
 </head>
 
-<body id="top">
+<body id="top" data-oos-holidays="accent">
 
 <!-- ==========================================
      HEADER
 ========================================== -->
+
 <header class="site-header">
+
   <div class="nav-inner">
 
     <a href="index.html"
@@ -981,39 +1014,63 @@ footer a {
         OLSON
         <small>OUTDOOR SERVICES, LLC</small>
       </span>
+
     </a>
 
     <nav class="desktop-nav" aria-label="Main navigation">
+
       <a href="index.html">Home</a>
       <a href="index.html#services">Services</a>
       <a href="#top" aria-current="page">About OOS</a>
       <a href="#contact">Contact</a>
+
       <a class="button button-primary"
          href="request-estimate.html">
         Request an Estimate
       </a>
+
     </nav>
 
     <details class="mobile-menu">
+
       <summary>Menu</summary>
 
       <nav class="mobile-links" aria-label="Mobile navigation">
+
         <a href="index.html">Home</a>
         <a href="index.html#services">Services</a>
         <a href="#top" aria-current="page">About OOS</a>
         <a href="#contact">Contact</a>
         <a href="request-estimate.html">Request an Estimate</a>
+
       </nav>
+
     </details>
 
   </div>
+
 </header>
+
+<!--
+  Automatic holiday decorations are inserted here
+  by the shared holidays.js file.
+
+  Christmas:
+  Illuminated evergreen garland.
+  Red and gold hanging ornaments.
+  Moderate full-page snowfall.
+  Shared animation accessibility controls.
+
+  All other holidays:
+  Matching decorative accents.
+-->
 
 <main>
 
 <!-- ==========================================
      ABOUT OOS HERO
 ========================================== -->
+
 <section class="hero">
 
   <div class="hero-left">
@@ -1033,6 +1090,7 @@ footer a {
     </p>
 
     <div class="action-row">
+
       <a class="button button-primary" href="#welcome">
         Discover Our Story
       </a>
@@ -1040,11 +1098,13 @@ footer a {
       <a class="button button-outline" href="index.html">
         Back to Home
       </a>
+
     </div>
 
   </div>
 
   <div class="hero-right">
+
     <div class="hero-right-inner">
 
       <div class="section-label">
@@ -1066,6 +1126,7 @@ footer a {
       </p>
 
     </div>
+
   </div>
 
 </section>
@@ -1073,89 +1134,73 @@ footer a {
 <!-- ==========================================
      MORE THAN JUST AN ABOUT US PAGE
 ========================================== -->
+
 <section class="story-welcome" id="welcome">
 
   <div class="story-welcome-inner">
 
     <div class="welcome-heading">
+
       <div class="section-label">
         Before Our Story Begins
       </div>
 
       <h2>More Than Just an About Us Page</h2>
+
       <div class="accent-line"></div>
+
     </div>
 
     <div class="welcome-content">
 
       <p>
-        Most businesses have a story. Ours begins
-        long before Olson Outdoor Services LLC
-        was established.
+        Most businesses have a story. Ours begins long before Olson Outdoor Services LLC was established.
       </p>
 
       <p>
-        You'll notice this page is a little longer
-        than the typical About Us page, and
-        that's intentional.
+        You'll notice this page is a little longer than the typical About Us page, and that's intentional.
       </p>
 
       <p>
-        This isn't simply an introduction to a company.
-        It's also a dedication to the people whose
-        hard work, guidance, encouragement, and belief
-        in me helped make Olson Outdoor Services possible.
+        This isn't simply an introduction to a company. It's also a dedication to the people whose hard work, guidance, encouragement, and belief in me helped make Olson Outdoor Services possible.
       </p>
 
       <p>
-        It's a story about my parents, the different
-        paths they traveled, and the lessons they
-        passed down. It's about family, friendships,
-        personal growth, and the people who stood
-        beside me while I worked toward building
-        something of my own.
+        It's a story about my parents, the different paths they traveled, and the lessons they passed down. It's about family, friendships, personal growth, and the people who stood beside me while I worked toward building something of my own.
       </p>
 
       <p>
-        Every chapter connects back to OOS in some way.
-        From the craftsmanship and attention to detail
-        I learned growing up, to the importance of
-        treating people with respect, keeping your word,
-        and taking pride in what you do.
+        Every chapter connects back to OOS in some way. From the craftsmanship and attention to detail I learned growing up, to the importance of treating people with respect, keeping your word, and taking pride in what you do.
       </p>
 
       <p>
         <strong>
-          Olson Outdoor Services LLC is a new business,
-          but the values behind it have been a lifetime
-          in the making.
+          Olson Outdoor Services LLC is a new business, but the values behind it have been a lifetime in the making.
         </strong>
       </p>
 
       <p class="welcome-invitation">
-        So if you have a few minutes, I invite you
-        to read beyond the services we offer and
-        get to know the people, experiences,
-        and principles behind the name.
+        So if you have a few minutes, I invite you to read beyond the services we offer and get to know the people, experiences, and principles behind the name.
       </p>
 
       <p>
-        Because to me, Olson Outdoor Services is
-        more than a business. It's an opportunity
-        to put a lifetime of lessons into practice
-        and build something worth being proud of.
+        Because to me, Olson Outdoor Services is more than a business. It's an opportunity to put a lifetime of lessons into practice and build something worth being proud of.
       </p>
 
     </div>
+
   </div>
+
 </section>
 
 <!-- ==========================================
      CHAPTER NAVIGATION
 ========================================== -->
+
 <nav class="chapter-nav" aria-label="Story chapters">
 
   <div class="chapter-nav-inner">
+
     <a href="#beginnings">Where It Began</a>
     <a href="#lyle-landscapes">Lyle Olson Landscapes</a>
     <a href="#childhood">Growing Up Olson</a>
@@ -1163,6 +1208,7 @@ footer a {
     <a href="#new-chapter">A New Chapter</a>
     <a href="#thanks">Special Thanks</a>
     <a href="#roots">The Roots That Remain</a>
+
   </div>
 
 </nav>
@@ -1170,6 +1216,7 @@ footer a {
 <!-- ==========================================
      CHAPTER ONE — THE EARLY YEARS
 ========================================== -->
+
 <section class="section cream-section" id="beginnings">
 
   <div class="container history-grid">
@@ -1183,81 +1230,67 @@ footer a {
       <h2>Where It All Began</h2>
 
       <p class="section-intro">
-        The story behind Olson Outdoor Services
-        begins long before the company itself.
+        The story behind Olson Outdoor Services begins long before the company itself.
       </p>
 
       <p>
-        Its roots reach back to the early 1970s,
-        when Lyle Olson was building a career in
-        grounds maintenance and working with
-        property management companies around
-        the Twin Cities.
+        Its roots reach back to the early 1970s, when Lyle Olson was building a career in grounds maintenance and working with property management companies around the Twin Cities.
       </p>
 
       <p>
-        Among his early positions was serving
-        as Grounds Maintenance Supervisor
-        at the Colony of Richfield.
+        Among his early positions was serving as Grounds Maintenance Supervisor at the Colony of Richfield.
       </p>
 
       <p>
-        During those years, landscaping became
-        much more than an occupation. Lyle
-        developed a genuine interest in the
-        landscape itself: how plants grew,
-        what different varieties needed,
-        and the skill required to care
-        for them properly.
+        During those years, landscaping became much more than an occupation. Lyle developed a genuine interest in the landscape itself: how plants grew, what different varieties needed, and the skill required to care for them properly.
       </p>
 
       <p>
-        In 1974, he enrolled at Anoka Technical
-        College to pursue further education
-        in horticulture.
+        In 1974, he enrolled at Anoka Technical College to pursue further education in horticulture.
       </p>
 
       <p>
-        He completed its two-year landscaping
-        program, earning his diploma and
-        combining his formal education with
-        the experience he had already
-        acquired on the job.
+        He completed its two-year landscaping program, earning his diploma and combining his formal education with the experience he had already acquired on the job.
       </p>
 
       <p>
-        With growing expertise, a determined
-        work ethic, and the desire to be
-        independent, Lyle began building
-        a business of his own.
+        With growing expertise, a determined work ethic, and the desire to be independent, Lyle began building a business of his own.
       </p>
 
     </div>
 
     <aside class="photo-aside">
+
       <figure class="portrait-figure">
 
         <div class="portrait-frame">
+
           <img
             src="Lyle_Olson.png"
             alt="Lyle Olson, founder of Lyle Olson Landscapes"
             loading="lazy">
+
         </div>
 
         <figcaption>
+
           Lyle Olson
           <span>Founder · Lyle Olson Landscapes</span>
+
         </figcaption>
 
       </figure>
+
     </aside>
 
   </div>
+
 </section>
 
 <!-- ==========================================
      CHAPTER TWO — BUILDING A REPUTATION
 ========================================== -->
+
 <section class="section white-section" id="lyle-landscapes">
 
   <div class="reading-column story-text">
@@ -1269,75 +1302,47 @@ footer a {
     <h2>An Old Pickup Truck and a Few Shovels</h2>
 
     <p class="section-intro">
-      Lyle Olson Landscapes began modestly,
-      with determination and the willingness
-      to work hard.
+      Lyle Olson Landscapes began modestly, with determination and the willingness to work hard.
     </p>
 
     <p>
-      With an aging pickup truck, a few shovels,
-      and an eagerness to find work, Lyle began
-      establishing his company one job at a time.
+      With an aging pickup truck, a few shovels, and an eagerness to find work, Lyle began establishing his company one job at a time.
     </p>
 
     <p>
-      The early work was varied, including
-      general landscaping, grounds maintenance,
-      and even repairs to parking lot asphalt.
+      The early work was varied, including general landscaping, grounds maintenance, and even repairs to parking lot asphalt.
     </p>
 
     <p>
-      As the business developed, he increasingly
-      concentrated on landscape design, plant
-      maintenance, and the skilled work of
-      trimming and shaping shrubs.
+      As the business developed, he increasingly concentrated on landscape design, plant maintenance, and the skilled work of trimming and shaping shrubs.
     </p>
 
     <p>
-      In 1989, Lyle broadened his horticultural
-      knowledge further by earning his Master
-      Gardener certification through the
-      University of Minnesota.
+      In 1989, Lyle broadened his horticultural knowledge further by earning his Master Gardener certification through the University of Minnesota.
     </p>
 
     <p>
-      His detailed and meticulous approach
-      to trimming shrubs became one of the
-      qualities for which customers remembered him.
+      His detailed and meticulous approach to trimming shrubs became one of the qualities for which customers remembered him.
     </p>
 
     <p>
-      He knew that shrubs were not all the same.
-      Each variety needed its own consideration,
-      and proper shaping required knowledge of
-      the plant's natural growth and characteristics.
+      He knew that shrubs were not all the same. Each variety needed its own consideration, and proper shaping required knowledge of the plant's natural growth and characteristics.
     </p>
 
     <p>
-      Lyle believed good landscape maintenance
-      was about far more than having the right
-      equipment or putting in the hours. It
-      required patience, an educated eye,
-      and genuine attention to detail.
+      Lyle believed good landscape maintenance was about far more than having the right equipment or putting in the hours. It required patience, an educated eye, and genuine attention to detail.
     </p>
 
     <p>
-      Those beliefs shaped the way he worked
-      and the reputation he earned.
+      Those beliefs shaped the way he worked and the reputation he earned.
     </p>
 
     <p>
-      Property management companies and homeowners
-      associations returned to him because they
-      recognized the craftsmanship and care
-      he brought to their grounds.
+      Property management companies and homeowners associations returned to him because they recognized the craftsmanship and care he brought to their grounds.
     </p>
 
     <p>
-      For Lyle, workmanship and reputation
-      were inseparable. Each completed property
-      was a reflection of his standards
-      and his name.
+      For Lyle, workmanship and reputation were inseparable. Each completed property was a reflection of his standards and his name.
     </p>
 
     <div class="subtle-divider"></div>
@@ -1347,65 +1352,45 @@ footer a {
     </h3>
 
     <p>
-      But the story of Lyle Olson Landscapes
-      wouldn't be complete without recognizing
-      the contributions of my mother,
-      <strong>Debra Jones</strong>.
+      But the story of Lyle Olson Landscapes wouldn't be complete without recognizing the contributions of my mother, <strong>Debra Jones</strong>.
     </p>
 
     <p>
-      My mother spent many years working right
-      alongside my father. She wasn't simply
-      helping from behind the scenes. She was
-      doing the same demanding, hands-on work
-      that came with building and maintaining
-      landscapes.
+      My mother spent many years working right alongside my father. She wasn't simply helping from behind the scenes. She was doing the same demanding, hands-on work that came with building and maintaining landscapes.
     </p>
 
     <p>
-      She shoveled rock, laid sod, planted shrubs,
-      and handled cleanup while my father worked
-      on the detailed trimming he was known for.
+      She shoveled rock, laid sod, planted shrubs, and handled cleanup while my father worked on the detailed trimming he was known for.
     </p>
 
     <p>
-      And she contributed something else that
-      complemented his talents.
+      And she contributed something else that complemented his talents.
     </p>
 
     <p>
-      My father could envision how he wanted
-      a landscape to look, but putting those
-      ideas onto paper wasn't his strongest skill.
-      My mother could draw and paint, and she
-      used that artistic ability to illustrate
-      the landscape designs he envisioned.
+      My father could envision how he wanted a landscape to look, but putting those ideas onto paper wasn't his strongest skill. My mother could draw and paint, and she used that artistic ability to illustrate the landscape designs he envisioned.
     </p>
 
     <p>
-      In that way, she helped take the ideas
-      in his mind and make them visible to others.
+      In that way, she helped take the ideas in his mind and make them visible to others.
     </p>
 
     <p>
-      They brought different abilities to the
-      work, and both contributed to the business
-      in ways that mattered.
+      They brought different abilities to the work, and both contributed to the business in ways that mattered.
     </p>
 
     <p>
-      Those years of working together became
-      part of the family history that would
-      eventually influence my own approach
-      to Olson Outdoor Services.
+      Those years of working together became part of the family history that would eventually influence my own approach to Olson Outdoor Services.
     </p>
 
   </div>
+
 </section>
 
 <!-- ==========================================
      LYLE OLSON QUOTATION
 ========================================== -->
+
 <section class="quote-section">
 
   <div class="quote-inner">
@@ -1415,8 +1400,7 @@ footer a {
     </div>
 
     <blockquote>
-      Pride in workmanship is the best
-      boss you will ever have.
+      Pride in workmanship is the best boss you will ever have.
     </blockquote>
 
     <div class="quote-credit">
@@ -1431,18 +1415,19 @@ footer a {
         loading="lazy">
 
       <figcaption>
-        The monarch butterfly holds a special
-        meaning in the Olson family story.
+        The monarch butterfly holds a special meaning in the Olson family story.
       </figcaption>
 
     </figure>
 
   </div>
+
 </section>
 
 <!-- ==========================================
      CHAPTER THREE — GROWING UP OLSON
 ========================================== -->
+
 <section class="section cream-section" id="childhood">
 
   <div class="reading-column story-text">
@@ -1454,135 +1439,89 @@ footer a {
     <h2>Three Sons and a Family Education</h2>
 
     <p>
-      Lyle Olson Landscapes was an independently
-      owned business, but its influence went
-      far beyond the properties it maintained.
+      Lyle Olson Landscapes was an independently owned business, but its influence went far beyond the properties it maintained.
     </p>
 
     <p>
-      It was also where Lyle's three sons
-      first learned about landscaping,
-      working hard, and taking responsibility
-      for a job.
+      It was also where Lyle's three sons first learned about landscaping, working hard, and taking responsibility for a job.
     </p>
 
     <p>
-      Their earliest experiences weren't always
-      exciting. Sometimes they involved waking
-      up much earlier than they wanted to,
-      getting into the work truck, and spending
-      the day accompanying their father to
-      properties around the Twin Cities.
+      Their earliest experiences weren't always exciting. Sometimes they involved waking up much earlier than they wanted to, getting into the work truck, and spending the day accompanying their father to properties around the Twin Cities.
     </p>
 
     <p>
-      For one of the boys, the bicycle his
-      father brought along in the truck
-      was an especially important part
-      of those days.
+      For one of the boys, the bicycle his father brought along in the truck was an especially important part of those days.
     </p>
 
     <p>
-      While the crew worked, there were
-      neighborhood friends to meet and
-      little adventures to discover.
+      While the crew worked, there were neighborhood friends to meet and little adventures to discover.
     </p>
 
     <p>
-      Occasionally, his father would hand
-      him five dollars and send him off on
-      his bicycle to a nearby gas station
-      to buy cold drinks for everyone.
+      Occasionally, his father would hand him five dollars and send him off on his bicycle to a nearby gas station to buy cold drinks for everyone.
     </p>
 
     <p>
-      Lyle even came up with a rather
-      memorable way of paying his
-      young helper.
+      Lyle even came up with a rather memorable way of paying his young helper.
     </p>
 
   </div>
 
   <div class="memory-highlight">
+
     <p>
-      He offered two dollars a day:
-      one dollar for helping with the work
-      and another dollar for staying
-      out of his hair.
+      He offered two dollars a day: one dollar for helping with the work and another dollar for staying out of his hair.
     </p>
+
   </div>
 
   <div class="reading-column story-text">
 
     <p>
-      That arrangement worked out quite
-      nicely for a young boy.
+      That arrangement worked out quite nicely for a young boy.
     </p>
 
     <p>
-      After saving fourteen dollars,
-      he was finally able to buy a
-      remote-controlled car from a
-      thrift store during a stop
-      on the way home.
+      After saving fourteen dollars, he was finally able to buy a remote-controlled car from a thrift store during a stop on the way home.
     </p>
 
     <p>
-      Those ordinary days would become
-      some of the most memorable parts
-      of growing up around his
-      father's business.
+      Those ordinary days would become some of the most memorable parts of growing up around his father's business.
     </p>
 
     <p>
-      As the boys grew older, their
-      involvement in the actual work
-      became more substantial.
+      As the boys grew older, their involvement in the actual work became more substantial.
     </p>
 
     <p>
-      Lyle's teaching style balanced patience
-      with old-fashioned firmness. His sons
-      were expected to pay attention,
-      recognize different shrubs, and
-      understand the reasons behind the
-      care each plant required.
+      Lyle's teaching style balanced patience with old-fashioned firmness. His sons were expected to pay attention, recognize different shrubs, and understand the reasons behind the care each plant required.
     </p>
 
     <p>
-      He was especially particular about
-      doing the work correctly.
+      He was especially particular about doing the work correctly.
     </p>
 
     <p>
-      He wanted his sons to understand
-      that every job carried his name,
-      and that his reputation depended
-      on the work they performed.
+      He wanted his sons to understand that every job carried his name, and that his reputation depended on the work they performed.
     </p>
 
     <p>
-      It was an education in the trade,
-      but also in accountability and
-      personal character.
+      It was an education in the trade, but also in accountability and personal character.
     </p>
 
     <p>
-      Looking back, I realize those days
-      were about more than learning a trade.
-      They helped form an appreciation for
-      the care and effort that goes into
-      doing a job well — something both
-      of my parents demonstrated
-      throughout my childhood.
+      Looking back, I realize those days were about more than learning a trade. They helped form an appreciation for the care and effort that goes into doing a job well — something both of my parents demonstrated throughout my childhood.
     </p>
 
   </div>
+
 </section>
 
 <!-- ==========================================
      CHAPTER FOUR — DEBRA JONES
 ========================================== -->
+
 <section class="section sage-section" id="family">
 
   <div class="reading-column story-text">
@@ -1594,31 +1533,19 @@ footer a {
     <h2>The Lessons of Two Parents</h2>
 
     <p class="section-intro">
-      My father's landscaping career is an
-      important part of my story. But to
-      understand the person I became,
-      you also have to know about
-      my mother, Debra Jones.
+      My father's landscaping career is an important part of my story. But to understand the person I became, you also have to know about my mother, Debra Jones.
     </p>
 
     <p>
-      My mother was a hardworking woman
-      with many different talents.
+      My mother was a hardworking woman with many different talents.
     </p>
 
     <p>
-      She could work alongside my father
-      shoveling rock and planting shrubs.
-      She could turn his landscape ideas
-      into drawings. She could create
-      beautiful quilts with remarkable
-      attention to detail.
+      She could work alongside my father shoveling rock and planting shrubs. She could turn his landscape ideas into drawings. She could create beautiful quilts with remarkable attention to detail.
     </p>
 
     <p>
-      And she would eventually introduce
-      me to a completely different world —
-      the world of professional trucking.
+      And she would eventually introduce me to a completely different world — the world of professional trucking.
     </p>
 
     <div class="mother-tribute">
@@ -1626,15 +1553,19 @@ footer a {
       <figure class="mother-portrait">
 
         <div class="portrait-frame">
+
           <img
             src="Debra_Jones.jpg"
             alt="Portrait of Debra Jones"
             loading="lazy">
+
         </div>
 
         <figcaption>
+
           Debra Jones
           <span>A Mother's Love and Influence</span>
+
         </figcaption>
 
       </figure>
@@ -1646,25 +1577,17 @@ footer a {
           <h3>Debra Jones</h3>
 
           <p>
-            My mother taught me something
-            that has remained important
-            throughout my life.
+            My mother taught me something that has remained important throughout my life.
           </p>
 
           <p>
             <strong>
-              Love isn't just a word.
-              It's something we demonstrate
-              through our actions.
+              Love isn't just a word. It's something we demonstrate through our actions.
             </strong>
           </p>
 
           <p>
-            Her example showed me that caring
-            for people is about being there
-            for them, putting in the effort,
-            and demonstrating that love
-            through what we do.
+            Her example showed me that caring for people is about being there for them, putting in the effort, and demonstrating that love through what we do.
           </p>
 
         </div>
@@ -1677,14 +1600,13 @@ footer a {
             loading="lazy">
 
           <figcaption>
-            The purple dragonfly is a personal
-            reminder of my mother's love,
-            strength, and lasting influence.
+            The purple dragonfly is a personal reminder of my mother's love, strength, and lasting influence.
           </figcaption>
 
         </figure>
 
       </div>
+
     </div>
 
     <div class="subtle-divider"></div>
@@ -1694,117 +1616,75 @@ footer a {
     </h3>
 
     <p>
-      My mother had a creative ability
-      that complemented my father's
-      knowledge of landscaping.
+      My mother had a creative ability that complemented my father's knowledge of landscaping.
     </p>
 
     <p>
-      He understood plants, their needs,
-      and how to envision a finished
-      landscape. She had the artistic
-      skill to draw those ideas onto paper.
+      He understood plants, their needs, and how to envision a finished landscape. She had the artistic skill to draw those ideas onto paper.
     </p>
 
     <p>
-      She didn't spend much of her personal
-      time drawing or painting, but she
-      used those abilities to help
-      my father's business.
+      She didn't spend much of her personal time drawing or painting, but she used those abilities to help my father's business.
     </p>
 
     <p>
-      Her own favorite form of creativity
-      was something different.
+      Her own favorite form of creativity was something different.
     </p>
 
     <p><strong>She loved quilting.</strong></p>
 
     <p>
-      My mother made some of the most beautiful
-      quilts. I remember falling asleep on
-      so many nights as a child to the
-      familiar sound of her sewing machine.
+      My mother made some of the most beautiful quilts. I remember falling asleep on so many nights as a child to the familiar sound of her sewing machine.
     </p>
 
     <p>
-      At the time, it was simply one of
-      the sounds of home. Today, it's
-      one of the memories of her
-      that has stayed with me.
+      At the time, it was simply one of the sounds of home. Today, it's one of the memories of her that has stayed with me.
     </p>
 
     <p>
-      There's one quilt in particular
-      that I still have.
+      There's one quilt in particular that I still have.
     </p>
 
     <p>
-      It's a floral design made up of
-      individual square sections. Inside
-      each square are flower-shaped pieces
-      of fabric, carefully stitched
-      together with precision.
+      It's a floral design made up of individual square sections. Inside each square are flower-shaped pieces of fabric, carefully stitched together with precision.
     </p>
 
     <p>
-      It has cream-colored buttons,
-      with little heart-shaped buttons
-      layered over round ones, and
-      a deep forest-green backing.
+      It has cream-colored buttons, with little heart-shaped buttons layered over round ones, and a deep forest-green backing.
     </p>
 
     <p>
-      I don't remember whether she made
-      it specifically for me or whether
-      it simply became mine over time.
-      What I do know is that it
-      became my favorite.
+      I don't remember whether she made it specifically for me or whether it simply became mine over time. What I do know is that it became my favorite.
     </p>
 
     <p>
-      It's worn and torn now from years
-      of use, and I've carefully packed
-      it away in hopes of someday
-      having it repaired.
+      It's worn and torn now from years of use, and I've carefully packed it away in hopes of someday having it repaired.
     </p>
 
     <div class="memory-note">
 
       <p>
         <strong>
-          To me, that quilt is more
-          than fabric and thread.
+          To me, that quilt is more than fabric and thread.
         </strong>
       </p>
 
       <p>
-        It's a piece of my mother's love
-        and craftsmanship that I
-        want to preserve.
+        It's a piece of my mother's love and craftsmanship that I want to preserve.
       </p>
 
     </div>
 
     <p>
-      I see a connection between the
-      precision my mother put into her
-      quilting and the attention my father
-      gave to the shrubs and landscapes
-      he maintained.
+      I see a connection between the precision my mother put into her quilting and the attention my father gave to the shrubs and landscapes he maintained.
     </p>
 
     <p>
-      They practiced different crafts,
-      but both taught me that
-      details matter.
+      They practiced different crafts, but both taught me that details matter.
     </p>
 
     <p>
-      And today, that shared appreciation
-      for quality workmanship is part of
-      what I want Olson Outdoor Services
-      to stand for.
+      And today, that shared appreciation for quality workmanship is part of what I want Olson Outdoor Services to stand for.
     </p>
 
     <div class="subtle-divider"></div>
@@ -1814,54 +1694,31 @@ footer a {
     </h3>
 
     <p>
-      While my mother spent years helping
-      my father with landscaping, her
-      primary job during much of my
-      childhood was driving a school bus.
+      While my mother spent years helping my father with landscaping, her primary job during much of my childhood was driving a school bus.
     </p>
 
     <p>
-      She drove for the bus company that
-      serviced the school I attended.
+      She drove for the bus company that serviced the school I attended.
     </p>
 
     <p>
-      Some of my earliest memories of
-      her working involve getting up
-      in the wee hours of the morning
-      on bitterly cold Minnesota days
-      so I could ride along with her.
+      Some of my earliest memories of her working involve getting up in the wee hours of the morning on bitterly cold Minnesota days so I could ride along with her.
     </p>
 
     <p>
-      I would climb onto the bus and
-      ride the entire morning route,
-      from the very first pickup
-      until she eventually dropped
-      me off at school.
+      I would climb onto the bus and ride the entire morning route, from the very first pickup until she eventually dropped me off at school.
     </p>
 
     <p>
-      Looking back, those mornings
-      were another example of how
-      much of my childhood was spent
-      accompanying my parents while
-      they worked.
+      Looking back, those mornings were another example of how much of my childhood was spent accompanying my parents while they worked.
     </p>
 
     <p>
-      With my father, I spent days
-      traveling between landscaping
-      properties. With my mother,
-      I spent early mornings riding
-      her school bus.
+      With my father, I spent days traveling between landscaping properties. With my mother, I spent early mornings riding her school bus.
     </p>
 
     <p>
-      And before long, her driving
-      career would take us much
-      farther than the neighborhoods
-      around my school.
+      And before long, her driving career would take us much farther than the neighborhoods around my school.
     </p>
 
     <div class="subtle-divider"></div>
@@ -1871,108 +1728,70 @@ footer a {
     </h3>
 
     <p>
-      When I was about fifteen or sixteen,
-      my mother's driving career
-      took another direction.
+      When I was about fifteen or sixteen, my mother's driving career took another direction.
     </p>
 
     <p>
-      She became a semi-truck driver,
-      traveling across the country,
-      and I began accompanying
-      her on some of those trips.
+      She became a semi-truck driver, traveling across the country, and I began accompanying her on some of those trips.
     </p>
 
     <p>
-      Sometimes I would spend weeks
-      out on the road with her.
-      We traveled from one corner
-      of the country to another,
-      even making trips into Canada.
+      Sometimes I would spend weeks out on the road with her. We traveled from one corner of the country to another, even making trips into Canada.
     </p>
 
     <p>
-      Some of my most vivid memories
-      aren't necessarily of the places
-      we visited, but of the sights,
-      sounds, and smells that came
-      with life on the road.
+      Some of my most vivid memories aren't necessarily of the places we visited, but of the sights, sounds, and smells that came with life on the road.
     </p>
 
     <div class="memory-note">
 
       <p>
         <strong>
-          The unmistakable smell
-          of diesel in the morning.
+          The unmistakable smell of diesel in the morning.
         </strong>
       </p>
 
       <p>
-        The quiet, steady rumble of
-        semi-trucks idling through the
-        night in truck-stop parking lots.
+        The quiet, steady rumble of semi-trucks idling through the night in truck-stop parking lots.
       </p>
 
       <p>
-        Sleeping in the top bunk
-        of my mother's semi, surrounded
-        by those familiar sounds.
+        Sleeping in the top bunk of my mother's semi, surrounded by those familiar sounds.
       </p>
 
     </div>
 
     <p>
-      Those experiences became
-      a part of me.
+      Those experiences became a part of me.
     </p>
 
     <p>
-      What began as riding along with
-      my mom eventually became an
-      interest in trucking that
-      stayed with me as I grew older.
+      What began as riding along with my mom eventually became an interest in trucking that stayed with me as I grew older.
     </p>
 
     <p>
-      In 2013, I attended commercial
-      driving school and obtained
-      my CDL, beginning a professional
-      driving career inspired by
-      the years I spent alongside her.
+      In 2013, I attended commercial driving school and obtained my CDL, beginning a professional driving career inspired by the years I spent alongside her.
     </p>
 
     <p>
-      And today, I still drive
-      a semi-truck professionally.
+      And today, I still drive a semi-truck professionally.
     </p>
 
     <p>
-      Every time I think about how
-      that career began, I come back
-      to those mornings on her school
-      bus and the weeks I spent
-      traveling the country with her.
+      Every time I think about how that career began, I come back to those mornings on her school bus and the weeks I spent traveling the country with her.
     </p>
 
     <p>
-      Just as my father introduced me
-      to the world of landscaping,
-      my mother introduced me
-      to the world of trucking.
+      Just as my father introduced me to the world of landscaping, my mother introduced me to the world of trucking.
     </p>
 
     <p>
-      Neither path was simply
-      something I learned about
-      from a distance.
+      Neither path was simply something I learned about from a distance.
     </p>
 
     <p>
       <strong>
-        I grew up experiencing both
-        of them beside the people
-        who inspired me most.
+        I grew up experiencing both of them beside the people who inspired me most.
       </strong>
     </p>
 
@@ -1983,68 +1802,47 @@ footer a {
     </h3>
 
     <p>
-      My mother and father both instilled
-      in me the importance of craftsmanship,
-      attention to detail, and taking
-      pride in good work.
+      My mother and father both instilled in me the importance of craftsmanship, attention to detail, and taking pride in good work.
     </p>
 
     <p>
-      From my father, I learned about
-      landscaping, horticulture, responsibility,
-      and the value of establishing a
-      reputation through the work you do.
+      From my father, I learned about landscaping, horticulture, responsibility, and the value of establishing a reputation through the work you do.
     </p>
 
     <p>
-      From my mother, I learned through
-      her hard work, her creativity,
-      her love, and the determination
-      she brought to the different
-      paths she pursued.
+      From my mother, I learned through her hard work, her creativity, her love, and the determination she brought to the different paths she pursued.
     </p>
 
     <p>
-      But neither parent taught
-      those values alone.
+      But neither parent taught those values alone.
     </p>
 
     <p>
-      Both showed me the importance of
-      making an effort, paying attention
-      to the details, and doing
-      something well.
+      Both showed me the importance of making an effort, paying attention to the details, and doing something well.
     </p>
 
     <p>
-      They helped shape the person
-      who would one day establish
-      Olson Outdoor Services LLC.
+      They helped shape the person who would one day establish Olson Outdoor Services LLC.
     </p>
 
     <p>
-      My father retired from his
-      landscaping business around 2010,
-      ending a professional career
-      shaped by decades of dedication
-      to his trade.
+      My father retired from his landscaping business around 2010, ending a professional career shaped by decades of dedication to his trade.
     </p>
 
     <p>He passed away in 2019.</p>
 
     <p>
-      The lessons he taught, along with
-      the lessons my mother passed down
-      through her own work and example,
-      are still part of my life today.
+      The lessons he taught, along with the lessons my mother passed down through her own work and example, are still part of my life today.
     </p>
 
   </div>
+
 </section>
 
 <!-- ==========================================
      CHAPTER FIVE — A NEW GENERATION
 ========================================== -->
+
 <section class="section owner-section" id="new-chapter">
 
   <div class="container">
@@ -2069,112 +1867,69 @@ footer a {
       <div class="story-text">
 
         <p class="section-intro">
-          Growing up around my father's landscaping
-          business gave me years of hands-on experience
-          and knowledge that I didn't fully appreciate
-          until much later in life.
+          Growing up around my father's landscaping business gave me years of hands-on experience and knowledge that I didn't fully appreciate until much later in life.
         </p>
 
         <p>
-          But the lessons that stayed with
-          me went beyond knowing how
-          to maintain a landscape.
+          But the lessons that stayed with me went beyond knowing how to maintain a landscape.
         </p>
 
         <p>
-          I remembered the relationships my
-          father developed with property
-          managers and homeowners associations.
+          I remembered the relationships my father developed with property managers and homeowners associations.
         </p>
 
         <p>
-          His customers knew who he was.
-          They trusted his experience,
-          appreciated his judgment,
-          and understood the effort
-          he put into their properties.
+          His customers knew who he was. They trusted his experience, appreciated his judgment, and understood the effort he put into their properties.
         </p>
 
         <p>
-          Over time, I came to value
-          those relationships and
-          the workmanship that
-          supported them.
+          Over time, I came to value those relationships and the workmanship that supported them.
         </p>
 
         <p>
-          I also came to recognize
-          how special my father's
-          knowledge was.
+          I also came to recognize how special my father's knowledge was.
         </p>
 
         <p>
-          He understood different plants,
-          their individual needs, and
-          the importance of doing quality
-          work instead of simply
-          finishing a task.
+          He understood different plants, their individual needs, and the importance of doing quality work instead of simply finishing a task.
         </p>
 
         <p>
-          Those were skills I wanted
-          to carry forward, and I
-          began imagining how I could
-          build something meaningful myself.
+          Those were skills I wanted to carry forward, and I began imagining how I could build something meaningful myself.
         </p>
 
         <p>
-          That realization helped inspire
-          the creation of
-          <strong>Olson Outdoor Services LLC.</strong>
+          That realization helped inspire the creation of <strong>Olson Outdoor Services LLC.</strong>
         </p>
 
         <p>
-          The road to this point hasn't
-          always been easy or straightforward.
+          The road to this point hasn't always been easy or straightforward.
         </p>
 
         <p>
-          Life has brought difficult
-          experiences, unexpected changes,
-          and periods when I wasn't sure
-          where I was headed.
+          Life has brought difficult experiences, unexpected changes, and periods when I wasn't sure where I was headed.
         </p>
 
         <p>
-          But along the way, I began
-          to understand that the values
-          my parents taught me had
-          remained with me.
+          But along the way, I began to understand that the values my parents taught me had remained with me.
         </p>
 
         <p><strong>They were still there.</strong></p>
 
         <p>
-          My father's insistence on quality
-          work and the importance of protecting
-          your name and reputation.
+          My father's insistence on quality work and the importance of protecting your name and reputation.
         </p>
 
         <p>
-          My mother's example of showing genuine
-          love through actions, her creativity
-          and determination, and the dedication
-          she brought to her work.
+          My mother's example of showing genuine love through actions, her creativity and determination, and the dedication she brought to her work.
         </p>
 
         <p>
-          And both parents' attention to detail,
-          willingness to work hard, and pride
-          in what they created.
+          And both parents' attention to detail, willingness to work hard, and pride in what they created.
         </p>
 
         <p>
-          I may have needed time to recognize
-          the depth of those lessons, but
-          they are now an important part
-          of the life and business
-          I'm building.
+          I may have needed time to recognize the depth of those lessons, but they are now an important part of the life and business I'm building.
         </p>
 
         <h3 class="story-subheading">
@@ -2182,68 +1937,43 @@ footer a {
         </h3>
 
         <p>
-          Today, there's something particularly
-          meaningful about the direction
-          my life has taken.
+          Today, there's something particularly meaningful about the direction my life has taken.
         </p>
 
         <p>
-          I drive a semi-truck professionally,
-          following the career path my mother
-          introduced me to years ago.
+          I drive a semi-truck professionally, following the career path my mother introduced me to years ago.
         </p>
 
         <p>
-          And I own and operate Olson Outdoor
-          Services LLC, working in the trade
-          my father first introduced me
-          to as a child.
+          And I own and operate Olson Outdoor Services LLC, working in the trade my father first introduced me to as a child.
         </p>
 
         <p>
-          In many ways, I have followed
-          two different paths that helped
-          shape my childhood.
+          In many ways, I have followed two different paths that helped shape my childhood.
         </p>
 
         <p>
-          Sometimes I find myself feeling
-          pulled between those two worlds.
+          Sometimes I find myself feeling pulled between those two worlds.
         </p>
 
         <p>
-          When I'm driving truck, I think
-          about my mother's influence.
-          When I'm working on OOS, I think
-          about the business my father built
-          and the knowledge he passed down.
+          When I'm driving truck, I think about my mother's influence. When I'm working on OOS, I think about the business my father built and the knowledge he passed down.
         </p>
 
         <p>
-          But I've come to recognize that
-          their influences aren't limited
-          to the type of work I'm doing
-          on any particular day.
+          But I've come to recognize that their influences aren't limited to the type of work I'm doing on any particular day.
         </p>
 
         <p>
-          Both are part of who I am,
-          and both have helped shape
-          the standards I want to carry
-          into my own business.
+          Both are part of who I am, and both have helped shape the standards I want to carry into my own business.
         </p>
 
         <p>
-          I hold onto a personal hope that
-          someday those two paths might come
-          together in an even more meaningful way.
+          I hold onto a personal hope that someday those two paths might come together in an even more meaningful way.
         </p>
 
         <p>
-          For now, I'm proud to keep building
-          something of my own while carrying
-          forward the lessons both
-          parents taught me.
+          For now, I'm proud to keep building something of my own while carrying forward the lessons both parents taught me.
         </p>
 
         <div class="subtle-divider"></div>
@@ -2253,76 +1983,48 @@ footer a {
         </h3>
 
         <p>
-          Olson Outdoor Services is not a
-          business I inherited, nor is it
-          a continuation of Lyle
-          Olson Landscapes.
+          Olson Outdoor Services is not a business I inherited, nor is it a continuation of Lyle Olson Landscapes.
         </p>
 
         <p>
-          It is a new and independently owned
-          company influenced by the experiences,
-          principles, and family history
-          that preceded it.
+          It is a new and independently owned company influenced by the experiences, principles, and family history that preceded it.
         </p>
 
         <p>
-          I want to develop lasting professional
-          relationships with the people who
-          trust me with their properties.
+          I want to develop lasting professional relationships with the people who trust me with their properties.
         </p>
 
         <p>
-          Whether I'm working with a property
-          manager, an HOA, or an individual
-          homeowner, I want my customers
-          to know who they're dealing with.
+          Whether I'm working with a property manager, an HOA, or an individual homeowner, I want my customers to know who they're dealing with.
         </p>
 
         <p>
-          I want them to feel comfortable
-          reaching out with questions and
-          to know that their concerns
-          matter to me.
+          I want them to feel comfortable reaching out with questions and to know that their concerns matter to me.
         </p>
 
         <p>
-          My father's belief in craftsmanship
-          influences the way I approach
-          property maintenance.
+          My father's belief in craftsmanship influences the way I approach property maintenance.
         </p>
 
         <p>
-          My mother's hard work, creativity,
-          and example of showing care through
-          actions remind me that the way we
-          treat people matters just as much.
+          My mother's hard work, creativity, and example of showing care through actions remind me that the way we treat people matters just as much.
         </p>
 
         <p>
-          And the attention to detail
-          I learned from both of them
-          is something I want reflected
-          in the work OOS performs.
+          And the attention to detail I learned from both of them is something I want reflected in the work OOS performs.
         </p>
 
         <p>
-          I don't measure success simply
-          by the number of properties
-          under contract.
+          I don't measure success simply by the number of properties under contract.
         </p>
 
         <p>
-          I measure it through the trust,
-          professional relationships,
-          and reputation I build over time.
+          I measure it through the trust, professional relationships, and reputation I build over time.
         </p>
 
         <p>
           <strong>
-            To me, that's how Olson Outdoor
-            Services becomes more than just
-            another property maintenance company.
+            To me, that's how Olson Outdoor Services becomes more than just another property maintenance company.
           </strong>
         </p>
 
@@ -2331,26 +2033,33 @@ footer a {
       <figure class="owner-photo">
 
         <div class="portrait-frame">
+
           <img
             src="Truley_Blue_shirt.jpg"
             alt="Truley Olson, owner of Olson Outdoor Services LLC"
             loading="lazy">
+
         </div>
 
         <figcaption>
+
           Truley Olson
           <span>Owner · Olson Outdoor Services LLC</span>
+
         </figcaption>
 
       </figure>
 
     </div>
+
   </div>
+
 </section>
 
 <!-- ==========================================
      PERSONAL ACKNOWLEDGMENTS
 ========================================== -->
+
 <section class="section thanks-section" id="thanks">
 
   <div class="thanks-inner">
@@ -2366,9 +2075,7 @@ footer a {
       <div class="accent-line"></div>
 
       <p>
-        A special acknowledgment to the family,
-        friends, and loved ones who have helped
-        make this new chapter possible.
+        A special acknowledgment to the family, friends, and loved ones who have helped make this new chapter possible.
       </p>
 
     </div>
@@ -2376,50 +2083,29 @@ footer a {
     <div class="thanks-card">
 
       <p>
-        While Olson Outdoor Services carries
-        my family name, the journey of building
-        this business has never been mine alone.
+        While Olson Outdoor Services carries my family name, the journey of building this business has never been mine alone.
       </p>
 
       <p>
-        I want to take a moment to recognize
-        some of the people who have believed
-        in me, encouraged me, and stood
-        beside me throughout my journey.
+        I want to take a moment to recognize some of the people who have believed in me, encouraged me, and stood beside me throughout my journey.
       </p>
 
       <p>
-        To my brother,
-        <strong>Darin Olson</strong>,
-        thank you for your continued support
-        and encouragement. Family means a
-        great deal to me, and knowing I have
-        your support is something
-        I genuinely appreciate.
+        To my brother, <strong>Darin Olson</strong>, thank you for your continued support and encouragement. Family means a great deal to me, and knowing I have your support is something I genuinely appreciate.
       </p>
 
       <p>
-        To my good friends
-        <strong>
-          Brad S., Mark W., Chandler H.,
-          Miles J., and Brenda E.
-        </strong>,
-        I want to personally thank each of you.
-        Your friendship, encouragement, and
-        support have meant more to me
-        than you may realize.
+        To my good friends <strong>Brad S., Mark W., Chandler H., Miles J., and Brenda E.</strong>, I want to personally thank each of you. Your friendship, encouragement, and support have meant more to me than you may realize.
       </p>
 
       <p>
-        And to my other close friends who
-        have stood beside me along the way,
-        please know that your support
-        hasn't gone unnoticed.
+        And to my other close friends who have stood beside me along the way, please know that your support hasn't gone unnoticed.
       </p>
 
       <!-- ===================================
            SPECIAL DEDICATION TO DAENA
       =================================== -->
+
       <section class="special-thanks son-tribute"
                aria-labelledby="daena-title">
 
@@ -2428,54 +2114,31 @@ footer a {
         </h3>
 
         <p>
-          And to my son, <strong>Daena</strong>,
-          if there's one thing I hope you learn
-          from watching my journey, it's that
-          where you find yourself in life
-          doesn't have to determine
-          where you end up.
+          And to my son, <strong>Daena</strong>, if there's one thing I hope you learn from watching my journey, it's that where you find yourself in life doesn't have to determine where you end up.
         </p>
 
         <p>
-          Life isn't always going to be easy.
-          You're going to face challenges,
-          make mistakes, and experience
-          moments that test everything
-          you've got.
+          Life isn't always going to be easy. You're going to face challenges, make mistakes, and experience moments that test everything you've got.
         </p>
 
         <p>
-          But no matter how far life knocks
-          you down, you can always find the
-          strength to get back up, dust
-          yourself off, and build
-          something better.
+          But no matter how far life knocks you down, you can always find the strength to get back up, dust yourself off, and build something better.
         </p>
 
         <p>
-          I hope that as you watch me work
-          toward building Olson Outdoor Services,
-          you'll understand that success isn't
-          about never falling. It's about
-          refusing to let your lowest moments
-          define the rest of your life.
+          I hope that as you watch me work toward building Olson Outdoor Services, you'll understand that success isn't about never falling. It's about refusing to let your lowest moments define the rest of your life.
         </p>
 
         <p class="rose-message">
+
           <strong>
-            You can go through the worst of
-            life's circumstances and still
-            come out the other side
-            smelling like a rose.
+            You can go through the worst of life's circumstances and still come out the other side smelling like a rose.
           </strong>
+
         </p>
 
         <p>
-          And if my journey teaches you even
-          a little of that, then I'll have
-          accomplished something far more
-          meaningful than simply
-          building a business.
+          And if my journey teaches you even a little of that, then I'll have accomplished something far more meaningful than simply building a business.
         </p>
 
       </section>
@@ -2483,47 +2146,31 @@ footer a {
       <!-- ===================================
            SPECIAL THANKS TO SAMANTHA
       =================================== -->
+
       <div class="special-thanks">
 
         <h3>To Samantha</h3>
 
         <p>
-          And to my girlfriend,
-          <strong>Samantha</strong>,
-          I want to give a particularly
-          heartfelt thank-you.
+          And to my girlfriend, <strong>Samantha</strong>, I want to give a particularly heartfelt thank-you.
         </p>
 
         <p>
-          For the past two years, you've
-          continued to encourage me,
-          challenge me, and push me
-          to become a better person
-          every single day.
+          For the past two years, you've continued to encourage me, challenge me, and push me to become a better person every single day.
         </p>
 
         <p>
-          You've believed in my potential
-          and encouraged me to keep moving
-          forward, even when the road
-          hasn't always been easy.
+          You've believed in my potential and encouraged me to keep moving forward, even when the road hasn't always been easy.
         </p>
 
         <p>
-          Your support has played an important
-          part in the person I'm working to
-          become, and I am deeply grateful
-          to have you beside me.
+          Your support has played an important part in the person I'm working to become, and I am deeply grateful to have you beside me.
         </p>
 
       </div>
 
       <p>
-        Starting Olson Outdoor Services
-        is about more than building a business.
-        It's about personal growth, purpose,
-        and creating something that I can
-        genuinely be proud of.
+        Starting Olson Outdoor Services is about more than building a business. It's about personal growth, purpose, and creating something that I can genuinely be proud of.
       </p>
 
       <div class="thanks-closing">
@@ -2542,11 +2189,13 @@ footer a {
     </div>
 
   </div>
+
 </section>
 
 <!-- ==========================================
      CHAPTER SIX — THE ROOTS THAT REMAIN
 ========================================== -->
+
 <section class="section ending" id="roots">
 
   <div class="reading-column story-text">
@@ -2558,147 +2207,91 @@ footer a {
     <h2>The Roots That Remain</h2>
 
     <p>
-      Sometimes the influence of people
-      we love feels especially close,
-      even when they can no longer
-      stand beside us.
+      Sometimes the influence of people we love feels especially close, even when they can no longer stand beside us.
     </p>
 
     <p>
-      For me, a monarch butterfly is
-      a meaningful reminder of my father.
+      For me, a monarch butterfly is a meaningful reminder of my father.
     </p>
 
     <p>
-      Seeing one brings back memories
-      of him, the years we spent together,
-      and everything he tried to teach me.
+      Seeing one brings back memories of him, the years we spent together, and everything he tried to teach me.
     </p>
 
     <p>
-      A dragonfly carries similar meaning
-      when I think of my mother.
+      A dragonfly carries similar meaning when I think of my mother.
     </p>
 
     <p>
-      It reminds me of her strength,
-      her love, and the comfort
-      she has given me.
+      It reminds me of her strength, her love, and the comfort she has given me.
     </p>
 
     <p>
-      I also carry very different, everyday
-      memories of both my parents.
+      I also carry very different, everyday memories of both my parents.
     </p>
 
     <p>
-      My father carefully shaping shrubs,
-      explaining the difference between
-      plants, and reminding his sons
-      to take pride in their work.
+      My father carefully shaping shrubs, explaining the difference between plants, and reminding his sons to take pride in their work.
     </p>
 
     <p>
-      My mother at her sewing machine,
-      creating quilts one careful
-      stitch at a time.
+      My mother at her sewing machine, creating quilts one careful stitch at a time.
     </p>
 
     <p>
-      The cold mornings riding her school
-      bus and the distant rumble of diesel
-      engines as I slept in the top bunk
-      of her semi.
+      The cold mornings riding her school bus and the distant rumble of diesel engines as I slept in the top bunk of her semi.
     </p>
 
     <p>
-      Those memories may seem ordinary
-      to someone else. To me, they are
-      reminders of the experiences
-      that made me who I am.
+      Those memories may seem ordinary to someone else. To me, they are reminders of the experiences that made me who I am.
     </p>
 
     <p>
-      I sometimes think about how my
-      father would feel seeing the
-      company I'm building today.
+      I sometimes think about how my father would feel seeing the company I'm building today.
     </p>
 
     <p>
-      I hope that he would recognize
-      his influence in the way I work,
-      even if my journey here was
-      far from a straight path.
+      I hope that he would recognize his influence in the way I work, even if my journey here was far from a straight path.
     </p>
 
     <p>
-      And when I think of my mother,
-      I recognize how much of her
-      influence continues through
-      my own working life.
+      And when I think of my mother, I recognize how much of her influence continues through my own working life.
     </p>
 
     <p>
-      My parents each taught me valuable
-      lessons, and together they gave
-      me a foundation that reaches
-      far beyond either profession.
+      My parents each taught me valuable lessons, and together they gave me a foundation that reaches far beyond either profession.
     </p>
 
     <p>
-      I'm not trying to recreate my
-      father's landscaping business
-      or claim that I do
-      everything perfectly.
+      I'm not trying to recreate my father's landscaping business or claim that I do everything perfectly.
     </p>
 
     <p>
-      Instead, I'm trying to put the
-      values both of my parents taught
-      me into practice in my own life.
+      Instead, I'm trying to put the values both of my parents taught me into practice in my own life.
     </p>
 
     <p>
-      My father started with an old
-      pickup truck and a few shovels,
-      believing that honest work and
-      craftsmanship could establish
-      a respected name.
+      My father started with an old pickup truck and a few shovels, believing that honest work and craftsmanship could establish a respected name.
     </p>
 
     <p>
-      My mother showed me that determination,
-      creativity, and care could take many
-      forms, whether through physical work,
-      something carefully made by hand,
-      or a career spent traveling the road.
+      My mother showed me that determination, creativity, and care could take many forms, whether through physical work, something carefully made by hand, or a career spent traveling the road.
     </p>
 
     <p>
-      Today, I carry pieces of both
-      those stories into my own.
+      Today, I carry pieces of both those stories into my own.
     </p>
 
     <p>
-      And while I don't know exactly
-      where the future will lead,
-      I hold onto a hope that the
-      paths they helped me discover
-      may someday come together in
-      an even more meaningful way.
+      And while I don't know exactly where the future will lead, I hold onto a hope that the paths they helped me discover may someday come together in an even more meaningful way.
     </p>
 
     <p>
-      Until then, every property I maintain,
-      every professional relationship I build,
-      and every opportunity to do something
-      well is another chance to honor
-      what they taught me.
+      Until then, every property I maintain, every professional relationship I build, and every opportunity to do something well is another chance to honor what they taught me.
     </p>
 
     <p>
-      That's the foundation I'm building
-      Olson Outdoor Services LLC upon.
+      That's the foundation I'm building Olson Outdoor Services LLC upon.
     </p>
 
   </div>
@@ -2706,10 +2299,7 @@ footer a {
   <div class="ending-emphasis">
 
     <p>
-      The Olson name is on the work I do today.
-      But behind that name are the lessons,
-      love, and craftsmanship of both
-      my parents.
+      The Olson name is on the work I do today. But behind that name are the lessons, love, and craftsmanship of both my parents.
     </p>
 
     <p class="final-line">
@@ -2717,11 +2307,13 @@ footer a {
     </p>
 
   </div>
+
 </section>
 
 <!-- ==========================================
      CONTACT
 ========================================== -->
+
 <section class="contact-section" id="contact">
 
   <div class="contact-inner">
@@ -2733,11 +2325,7 @@ footer a {
     <h2>Let's Talk About Your Property.</h2>
 
     <p>
-      Whether you manage a homeowners association,
-      commercial property, or your own home,
-      Olson Outdoor Services welcomes the
-      opportunity to discuss your outdoor
-      maintenance needs.
+      Whether you manage a homeowners association, commercial property, or your own home, Olson Outdoor Services welcomes the opportunity to discuss your outdoor maintenance needs.
     </p>
 
     <div class="contact-details">
@@ -2755,8 +2343,7 @@ footer a {
     </div>
 
     <p>
-      Request an estimate online or contact
-      OOS directly by phone, text, or email.
+      Request an estimate online or contact OOS directly by phone, text, or email.
     </p>
 
     <div class="action-row">
@@ -2784,6 +2371,7 @@ footer a {
     </div>
 
   </div>
+
 </section>
 
 </main>
@@ -2791,6 +2379,7 @@ footer a {
 <!-- ==========================================
      FOOTER
 ========================================== -->
+
 <footer>
 
   <p>
@@ -2802,10 +2391,12 @@ footer a {
   </p>
 
   <p>
+
     <a href="index.html">Home</a>
     <a href="index.html#services">Services</a>
     <a href="request-estimate.html">Request an Estimate</a>
     <a href="#top">Back to Top ↑</a>
+
   </p>
 
   <p>
@@ -2815,6 +2406,10 @@ footer a {
 
 </footer>
 
+<!-- ==========================================
+     EXISTING PAGE FUNCTIONALITY
+========================================== -->
+
 <script>
 "use strict";
 
@@ -2823,9 +2418,13 @@ document.getElementById("year").textContent =
 
 document.querySelectorAll(".mobile-links a")
   .forEach(function(link) {
+
     link.addEventListener("click", function() {
+
       document.querySelector(".mobile-menu").open = false;
+
     });
+
   });
 </script>
 
