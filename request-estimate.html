@@ -5,9 +5,17 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#F6EFE6">
+
   <title>Request an Estimate | Olson Outdoor Services LLC</title>
+
   <meta name="description" content="Request a free estimate for lawn care, snow and ice management, and seasonal property maintenance from Olson Outdoor Services LLC in the Twin Cities Metro.">
+
   <style>
+
+    /* ==================================
+       OOS BRAND COLORS
+    ================================== */
+
     :root {
       --cream: #F6EFE6;
       --navy: #102C54;
@@ -68,7 +76,10 @@
 
     p { margin: 0 0 16px; }
 
-    /* Sticky navigation */
+    /* ==================================
+       STICKY NAVIGATION
+    ================================== */
+
     .site-header {
       position: sticky;
       top: 0;
@@ -138,7 +149,10 @@
 
     .mobile-menu { display: none; }
 
-    /* Buttons */
+    /* ==================================
+       BUTTONS
+    ================================== */
+
     .button {
       display: inline-flex;
       align-items: center;
@@ -162,7 +176,9 @@
       color: white !important;
     }
 
-    .button-primary:hover { background: #254A78; }
+    .button-primary:hover {
+      background: #254A78;
+    }
 
     .button-outline {
       background: transparent;
@@ -170,14 +186,19 @@
       color: var(--navy);
     }
 
-    .button-outline:hover { background: #E1E9E5; }
+    .button-outline:hover {
+      background: #E1E9E5;
+    }
 
     .button:disabled {
       opacity: .6;
       cursor: progress;
     }
 
-    /* Heading and phone/text alternative */
+    /* ==================================
+       PAGE HEADING
+    ================================== */
+
     .page-hero {
       padding: 75px 7% 55px;
       text-align: center;
@@ -205,7 +226,9 @@
       margin: 25px auto;
     }
 
-    .hero-inner p { font-size: 18px; }
+    .hero-inner p {
+      font-size: 18px;
+    }
 
     .service-area {
       display: inline-block;
@@ -217,6 +240,10 @@
       font-size: 14px;
       font-weight: 600;
     }
+
+    /* ==================================
+       PERSONAL CONTACT ALTERNATIVES
+    ================================== */
 
     .personal-contact {
       padding: 0 6% 45px;
@@ -253,7 +280,10 @@
       flex-shrink: 0;
     }
 
-    /* Estimate form */
+    /* ==================================
+       ESTIMATE FORM
+    ================================== */
+
     .form-section {
       padding: 10px 6% 90px;
     }
@@ -274,7 +304,9 @@
       border-bottom: 1px solid var(--border);
     }
 
-    .form-heading h2 { margin-bottom: 12px; }
+    .form-heading h2 {
+      margin-bottom: 12px;
+    }
 
     .form-heading p {
       color: var(--slate);
@@ -293,7 +325,9 @@
       font-weight: 700;
     }
 
-    .form-group { margin-bottom: 38px; }
+    .form-group {
+      margin-bottom: 38px;
+    }
 
     .group-title {
       font-family: Georgia, serif;
@@ -319,9 +353,12 @@
       min-width: 0;
     }
 
-    .field-grid .field { margin-bottom: 0; }
+    .field-grid .field {
+      margin-bottom: 0;
+    }
 
-    label, .field-label {
+    label,
+    .field-label {
       display: block;
       color: var(--navy);
       font-size: 14px;
@@ -366,6 +403,10 @@
       line-height: 1.5;
     }
 
+    /* ==================================
+       RADIO BUTTONS AND CHECKBOXES
+    ================================== */
+
     .choice-grid {
       display: grid;
       grid-template-columns: repeat(2,minmax(0,1fr));
@@ -389,7 +430,9 @@
       margin-bottom: 0;
     }
 
-    .choice:hover { background: #EBF0EA; }
+    .choice:hover {
+      background: #EBF0EA;
+    }
 
     .choice:has(input:checked) {
       background: var(--pale-sage);
@@ -405,7 +448,9 @@
       margin: 0;
     }
 
-    .choice span { line-height: 1.4; }
+    .choice span {
+      line-height: 1.4;
+    }
 
     .choice-grid.three-options {
       grid-template-columns: repeat(3,minmax(0,1fr));
@@ -418,7 +463,13 @@
       min-width: 0;
     }
 
-    legend { padding: 0; }
+    legend {
+      padding: 0;
+    }
+
+    /* ==================================
+       ADAPTIVE PROPERTY QUESTIONS
+    ================================== */
 
     .dynamic-fields {
       background: #F5F7F3;
@@ -428,8 +479,17 @@
       margin: 19px 0 0;
     }
 
-    .dynamic-fields .field:last-child { margin-bottom: 0; }
-    .dynamic-fields .field-grid { margin-bottom: 0; }
+    .dynamic-fields .field:last-child {
+      margin-bottom: 0;
+    }
+
+    .dynamic-fields .field-grid {
+      margin-bottom: 0;
+    }
+
+    /* ==================================
+       PROPERTY PHOTO UPLOAD
+    ================================== */
 
     .photo-upload {
       padding: 24px;
@@ -438,7 +498,9 @@
       border-radius: 9px;
     }
 
-    .photo-upload label { margin-bottom: 12px; }
+    .photo-upload label {
+      margin-bottom: 12px;
+    }
 
     .photo-upload input {
       max-width: 100%;
@@ -463,6 +525,10 @@
       margin-top: 13px;
       margin-bottom: 0;
     }
+
+    /* ==================================
+       FORM SUBMISSION
+    ================================== */
 
     .submit-area {
       padding-top: 28px;
@@ -494,6 +560,10 @@
       background: #FFF0EE;
       border: 1px solid #E2AAA4;
     }
+
+    /* ==================================
+       CUSTOMER CONFIRMATION SCREEN
+    ================================== */
 
     .success-screen {
       max-width: 930px;
@@ -533,6 +603,10 @@
       margin-top: 30px;
     }
 
+    /* ==================================
+       FOOTER
+    ================================== */
+
     footer {
       padding: 35px 6%;
       background: #0B213F;
@@ -541,24 +615,38 @@
       font-size: 13px;
     }
 
-    footer p { margin: 5px 0; }
+    footer p {
+      margin: 5px 0;
+    }
 
     footer a {
       color: #DEE7F0;
       margin: 0 8px;
     }
 
+    /* ==================================
+       TABLET RESPONSIVENESS
+    ================================== */
+
     @media (max-width: 1030px) {
-      .desktop-nav { gap: 15px; }
-      .brand img { width: 145px; }
+
+      .desktop-nav {
+        gap: 15px;
+      }
+
+      .brand img {
+        width: 145px;
+      }
 
       .contact-panel {
         flex-direction: column;
         align-items: flex-start;
       }
+
     }
 
     @media (max-width: 800px) {
+
       .nav-inner {
         min-height: 78px;
         padding: 5px 5%;
@@ -569,7 +657,9 @@
         height: 75px;
       }
 
-      .desktop-nav { display: none; }
+      .desktop-nav {
+        display: none;
+      }
 
       .mobile-menu {
         display: block;
@@ -610,21 +700,49 @@
         background: var(--pale-sage);
       }
 
-      .form-shell { padding: 35px 28px; }
-      .contact-panel { padding: 28px; }
+      .form-shell {
+        padding: 35px 28px;
+      }
+
+      .contact-panel {
+        padding: 28px;
+      }
 
       .choice-grid.three-options {
         grid-template-columns: repeat(2,minmax(0,1fr));
       }
+
     }
 
+    /* ==================================
+       MOBILE RESPONSIVENESS
+    ================================== */
+
     @media (max-width: 570px) {
-      .page-hero { padding: 55px 7% 35px; }
-      .hero-inner p { font-size: 16px; }
-      .contact-actions { width: 100%; }
-      .contact-actions .button { flex: 1; }
-      .form-section { padding: 5px 5% 65px; }
-      .form-shell { padding: 30px 20px; }
+
+      .page-hero {
+        padding: 55px 7% 35px;
+      }
+
+      .hero-inner p {
+        font-size: 16px;
+      }
+
+      .contact-actions {
+        width: 100%;
+      }
+
+      .contact-actions .button {
+        flex: 1;
+      }
+
+      .form-section {
+        padding: 5px 5% 65px;
+      }
+
+      .form-shell {
+        padding: 30px 20px;
+      }
 
       .field-grid,
       .choice-grid,
@@ -632,67 +750,153 @@
         grid-template-columns: 1fr;
       }
 
-      .group-title { font-size: 23px; }
-      .success-screen { padding: 45px 22px; }
-      .success-actions { flex-direction: column; }
-      .success-actions .button { width: 100%; }
+      .group-title {
+        font-size: 23px;
+      }
+
+      .success-screen {
+        padding: 45px 22px;
+      }
+
+      .success-actions {
+        flex-direction: column;
+      }
+
+      .success-actions .button {
+        width: 100%;
+      }
+
     }
+
+    /* ==================================
+       ACCESSIBILITY
+    ================================== */
 
     @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-      .button { transition: none; }
-    }
-  </style>
-</head>
-<body>
 
-  <!-- Header/navigation -->
+      html {
+        scroll-behavior: auto;
+      }
+
+      .button {
+        transition: none;
+      }
+
+    }
+
+  </style>
+
+  <!-- ==================================
+       AUTOMATIC RECURRING HOLIDAY SYSTEM
+
+       Shared OOS holiday files.
+       Version 2.1 — Sitewide Christmas.
+  ================================== -->
+
+  <link rel="stylesheet" href="holidays.css">
+  <script src="holidays.js" defer></script>
+
+</head>
+
+<body data-oos-holidays="accent">
+
+  <!-- ==================================
+       HEADER AND NAVIGATION
+  ================================== -->
+
   <header class="site-header">
+
     <div class="nav-inner">
 
-      <a href="index.html" class="brand"
+      <a href="index.html"
+         class="brand"
          aria-label="Olson Outdoor Services homepage">
+
         <img
           src="Finalized logo - Navy blue.png"
           alt="Olson Outdoor Services LLC logo"
           onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+
         <span class="brand-fallback" hidden>
+
           OLSON
           <small>OUTDOOR SERVICES, LLC</small>
+
         </span>
+
       </a>
 
-      <nav class="desktop-nav" aria-label="Main navigation">
+      <nav class="desktop-nav"
+           aria-label="Main navigation">
+
         <a href="index.html">Home</a>
         <a href="index.html#services">Services</a>
         <a href="about-oos.html">About OOS</a>
         <a href="#contact">Contact</a>
-        <a class="button button-primary" href="#requestForm">
+
+        <a class="button button-primary"
+           href="#requestForm">
           Request an Estimate
         </a>
+
       </nav>
 
       <details class="mobile-menu">
+
         <summary>Menu</summary>
-        <nav class="mobile-links" aria-label="Mobile navigation">
+
+        <nav class="mobile-links"
+             aria-label="Mobile navigation">
+
           <a href="index.html">Home</a>
           <a href="index.html#services">Services</a>
           <a href="about-oos.html">About OOS</a>
           <a href="#contact">Contact</a>
           <a href="#requestForm">Request an Estimate</a>
+
         </nav>
+
       </details>
 
     </div>
+
   </header>
+
+  <!-- ==================================
+       AUTOMATIC HOLIDAY DECORATIONS
+
+       holidays.js inserts decorations here.
+
+       Christmas:
+       Illuminated evergreen garland.
+       Red and gold hanging ornaments.
+       Gently twinkling Christmas lights.
+       Moderate full-page snowfall.
+       Shared pause and resume controls.
+
+       Other holidays:
+       Matching seasonal decorative accents.
+
+       The snowfall overlay does not intercept
+       clicks, typing, scrolling or form controls.
+  ================================== -->
 
   <main>
 
-    <!-- Page heading -->
+    <!-- ==================================
+         PAGE HEADING
+    ================================== -->
+
     <section class="page-hero">
+
       <div class="hero-inner">
-        <div class="eyebrow">Olson Outdoor Services LLC</div>
+
+        <div class="eyebrow">
+          Olson Outdoor Services LLC
+        </div>
+
         <h1>Request an Estimate</h1>
+
         <div class="accent-line"></div>
 
         <p>
@@ -709,34 +913,54 @@
           Outside the immediate metro area?
           You're still welcome to reach out.
         </p>
+
       </div>
+
     </section>
 
-    <!-- Direct contact alternatives -->
+    <!-- ==================================
+         DIRECT CONTACT ALTERNATIVES
+    ================================== -->
+
     <section class="personal-contact" id="contact">
+
       <div class="contact-panel">
+
         <div>
+
           <h2>Prefer a Personal Conversation?</h2>
+
           <p>
             Not everyone wants to fill out an online form,
             and that's perfectly fine! I'm always happy
             to discuss your property's needs over a phone
             call or text message. Whatever is easiest for you!
           </p>
+
         </div>
 
         <div class="contact-actions">
-          <a class="button button-primary" href="tel:+16512107486">
+
+          <a class="button button-primary"
+             href="tel:+16512107486">
             &#9742; Call OOS
           </a>
-          <a class="button button-outline" href="sms:+16512107486">
+
+          <a class="button button-outline"
+             href="sms:+16512107486">
             Text OOS
           </a>
+
         </div>
+
       </div>
+
     </section>
 
-    <!-- Estimate request form -->
+    <!-- ==================================
+         ESTIMATE REQUEST FORM
+    ================================== -->
+
     <section class="form-section">
 
       <form
@@ -746,43 +970,58 @@
         method="POST"
         enctype="multipart/form-data">
 
-        <input type="hidden"
-               name="_subject"
-               value="New OOS Estimate Request">
+        <input
+          type="hidden"
+          name="_subject"
+          value="New OOS Estimate Request">
 
-        <input type="hidden"
-               name="_ts"
-               id="formTimestamp">
+        <input
+          type="hidden"
+          name="_ts"
+          id="formTimestamp">
 
-        <!-- Spam honeypot -->
+        <!-- SPAM HONEYPOT -->
+
         <div style="position:absolute;left:-9999px;"
              aria-hidden="true">
-          <label for="websiteCheck">Leave this field empty</label>
+
+          <label for="websiteCheck">
+            Leave this field empty
+          </label>
+
           <input
             type="text"
             id="websiteCheck"
             name="_gotcha"
             tabindex="-1"
             autocomplete="off">
+
         </div>
 
         <div class="form-heading">
+
           <h2>Tell Us About Your Property</h2>
+
           <p>
             This form should only take a few minutes.
             Fill in the essentials and share as much
             additional detail as you'd like.
           </p>
+
           <p class="required-note">
+
             Fields marked with
             <span class="required-symbol">*</span>
             are required.
+
           </p>
+
         </div>
 
         <!-- ==================================
              SECTION 1: CONTACT INFORMATION
         ================================== -->
+
         <div class="form-group">
 
           <h3 class="group-title">
@@ -797,10 +1036,12 @@
           <div class="field-grid">
 
             <div class="field">
+
               <label for="firstName">
                 First Name
                 <span class="required-symbol">*</span>
               </label>
+
               <input
                 type="text"
                 id="firstName"
@@ -809,13 +1050,16 @@
                 maxlength="80"
                 placeholder="First name"
                 required>
+
             </div>
 
             <div class="field">
+
               <label for="lastName">
                 Last Name
                 <span class="required-symbol">*</span>
               </label>
+
               <input
                 type="text"
                 id="lastName"
@@ -824,25 +1068,33 @@
                 maxlength="80"
                 placeholder="Last name"
                 required>
+
             </div>
 
           </div>
 
           <div class="field" style="margin-top:22px;">
+
             <p class="field-label">
               Phone or Email
               <span class="required-symbol">*</span>
             </p>
+
             <p class="field-hint">
               Please provide at least one.
               You do not have to provide both.
             </p>
+
           </div>
 
           <div class="field-grid">
 
             <div class="field">
-              <label for="phone">Phone Number</label>
+
+              <label for="phone">
+                Phone Number
+              </label>
+
               <input
                 type="tel"
                 id="phone"
@@ -850,10 +1102,15 @@
                 autocomplete="tel"
                 maxlength="25"
                 placeholder="(651) 555-1234">
+
             </div>
 
             <div class="field">
-              <label for="email">Email Address</label>
+
+              <label for="email">
+                Email Address
+              </label>
+
               <input
                 type="email"
                 id="email"
@@ -861,24 +1118,39 @@
                 autocomplete="email"
                 maxlength="150"
                 placeholder="you@example.com">
+
             </div>
 
           </div>
 
           <div class="field" style="margin-top:22px;">
+
             <label for="preferredContact">
               Preferred Contact Method (Optional)
             </label>
+
             <select
               id="preferredContact"
               name="Preferred_Contact_Method">
+
               <option value="No preference">
                 No preference
               </option>
-              <option value="Phone call">Phone call</option>
-              <option value="Text message">Text message</option>
-              <option value="Email">Email</option>
+
+              <option value="Phone call">
+                Phone call
+              </option>
+
+              <option value="Text message">
+                Text message
+              </option>
+
+              <option value="Email">
+                Email
+              </option>
+
             </select>
+
           </div>
 
         </div>
@@ -886,6 +1158,7 @@
         <!-- ==================================
              SECTION 2: PROPERTY INFORMATION
         ================================== -->
+
         <div class="form-group">
 
           <h3 class="group-title">
@@ -898,49 +1171,66 @@
           </p>
 
           <fieldset>
+
             <legend class="field-label">
               Property Type
               <span class="required-symbol">*</span>
             </legend>
 
             <div class="choice-grid">
+
               <label class="choice">
+
                 <input
                   type="radio"
                   name="Property_Type"
                   value="Residential"
                   required>
+
                 <span>Residential / Homeowner</span>
+
               </label>
 
               <label class="choice">
+
                 <input
                   type="radio"
                   name="Property_Type"
                   value="HOA / Townhome Community">
+
                 <span>HOA / Townhome Community</span>
+
               </label>
 
               <label class="choice">
+
                 <input
                   type="radio"
                   name="Property_Type"
                   value="Commercial">
+
                 <span>Commercial Property</span>
+
               </label>
+
             </div>
+
           </fieldset>
 
-          <!-- HOA/commercial organization field -->
+          <!-- HOA/COMMERCIAL ORGANIZATION FIELD -->
+
           <div
             class="dynamic-fields"
             id="organizationFields"
             hidden>
+
             <div class="field">
+
               <label for="organizationName">
                 HOA, Business, or Management Company Name
                 (Optional)
               </label>
+
               <input
                 type="text"
                 id="organizationName"
@@ -948,15 +1238,20 @@
                 maxlength="150"
                 placeholder="Organization or property name"
                 disabled>
+
             </div>
+
           </div>
 
           <div class="field-grid" style="margin-top:23px;">
 
             <div class="field">
+
               <label for="city">
-                City <span class="required-symbol">*</span>
+                City
+                <span class="required-symbol">*</span>
               </label>
+
               <input
                 type="text"
                 id="city"
@@ -965,13 +1260,16 @@
                 maxlength="100"
                 placeholder="City"
                 required>
+
             </div>
 
             <div class="field">
+
               <label for="zip">
                 ZIP Code
                 <span class="required-symbol">*</span>
               </label>
+
               <input
                 type="text"
                 id="zip"
@@ -983,14 +1281,17 @@
                 title="Enter a 5-digit ZIP code"
                 placeholder="ZIP code"
                 required>
+
             </div>
 
           </div>
 
           <div class="field" style="margin-top:22px;">
+
             <label for="streetAddress">
               Street Address (Optional)
             </label>
+
             <input
               type="text"
               id="streetAddress"
@@ -998,50 +1299,72 @@
               autocomplete="street-address"
               maxlength="200"
               placeholder="Street address">
+
           </div>
 
-          <!-- Residential-specific field -->
+          <!-- RESIDENTIAL-SPECIFIC FIELD -->
+
           <div
             class="dynamic-fields"
             id="residentialFields"
             hidden>
+
             <div class="field">
+
               <label for="residentialSize">
                 Approximate Yard or Lot Size (Optional)
               </label>
+
               <select
                 id="residentialSize"
                 name="Residential_Property_Size"
                 disabled>
-                <option value="">Select if known</option>
+
+                <option value="">
+                  Select if known
+                </option>
+
                 <option value="Less than 1/4 acre">
                   Less than 1/4 acre
                 </option>
+
                 <option value="1/4 to 1/2 acre">
                   1/4 to 1/2 acre
                 </option>
+
                 <option value="1/2 to 1 acre">
                   1/2 to 1 acre
                 </option>
+
                 <option value="More than 1 acre">
                   More than 1 acre
                 </option>
-                <option value="Not sure">Not sure</option>
+
+                <option value="Not sure">
+                  Not sure
+                </option>
+
               </select>
+
             </div>
+
           </div>
 
-          <!-- HOA-specific fields -->
+          <!-- HOA-SPECIFIC FIELDS -->
+
           <div
             class="dynamic-fields"
             id="hoaFields"
             hidden>
+
             <div class="field-grid">
 
               <div class="field">
+
                 <label for="hoaUnits">
                   Approximate Number of Units (Optional)
                 </label>
+
                 <input
                   type="number"
                   id="hoaUnits"
@@ -1050,12 +1373,15 @@
                   step="1"
                   placeholder="Example: 74"
                   disabled>
+
               </div>
 
               <div class="field">
+
                 <label for="hoaAcreage">
                   Approximate Acreage (Optional)
                 </label>
+
                 <input
                   type="text"
                   id="hoaAcreage"
@@ -1063,40 +1389,59 @@
                   maxlength="60"
                   placeholder="If known"
                   disabled>
+
               </div>
 
             </div>
+
           </div>
 
-          <!-- Commercial-specific field -->
+          <!-- COMMERCIAL-SPECIFIC FIELD -->
+
           <div
             class="dynamic-fields"
             id="commercialFields"
             hidden>
+
             <div class="field">
+
               <label for="commercialSize">
                 Approximate Property Size (Optional)
               </label>
+
               <select
                 id="commercialSize"
                 name="Commercial_Property_Size"
                 disabled>
-                <option value="">Select if known</option>
+
+                <option value="">
+                  Select if known
+                </option>
+
                 <option value="Less than 1 acre">
                   Less than 1 acre
                 </option>
+
                 <option value="1 to 5 acres">
                   1 to 5 acres
                 </option>
+
                 <option value="5 to 10 acres">
                   5 to 10 acres
                 </option>
+
                 <option value="More than 10 acres">
                   More than 10 acres
                 </option>
-                <option value="Not sure">Not sure</option>
+
+                <option value="Not sure">
+                  Not sure
+                </option>
+
               </select>
+
             </div>
+
           </div>
 
         </div>
@@ -1104,6 +1449,7 @@
         <!-- ==================================
              SECTION 3: SERVICE ARRANGEMENT
         ================================== -->
+
         <div class="form-group">
 
           <h3 class="group-title">
@@ -1117,6 +1463,7 @@
           </p>
 
           <fieldset>
+
             <legend class="field-label">
               Service Arrangement
               <span class="required-symbol">*</span>
@@ -1125,37 +1472,49 @@
             <div class="choice-grid three-options">
 
               <label class="choice">
+
                 <input
                   type="radio"
                   name="Service_Arrangement"
                   value="Ongoing maintenance"
                   required>
+
                 <span>Ongoing Maintenance</span>
+
               </label>
 
               <label class="choice">
+
                 <input
                   type="radio"
                   name="Service_Arrangement"
                   value="One-time service">
+
                 <span>One-Time Service</span>
+
               </label>
 
               <label class="choice">
+
                 <input
                   type="radio"
                   name="Service_Arrangement"
                   value="Both ongoing and one-time">
+
                 <span>Both</span>
+
               </label>
 
             </div>
+
           </fieldset>
+
         </div>
 
         <!-- ==================================
              SECTION 4: SERVICES REQUESTED
         ================================== -->
+
         <div class="form-group">
 
           <h3 class="group-title">
@@ -1168,6 +1527,7 @@
           </p>
 
           <fieldset id="servicesFieldset">
+
             <legend class="field-label">
               Services Requested
               <span class="required-symbol">*</span>
@@ -1176,44 +1536,67 @@
             <div class="choice-grid">
 
               <label class="choice">
+
                 <input
                   type="checkbox"
                   name="Services_Requested"
                   value="Lawn &amp; Grounds Care">
-                <span>Lawn &amp; Grounds Care</span>
+
+                <span>
+                  Lawn &amp; Grounds Care
+                </span>
+
               </label>
 
               <label class="choice">
+
                 <input
                   type="checkbox"
                   name="Services_Requested"
                   value="Snow &amp; Ice Management">
-                <span>Snow &amp; Ice Management</span>
+
+                <span>
+                  Snow &amp; Ice Management
+                </span>
+
               </label>
 
               <label class="choice">
+
                 <input
                   type="checkbox"
                   name="Services_Requested"
                   value="Seasonal Cleanup &amp; Maintenance">
-                <span>Seasonal Cleanup &amp; Maintenance</span>
+
+                <span>
+                  Seasonal Cleanup &amp; Maintenance
+                </span>
+
               </label>
 
               <label class="choice">
+
                 <input
                   type="checkbox"
                   name="Services_Requested"
                   value="Other / Not Sure">
-                <span>Other / Not Sure</span>
+
+                <span>
+                  Other / Not Sure
+                </span>
+
               </label>
 
             </div>
+
           </fieldset>
+
         </div>
 
         <!-- ==================================
              SECTION 5: WORK DESCRIPTION
         ================================== -->
+
         <div class="form-group">
 
           <h3 class="group-title">
@@ -1226,6 +1609,7 @@
           </p>
 
           <div class="field">
+
             <label for="serviceDescription">
               Brief Description of Requested Work
               <span class="required-symbol">*</span>
@@ -1237,6 +1621,7 @@
               maxlength="3000"
               placeholder="Tell us a little about your property and what you'd like help with..."
               required></textarea>
+
           </div>
 
         </div>
@@ -1244,6 +1629,7 @@
         <!-- ==================================
              SECTION 6: DESIRED TIMEFRAME
         ================================== -->
+
         <div class="form-group">
 
           <h3 class="group-title">
@@ -1257,6 +1643,7 @@
           </p>
 
           <div class="field">
+
             <label for="serviceTimeframe">
               Desired Timeframe (Optional)
             </label>
@@ -1264,29 +1651,41 @@
             <select
               id="serviceTimeframe"
               name="Desired_Service_Timeframe">
-              <option value="">Select if you'd like</option>
+
+              <option value="">
+                Select if you'd like
+              </option>
+
               <option value="As soon as possible">
                 As soon as possible
               </option>
+
               <option value="Within the next few weeks">
                 Within the next few weeks
               </option>
+
               <option value="Within 1-3 months">
                 Within 1–3 months
               </option>
+
               <option value="Just planning ahead">
                 Just planning ahead
               </option>
+
               <option value="Not sure yet">
                 Not sure yet
               </option>
+
             </select>
+
           </div>
+
         </div>
 
         <!-- ==================================
              SECTION 7: OPTIONAL PHOTOS
         ================================== -->
+
         <div class="form-group">
 
           <h3 class="group-title">
@@ -1299,6 +1698,7 @@
           </p>
 
           <div class="photo-upload">
+
             <label for="propertyPhotos">
               Add up to 5 Photos (Optional)
             </label>
@@ -1314,7 +1714,9 @@
               class="photo-note"
               id="photoCount"
               aria-live="polite">
+
               No photos selected.
+
             </p>
 
             <p class="photo-note">
@@ -1324,14 +1726,15 @@
               you're always welcome to text
               photos to (651) 210-7486 instead.
             </p>
+
           </div>
 
         </div>
 
         <!-- ==================================
              SECTION 8: REFERRAL SOURCE
-             NEW OPTIONAL SECTION
         ================================== -->
+
         <div class="form-group">
 
           <h3 class="group-title">
@@ -1344,6 +1747,7 @@
           </p>
 
           <div class="field">
+
             <label for="referralSource">
               How Did You Hear About Us? (Optional)
             </label>
@@ -1385,15 +1789,18 @@
               </option>
 
             </select>
+
           </div>
 
-          <!-- Only displayed if Other is selected -->
+          <!-- ONLY DISPLAYED IF OTHER IS SELECTED -->
+
           <div
             class="dynamic-fields"
             id="referralOtherFields"
             hidden>
 
             <div class="field">
+
               <label for="referralOther">
                 Please Specify (Optional)
               </label>
@@ -1405,6 +1812,7 @@
                 maxlength="250"
                 placeholder="Where did you hear about OOS?"
                 disabled>
+
             </div>
 
           </div>
@@ -1412,8 +1820,9 @@
         </div>
 
         <!-- ==================================
-             SUBMISSION
+             FORM SUBMISSION
         ================================== -->
+
         <div class="submit-area">
 
           <div
@@ -1426,7 +1835,9 @@
             type="submit"
             class="button button-primary submit-button"
             id="submitButton">
+
             Submit Estimate Request
+
           </button>
 
           <p class="privacy-note">
@@ -1443,8 +1854,9 @@
       </form>
 
       <!-- ==================================
-           SUCCESS SCREEN
+           CUSTOMER SUCCESS SCREEN
       ================================== -->
+
       <div
         id="successScreen"
         class="success-screen"
@@ -1452,7 +1864,9 @@
         tabindex="-1"
         hidden>
 
-        <div class="success-symbol">&#10003;</div>
+        <div class="success-symbol">
+          &#10003;
+        </div>
 
         <h2>Thank You for Contacting OOS!</h2>
 
@@ -1481,30 +1895,44 @@
         </p>
 
         <div class="success-actions">
+
           <a
             class="button button-primary"
             href="index.html">
+
             Return to Homepage
+
           </a>
 
           <a
             class="button button-outline"
             href="tel:+16512107486">
+
             Call OOS
+
           </a>
+
         </div>
 
       </div>
 
     </section>
+
   </main>
 
   <!-- ==================================
        FOOTER
   ================================== -->
+
   <footer>
-    <p>Olson Outdoor Services LLC · Minnesota</p>
-    <p>Twin Cities Metro &amp; Surrounding Communities</p>
+
+    <p>
+      Olson Outdoor Services LLC · Minnesota
+    </p>
+
+    <p>
+      Twin Cities Metro &amp; Surrounding Communities
+    </p>
 
     <p>
       <a href="index.html">Home</a>
@@ -1517,28 +1945,51 @@
       &copy; <span id="year">2026</span>
       Olson Outdoor Services LLC
     </p>
+
   </footer>
 
   <!-- ==================================
-       JAVASCRIPT
+       EXISTING ESTIMATE FORM JAVASCRIPT
+
+       FormSubmit integration retained.
+       All conditional fields retained.
+       Referral source tracking retained.
+       Photo resizing retained.
+       Customer confirmation screen retained.
   ================================== -->
+
   <script>
+
     "use strict";
 
-    // Keep copyright year current
+    /* ==================================
+       KEEP COPYRIGHT YEAR CURRENT
+    ================================== */
+
     document.getElementById("year").textContent =
       new Date().getFullYear();
 
-    // Close mobile navigation after selection
+    /* ==================================
+       MOBILE NAVIGATION
+    ================================== */
+
     const mobileMenu =
       document.querySelector(".mobile-menu");
 
     document.querySelectorAll(".mobile-links a")
       .forEach(link => {
+
         link.addEventListener("click", () => {
+
           mobileMenu.open = false;
+
         });
+
       });
+
+    /* ==================================
+       FORM ELEMENTS
+    ================================== */
 
     const form =
       document.getElementById("requestForm");
@@ -1570,26 +2021,36 @@
     document.getElementById("formTimestamp").value =
       String(Date.now());
 
-    // Show or hide adaptive fields
+    /* ==================================
+       SHOW OR HIDE ADAPTIVE FIELDS
+    ================================== */
+
     function showFields(section, show) {
+
       section.hidden = !show;
 
       section.querySelectorAll(
         "input, select, textarea"
       ).forEach(field => {
+
         field.disabled = !show;
+
       });
+
     }
 
-    // ==================================
-    // PROPERTY TYPE ADAPTIVE FIELDS
-    // ==================================
+    /* ==================================
+       PROPERTY TYPE ADAPTIVE FIELDS
+    ================================== */
+
     function updatePropertyFields() {
+
       const selected = document.querySelector(
         'input[name="Property_Type"]:checked'
       );
 
-      const type = selected ? selected.value : "";
+      const type =
+        selected ? selected.value : "";
 
       showFields(
         document.getElementById("residentialFields"),
@@ -1611,22 +2072,26 @@
         type === "HOA / Townhome Community" ||
         type === "Commercial"
       );
+
     }
 
     document.querySelectorAll(
       'input[name="Property_Type"]'
     ).forEach(radio => {
+
       radio.addEventListener(
         "change",
         updatePropertyFields
       );
+
     });
 
     updatePropertyFields();
 
-    // ==================================
-    // NEW: REFERRAL SOURCE FIELD
-    // ==================================
+    /* ==================================
+       REFERRAL SOURCE FIELD
+    ================================== */
+
     const referralSource =
       document.getElementById("referralSource");
 
@@ -1634,16 +2099,20 @@
       document.getElementById("referralOtherFields");
 
     function updateReferralFields() {
+
       showFields(
         referralOtherFields,
         referralSource.value === "Other"
       );
 
       if (referralSource.value !== "Other") {
+
         document.getElementById(
           "referralOther"
         ).value = "";
+
       }
+
     }
 
     referralSource.addEventListener(
@@ -1653,10 +2122,12 @@
 
     updateReferralFields();
 
-    // ==================================
-    // CONTACT METHOD AVAILABILITY
-    // ==================================
+    /* ==================================
+       CONTACT METHOD AVAILABILITY
+    ================================== */
+
     function updateContactMethods() {
+
       const hasPhone =
         phone.value.trim().length > 0;
 
@@ -1665,24 +2136,33 @@
 
       Array.from(preferredContact.options)
         .forEach(option => {
+
           if (
             option.value === "Phone call" ||
             option.value === "Text message"
           ) {
+
             option.disabled = !hasPhone;
+
           }
 
           if (option.value === "Email") {
+
             option.disabled = !hasEmail;
+
           }
+
         });
 
       const current =
         preferredContact.selectedOptions[0];
 
       if (current && current.disabled) {
+
         preferredContact.value = "No preference";
+
       }
+
     }
 
     phone.addEventListener(
@@ -1697,32 +2177,44 @@
 
     updateContactMethods();
 
-    // ==================================
-    // PROPERTY PHOTO COUNT
-    // ==================================
+    /* ==================================
+       PROPERTY PHOTO COUNT
+    ================================== */
+
     photoInput.addEventListener("change", () => {
+
       const files = Array.from(photoInput.files);
 
       if (files.length === 0) {
+
         photoCount.textContent =
           "No photos selected.";
+
       } else if (files.length > 5) {
+
         photoCount.textContent =
           "Please select no more than 5 photos.";
+
       } else {
+
         photoCount.textContent =
           files.length +
           (files.length === 1
             ? " photo selected."
             : " photos selected.");
+
       }
+
     });
 
-    // ==================================
-    // ERROR MESSAGES
-    // ==================================
+    /* ==================================
+       ERROR MESSAGES
+    ================================== */
+
     function showError(message, focusElement) {
+
       statusMessage.textContent = message;
+
       statusMessage.hidden = false;
 
       statusMessage.scrollIntoView({
@@ -1731,48 +2223,70 @@
       });
 
       if (focusElement) {
+
         focusElement.focus({
           preventScroll: true
         });
+
       }
+
     }
 
     function clearError() {
+
       statusMessage.textContent = "";
+
       statusMessage.hidden = true;
+
     }
 
-    // ==================================
-    // OPTIONAL PHOTO RESIZING
-    // ==================================
+    /* ==================================
+       OPTIONAL PHOTO RESIZING
+    ================================== */
+
     function resizePhoto(
       file,
       maxDimension,
       quality
     ) {
+
       return new Promise(resolve => {
+
         if (!file.type.startsWith("image/")) {
+
           resolve(file);
+
           return;
+
         }
 
         const image = new Image();
+
         const objectURL =
           URL.createObjectURL(file);
 
         function finish(result) {
+
           URL.revokeObjectURL(objectURL);
+
           resolve(result);
+
         }
 
         image.onload = () => {
+
           try {
+
             const width = image.naturalWidth;
+
             const height = image.naturalHeight;
 
             if (!width || !height) {
+
               finish(file);
+
               return;
+
             }
 
             const scale = Math.min(
@@ -1797,11 +2311,15 @@
               canvas.getContext("2d");
 
             if (!context) {
+
               finish(file);
+
               return;
+
             }
 
             context.fillStyle = "#FFFFFF";
+
             context.fillRect(
               0,
               0,
@@ -1818,12 +2336,16 @@
             );
 
             canvas.toBlob(blob => {
+
               if (
                 !blob ||
                 blob.size >= file.size
               ) {
+
                 finish(file);
+
                 return;
+
               }
 
               const newName =
@@ -1842,25 +2364,39 @@
                   }
                 )
               );
+
             }, "image/jpeg", quality);
 
           } catch (error) {
+
             finish(file);
+
           }
+
         };
 
         image.onerror = () => finish(file);
+
         image.src = objectURL;
+
       });
+
     }
 
+    /* ==================================
+       PREPARE PHOTOS FOR SUBMISSION
+    ================================== */
+
     async function preparePhotos(files) {
+
       const prepared = [];
 
       for (const file of files) {
+
         prepared.push(
           await resizePhoto(file, 1200, 0.72)
         );
+
       }
 
       const total = prepared.reduce(
@@ -1869,103 +2405,144 @@
       );
 
       if (total <= 3900000) {
+
         return prepared;
+
       }
 
       const smaller = [];
 
       for (const file of files) {
+
         smaller.push(
           await resizePhoto(file, 900, 0.55)
         );
+
       }
 
       return smaller;
+
     }
 
-    // ==================================
-    // FORM SUBMISSION
-    // ==================================
+    /* ==================================
+       FORM SUBMISSION
+
+       Existing FormSubmit endpoint.
+       Existing form validation.
+       Existing photo upload limits.
+    ================================== */
+
     let sending = false;
 
     form.addEventListener(
       "submit",
       async event => {
+
         if (
           !window.fetch ||
           !window.FormData ||
           !window.Promise
         ) {
+
           return;
+
         }
 
         event.preventDefault();
 
         if (sending) {
+
           return;
+
         }
 
         clearError();
 
-        // Require phone OR email
+        /* REQUIRE PHONE OR EMAIL */
+
         if (
           !phone.value.trim() &&
           !email.value.trim()
         ) {
+
           showError(
             "Please provide a phone number or email address so we can contact you.",
             phone
           );
+
           return;
+
         }
 
-        // Require at least one service
+        /* REQUIRE AT LEAST ONE SERVICE */
+
         if (
           form.querySelectorAll(
             'input[name="Services_Requested"]:checked'
           ).length === 0
         ) {
+
           showError(
             "Please select at least one service category.",
             form.querySelector(
               'input[name="Services_Requested"]'
             )
           );
+
           return;
+
         }
 
         const selectedPhotos =
           Array.from(photoInput.files);
 
+        /* MAXIMUM OF FIVE PROPERTY PHOTOS */
+
         if (selectedPhotos.length > 5) {
+
           showError(
             "Please choose no more than five property photos.",
             photoInput
           );
+
           return;
+
         }
 
+        /* ACCEPT IMAGE FILES ONLY */
+
         for (const file of selectedPhotos) {
+
           if (!file.type.startsWith("image/")) {
+
             showError(
               "Please attach image files only.",
               photoInput
             );
+
             return;
+
           }
+
         }
 
+        /* PREVENT DUPLICATE SUBMISSIONS */
+
         sending = true;
+
         submitButton.disabled = true;
+
         submitButton.textContent =
           "Sending Your Request...";
 
         try {
+
           const formData = new FormData(form);
 
           formData.delete("photos");
 
           if (selectedPhotos.length) {
+
             const processedPhotos =
               await preparePhotos(selectedPhotos);
 
@@ -1977,19 +2554,26 @@
               );
 
             if (totalSize > 3900000) {
+
               throw new Error(
                 "These photos are still too large to upload together. Please select fewer photos, or text them to (651) 210-7486."
               );
+
             }
 
             for (const file of processedPhotos) {
+
               formData.append(
                 "photos",
                 file,
                 file.name
               );
+
             }
+
           }
+
+          /* SEND ESTIMATE REQUEST TO FORMSUBMIT */
 
           const response = await fetch(
             form.action,
@@ -2008,6 +2592,7 @@
             !response.ok ||
             !result.ok
           ) {
+
             const providerMessage =
               result.error &&
               result.error.message;
@@ -2016,16 +2601,22 @@
               providerMessage ||
               "We couldn't complete your request. Please try again or contact OOS directly."
             );
+
           }
 
-          // Reset successful form
+          /* RESET SUCCESSFULLY SUBMITTED FORM */
+
           form.reset();
 
           updateReferralFields();
+
           updatePropertyFields();
+
           updateContactMethods();
 
           form.hidden = true;
+
+          /* SHOW CUSTOMER CONFIRMATION */
 
           successScreen.hidden = false;
 
@@ -2039,19 +2630,26 @@
           });
 
         } catch (error) {
+
           showError(
             error.message ||
             "We couldn't confirm delivery. Please contact OOS by phone or text before submitting again."
           );
 
         } finally {
+
           sending = false;
+
           submitButton.disabled = false;
+
           submitButton.textContent =
             "Submit Estimate Request";
+
         }
+
       }
     );
+
   </script>
 
 </body>
