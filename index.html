@@ -2,14 +2,25 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#F6EFE6">
+
   <title>Olson Outdoor Services LLC | Minnesota Property Care</title>
+
   <meta name="description" content="Owner-operated lawn care, snow removal, and seasonal property maintenance for HOA communities, commercial properties, and residential customers in Minnesota.">
 
+  <!-- AUTOMATIC HOLIDAY SYSTEM -->
+  <link rel="stylesheet" href="holidays.css">
+  <script src="holidays.js" defer></script>
+
   <style>
-    /* OOS BRAND COLORS — kept consistent all year. */
+
+    /* =====================================
+       OOS BRAND COLORS
+    ===================================== */
+
     :root {
       --cream: #F6EFE6;
       --navy: #102C54;
@@ -83,6 +94,7 @@
     /* =====================================
        STICKY HEADER
     ===================================== */
+
     .site-header {
       position: sticky;
       top: 0;
@@ -157,6 +169,7 @@
     /* =====================================
        BUTTONS
     ===================================== */
+
     .button {
       display: inline-flex;
       justify-content: center;
@@ -194,6 +207,7 @@
     /* =====================================
        SPLIT-SCREEN HERO
     ===================================== */
+
     .hero {
       display: grid;
       grid-template-columns: 51% 49%;
@@ -236,6 +250,7 @@
     }
 
     /* AUTOMATIC SEASONAL MESSAGE */
+
     .hero-content .seasonal-message {
       max-width: 480px;
       margin: -7px 0 30px;
@@ -283,6 +298,7 @@
     /* =====================================
        SITE SECTIONS
     ===================================== */
+
     .section {
       padding: 95px 6%;
     }
@@ -324,6 +340,7 @@
     /* =====================================
        HOMEPAGE SERVICE PREVIEW CARDS
     ===================================== */
+
     .services {
       background: var(--cream);
     }
@@ -364,6 +381,7 @@
     }
 
     /* SEASONAL CARD HIGHLIGHTING */
+
     .service-card.seasonal-feature {
       border-top-color: var(--season-accent);
       background: var(--season-card);
@@ -380,7 +398,8 @@
       line-height: 1.5;
     }
 
-    /* NEW SERVICE PAGE LINKS */
+    /* SERVICE PAGE LINKS */
+
     .service-link {
       display: inline-block;
       margin-top: 23px;
@@ -398,6 +417,7 @@
     /* =====================================
        STORY PREVIEW
     ===================================== */
+
     .story {
       background: #EAF0EC;
       text-align: center;
@@ -423,6 +443,7 @@
     /* =====================================
        CONTACT SECTION
     ===================================== */
+
     .contact {
       background: var(--navy);
       color: white;
@@ -488,6 +509,7 @@
     /* =====================================
        FOOTER
     ===================================== */
+
     footer {
       background: #0B213F;
       color: #DEE7F0;
@@ -507,7 +529,9 @@
     /* =====================================
        RESPONSIVE DESIGN
     ===================================== */
+
     @media (max-width: 1020px) {
+
       .nav-inner {
         padding: 8px 3%;
       }
@@ -527,9 +551,11 @@
       .intro-grid {
         gap: 35px;
       }
+
     }
 
     @media (max-width: 800px) {
+
       .nav-inner {
         min-height: 78px;
         padding: 5px 5%;
@@ -606,9 +632,11 @@
       .service-grid {
         grid-template-columns: 1fr;
       }
+
     }
 
     @media (max-width: 480px) {
+
       .hero-image {
         min-height: 340px;
       }
@@ -624,9 +652,11 @@
       .brand img {
         width: 125px;
       }
+
     }
 
     @media (prefers-reduced-motion: reduce) {
+
       html {
         scroll-behavior: auto;
       }
@@ -635,15 +665,19 @@
       .service-card {
         transition: none;
       }
+
     }
+
   </style>
+
 </head>
 
-<body id="top">
+<body id="top" data-oos-holidays="full">
 
   <!-- =====================================
        STICKY TOP NAVIGATION
   ===================================== -->
+
   <header class="site-header">
 
     <div class="nav-inner">
@@ -665,24 +699,17 @@
       </a>
 
       <!-- DESKTOP NAVIGATION -->
+
       <nav class="desktop-nav"
            aria-label="Main navigation">
 
-        <a href="#home">
-          Home
-        </a>
+        <a href="#home">Home</a>
 
-        <a href="services.html">
-          Services
-        </a>
+        <a href="services.html">Services</a>
 
-        <a href="about-oos.html">
-          About OOS
-        </a>
+        <a href="about-oos.html">About OOS</a>
 
-        <a href="#contact">
-          Contact
-        </a>
+        <a href="#contact">Contact</a>
 
         <a class="button button-primary"
            href="request-estimate.html">
@@ -692,6 +719,7 @@
       </nav>
 
       <!-- MOBILE NAVIGATION -->
+
       <details class="mobile-menu">
 
         <summary>Menu</summary>
@@ -699,21 +727,13 @@
         <nav class="mobile-links"
              aria-label="Mobile navigation">
 
-          <a href="#home">
-            Home
-          </a>
+          <a href="#home">Home</a>
 
-          <a href="services.html">
-            Services
-          </a>
+          <a href="services.html">Services</a>
 
-          <a href="about-oos.html">
-            About OOS
-          </a>
+          <a href="about-oos.html">About OOS</a>
 
-          <a href="#contact">
-            Contact
-          </a>
+          <a href="#contact">Contact</a>
 
           <a href="request-estimate.html">
             Request an Estimate
@@ -724,7 +744,18 @@
       </details>
 
     </div>
+
   </header>
+
+  <!-- =====================================
+       AUTOMATIC HOLIDAY BANNER
+
+       holidays.js automatically inserts
+       the active holiday banner here.
+
+       No banner appears outside the
+       approved holiday display periods.
+  ===================================== -->
 
   <main>
 
@@ -732,6 +763,7 @@
          HOMEPAGE HERO
          AUTOMATIC SEASONAL PHOTOGRAPHY
     ===================================== -->
+
     <section class="hero" id="home">
 
       <div class="hero-content">
@@ -752,13 +784,13 @@
         </p>
 
         <!-- AUTOMATIC SEASONAL MESSAGE -->
+
         <p class="seasonal-message"
            id="seasonalMessage">
           As the Seasons Change, We're Here to Help
           Your Property Look Its Best.
         </p>
 
-        <!-- UPDATED HERO BUTTONS -->
         <div class="hero-actions">
 
           <a class="button button-primary"
@@ -776,6 +808,7 @@
       </div>
 
       <!-- SEASONALLY CHANGING PHOTOGRAPH -->
+
       <div class="hero-image">
 
         <img
@@ -795,6 +828,7 @@
     <!-- =====================================
          OWNER-OPERATED INTRODUCTION
     ===================================== -->
+
     <section class="section intro" id="about">
 
       <div class="container intro-grid">
@@ -841,8 +875,8 @@
 
     <!-- =====================================
          HOMEPAGE SERVICE OVERVIEW
-         NOW LINKS TO SERVICES.HTML
     ===================================== -->
+
     <section class="section services" id="services">
 
       <div class="container">
@@ -866,10 +900,8 @@
 
         <div class="service-grid">
 
-          <!-- =================================
-               SERVICE CARD 1
-               LAWN & GROUNDS CARE
-          ================================= -->
+          <!-- SERVICE CARD 1 — LAWN & GROUNDS CARE -->
+
           <article class="service-card"
                    data-service="lawn">
 
@@ -891,10 +923,9 @@
                   hidden>
             </span>
 
-            <a
-              class="service-link"
-              href="services.html#lawn-landscape"
-              aria-label="Explore lawn and landscape care services">
+            <a class="service-link"
+               href="services.html#lawn-landscape"
+               aria-label="Explore lawn and landscape care services">
 
               Explore Lawn &amp; Landscape Care &rarr;
 
@@ -902,10 +933,8 @@
 
           </article>
 
-          <!-- =================================
-               SERVICE CARD 2
-               SNOW REMOVAL
-          ================================= -->
+          <!-- SERVICE CARD 2 — SNOW REMOVAL -->
+
           <article class="service-card"
                    data-service="snow">
 
@@ -927,10 +956,9 @@
                   hidden>
             </span>
 
-            <a
-              class="service-link"
-              href="services.html#snow-ice"
-              aria-label="Explore snow and ice management services">
+            <a class="service-link"
+               href="services.html#snow-ice"
+               aria-label="Explore snow and ice management services">
 
               Explore Snow &amp; Ice Management &rarr;
 
@@ -938,10 +966,8 @@
 
           </article>
 
-          <!-- =================================
-               SERVICE CARD 3
-               SEASONAL MAINTENANCE
-          ================================= -->
+          <!-- SERVICE CARD 3 — SEASONAL MAINTENANCE -->
+
           <article class="service-card"
                    data-service="seasonal">
 
@@ -963,10 +989,9 @@
                   hidden>
             </span>
 
-            <a
-              class="service-link"
-              href="services.html#seasonal-cleanup"
-              aria-label="Explore spring and fall cleanup services">
+            <a class="service-link"
+               href="services.html#seasonal-cleanup"
+               aria-label="Explore spring and fall cleanup services">
 
               Explore Seasonal Cleanup &rarr;
 
@@ -983,6 +1008,7 @@
     <!-- =====================================
          FAMILY STORY PREVIEW
     ===================================== -->
+
     <section class="section story">
 
       <div class="story-inner">
@@ -1020,8 +1046,8 @@
 
     <!-- =====================================
          CONTACT SECTION
-         CONSISTENT WITH SERVICES PAGE
     ===================================== -->
+
     <section class="section contact" id="contact">
 
       <div class="container contact-layout">
@@ -1069,12 +1095,13 @@
 
           <a class="button"
              href="request-estimate.html">
+
             Request an Estimate
+
           </a>
 
-          <a
-            class="button button-secondary"
-            href="mailto:OlsonOutdoorServices26@gmail.com?subject=OOS%20Estimate%20Request">
+          <a class="button button-secondary"
+             href="mailto:OlsonOutdoorServices26@gmail.com?subject=OOS%20Estimate%20Request">
 
             Email OOS
 
@@ -1091,6 +1118,7 @@
   <!-- =====================================
        FOOTER
   ===================================== -->
+
   <footer>
 
     <p>
@@ -1131,25 +1159,29 @@
 
   <!-- =====================================
        AUTOMATIC MINNESOTA SEASONAL SYSTEM
+
+       Operates independently from the
+       automatic holiday greeting system.
   ===================================== -->
+
   <script>
+
     "use strict";
 
-    /* =====================================
-       AUTOMATIC COPYRIGHT YEAR
-    ===================================== */
+    /* AUTOMATIC COPYRIGHT YEAR */
+
     document.getElementById("year").textContent =
       new Date().getFullYear();
 
-    /* =====================================
-       MOBILE MENU LINK BEHAVIOR
-    ===================================== */
+    /* MOBILE MENU LINK BEHAVIOR */
+
     document.querySelectorAll(".mobile-links a")
       .forEach(function(link) {
 
         link.addEventListener("click", function() {
 
-          document.querySelector(".mobile-menu").open = false;
+          document.querySelector(".mobile-menu").open =
+            false;
 
         });
 
@@ -1158,24 +1190,16 @@
     /* =====================================
        MINNESOTA SEASONAL SCHEDULE
 
-       SPRING:
-         March 15 - May 31
-
-       SUMMER:
-         June 1 - August 31
-
-       AUTUMN:
-         September 1 - November 30
-
-       WINTER:
-         December 1 - March 14
+       SPRING: March 15 - May 31
+       SUMMER: June 1 - August 31
+       AUTUMN: September 1 - November 30
+       WINTER: December 1 - March 14
     ===================================== */
 
     const seasons = {
 
-      /* =================================
-         SPRING
-      ================================= */
+      /* SPRING */
+
       spring: {
 
         photo:
@@ -1194,15 +1218,16 @@
         cardBackground: "#F7FAF5",
 
         serviceFocus: {
+
           lawn: "Growing-Season Preparation",
           seasonal: "Spring Cleanup Season"
+
         }
 
       },
 
-      /* =================================
-         SUMMER
-      ================================= */
+      /* SUMMER */
+
       summer: {
 
         photo:
@@ -1221,14 +1246,15 @@
         cardBackground: "#F8FAF5",
 
         serviceFocus: {
+
           lawn: "Summer Grounds Care"
+
         }
 
       },
 
-      /* =================================
-         AUTUMN
-      ================================= */
+      /* AUTUMN */
+
       autumn: {
 
         photo:
@@ -1247,15 +1273,16 @@
         cardBackground: "#FFFBF6",
 
         serviceFocus: {
+
           snow: "Preparing for Winter Weather",
           seasonal: "Fall Cleanup Season"
+
         }
 
       },
 
-      /* =================================
-         WINTER
-      ================================= */
+      /* WINTER */
+
       winter: {
 
         photo:
@@ -1274,7 +1301,9 @@
         cardBackground: "#F5F9FC",
 
         serviceFocus: {
+
           snow: "Winter Property Care"
+
         }
 
       }
@@ -1283,42 +1312,54 @@
 
     /* =====================================
        GET CURRENT MINNESOTA DATE
-
-       America/Chicago ensures seasonal
-       changes follow Minnesota time.
     ===================================== */
+
     function getMinnesotaDate() {
 
       const now = new Date();
 
       try {
 
-        const formatter = new Intl.DateTimeFormat("en-US", {
-          timeZone: "America/Chicago",
-          month: "numeric",
-          day: "numeric"
-        });
+        const formatter =
+          new Intl.DateTimeFormat("en-US", {
 
-        const parts = formatter.formatToParts(now);
+            timeZone: "America/Chicago",
+            month: "numeric",
+            day: "numeric"
 
-        const monthPart = parts.find(function(p) {
-          return p.type === "month";
-        });
+          });
 
-        const dayPart = parts.find(function(p) {
-          return p.type === "day";
-        });
+        const parts =
+          formatter.formatToParts(now);
+
+        const monthPart =
+          parts.find(function(p) {
+
+            return p.type === "month";
+
+          });
+
+        const dayPart =
+          parts.find(function(p) {
+
+            return p.type === "day";
+
+          });
 
         return {
+
           month: Number(monthPart.value),
           day: Number(dayPart.value)
+
         };
 
       } catch (error) {
 
         return {
+
           month: now.getMonth() + 1,
           day: now.getDate()
+
         };
 
       }
@@ -1328,6 +1369,7 @@
     /* =====================================
        SELECT CURRENT SEASON
     ===================================== */
+
     function getCurrentSeason() {
 
       const today = getMinnesotaDate();
@@ -1335,34 +1377,45 @@
       const month = today.month;
       const day = today.day;
 
-      /* March 15 through May 31 */
+      /* SPRING: MARCH 15 - MAY 31 */
+
       if (
         (month === 3 && day >= 15) ||
         month === 4 ||
         month === 5
       ) {
+
         return "spring";
+
       }
 
-      /* June 1 through August 31 */
+      /* SUMMER: JUNE 1 - AUGUST 31 */
+
       if (month >= 6 && month <= 8) {
+
         return "summer";
+
       }
 
-      /* September 1 through November 30 */
+      /* AUTUMN: SEPTEMBER 1 - NOVEMBER 30 */
+
       if (month >= 9 && month <= 11) {
+
         return "autumn";
+
       }
 
-      /* December 1 through March 14 */
+      /* WINTER: DECEMBER 1 - MARCH 14 */
+
       return "winter";
 
     }
 
     /* =====================================
        APPLY SEASONAL PHOTOGRAPH,
-       MESSAGE, AND SERVICE HIGHLIGHTS
+       MESSAGE AND SERVICE HIGHLIGHTS
     ===================================== */
+
     function applySeason(seasonName) {
 
       const config = seasons[seasonName];
@@ -1371,7 +1424,8 @@
         return;
       }
 
-      /* Apply seasonal accent colors */
+      /* APPLY SEASONAL ACCENT COLORS */
+
       document.documentElement.style.setProperty(
         "--season-accent",
         config.accent
@@ -1382,11 +1436,13 @@
         config.cardBackground
       );
 
-      /* Update seasonal message */
-      document.getElementById("seasonalMessage").textContent =
-        config.message;
+      /* UPDATE SEASONAL MESSAGE */
 
-      /* Update hero photo */
+      document.getElementById("seasonalMessage")
+        .textContent = config.message;
+
+      /* UPDATE HERO PHOTOGRAPH */
+
       const heroImage =
         document.getElementById("seasonalHeroImage");
 
@@ -1395,9 +1451,8 @@
       heroImage.style.objectPosition =
         config.position;
 
-      heroImage.src = config.photo;
+      /* BACKUP IMAGE IF A PEXELS PHOTO FAILS */
 
-      /* Backup image if a Pexels photo cannot load */
       heroImage.onerror = function() {
 
         this.onerror = null;
@@ -1410,7 +1465,10 @@
 
       };
 
-      /* Update homepage service highlights */
+      heroImage.src = config.photo;
+
+      /* UPDATE HOMEPAGE SERVICE HIGHLIGHTS */
+
       document.querySelectorAll(
         ".service-card[data-service]"
       ).forEach(function(card) {
@@ -1441,7 +1499,8 @@
 
       });
 
-      /* Save selected season on root element */
+      /* SAVE SELECTED SEASON */
+
       document.documentElement.setAttribute(
         "data-current-season",
         seasonName
@@ -1450,18 +1509,17 @@
     }
 
     /* =====================================
-       OPTIONAL TESTING
-
-       Add one of these to your URL:
+       OPTIONAL SEASONAL TESTING
 
        ?previewSeason=spring
        ?previewSeason=summer
        ?previewSeason=autumn
        ?previewSeason=winter
 
-       Normal visitors see the season
-       chosen automatically by date.
+       Holiday previews may also be used
+       independently or in combination.
     ===================================== */
+
     const previewParams =
       new URLSearchParams(window.location.search);
 
@@ -1480,10 +1538,13 @@
         ? requestedPreview
         : getCurrentSeason();
 
-    /* Activate the selected season */
+    /* ACTIVATE THE SELECTED SEASON */
+
     applySeason(selectedSeason);
 
   </script>
 
 </body>
 </html>
+
+<!-- END OF OLSON OUTDOOR SERVICES HOMEPAGE -->
