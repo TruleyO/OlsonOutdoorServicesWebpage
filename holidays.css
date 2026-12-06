@@ -1,0 +1,544 @@
+
+/* =========================================================
+   OLSON OUTDOOR SERVICES LLC
+   AUTOMATIC HOLIDAY DECORATIONS
+   Shared stylesheet — holidays.css
+========================================================= */
+
+.oos-holiday {
+  --holiday-bg: #102C54;
+  --holiday-text: #F6EFE6;
+  --holiday-gold: #E8C475;
+  --holiday-accent: #A4B49E;
+
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  width: 100%;
+  margin: 0;
+  color: var(--holiday-text);
+  background: var(--holiday-bg);
+  border-bottom: 4px solid var(--holiday-accent);
+  font-family: "Segoe UI", Arial, sans-serif;
+  box-sizing: border-box;
+}
+
+.oos-holiday *,
+.oos-holiday *::before,
+.oos-holiday *::after {
+  box-sizing: border-box;
+}
+
+/* =====================================
+   HOLIDAY COLOR THEMES
+===================================== */
+
+/* NEW YEAR'S */
+
+.oos-holiday[data-holiday="new-year"] {
+  --holiday-bg: #102C54;
+  --holiday-text: #F6EFE6;
+  --holiday-gold: #E5C678;
+  --holiday-accent: #CDD5DF;
+}
+
+/* VALENTINE'S DAY */
+
+.oos-holiday[data-holiday="valentines"] {
+  --holiday-bg: #F6EFE6;
+  --holiday-text: #102C54;
+  --holiday-gold: #943F57;
+  --holiday-accent: #C47A8D;
+}
+
+/* ST. PATRICK'S DAY */
+
+.oos-holiday[data-holiday="st-patricks"] {
+  --holiday-bg: #174C36;
+  --holiday-text: #F7F3E9;
+  --holiday-gold: #E3C779;
+  --holiday-accent: #A4B49E;
+}
+
+/* EASTER */
+
+.oos-holiday[data-holiday="easter"] {
+  --holiday-bg: #F7F3E9;
+  --holiday-text: #102C54;
+  --holiday-gold: #496D49;
+  --holiday-accent: #B6A1D0;
+}
+
+/* MEMORIAL DAY AND VETERANS DAY */
+
+.oos-holiday[data-holiday="memorial"],
+.oos-holiday[data-holiday="veterans"] {
+  --holiday-bg: #102C54;
+  --holiday-text: #F7F3E9;
+  --holiday-gold: #D8C5A0;
+  --holiday-accent: #9B4147;
+}
+
+/* INDEPENDENCE DAY */
+
+.oos-holiday[data-holiday="independence"] {
+  --holiday-bg: #102C54;
+  --holiday-text: #F7F3E9;
+  --holiday-gold: #E7C88D;
+  --holiday-accent: #B63E48;
+}
+
+/* LABOR DAY */
+
+.oos-holiday[data-holiday="labor"] {
+  --holiday-bg: #102C54;
+  --holiday-text: #F7F3E9;
+  --holiday-gold: #D8C5A0;
+  --holiday-accent: #829B7D;
+}
+
+/* HALLOWEEN */
+
+.oos-holiday[data-holiday="halloween"] {
+  --holiday-bg: #192538;
+  --holiday-text: #F7F3E9;
+  --holiday-gold: #E8AB65;
+  --holiday-accent: #C97732;
+}
+
+/* THANKSGIVING */
+
+.oos-holiday[data-holiday="thanksgiving"] {
+  --holiday-bg: #F7F0E3;
+  --holiday-text: #102C54;
+  --holiday-gold: #815333;
+  --holiday-accent: #B96B35;
+}
+
+/* CHRISTMAS */
+
+.oos-holiday[data-holiday="christmas"] {
+  --holiday-bg: #102C54;
+  --holiday-text: #F7F3E9;
+  --holiday-gold: #E8C475;
+  --holiday-accent: #527B5A;
+}
+
+/* =====================================
+   FULL HOMEPAGE HOLIDAY BANNER
+===================================== */
+
+.oos-holiday-full {
+  min-height: 190px;
+  padding: 26px 14% 36px;
+  text-align: center;
+}
+
+.oos-holiday-content {
+  position: relative;
+  z-index: 2;
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.oos-holiday-kicker {
+  color: var(--holiday-gold);
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: .18em;
+  font-size: 11px;
+  margin: 0 0 8px;
+}
+
+.oos-holiday-title {
+  color: var(--holiday-text);
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 500;
+  font-size: clamp(28px, 3.4vw, 48px);
+  line-height: 1.2;
+  margin: 0 0 10px;
+}
+
+.oos-holiday-message {
+  color: var(--holiday-text);
+  font-size: clamp(14px, 1.5vw, 17px);
+  line-height: 1.6;
+  max-width: 690px;
+  margin: 0 auto;
+}
+
+.oos-holiday-signature {
+  display: block;
+  color: var(--holiday-gold);
+  font-size: 11px;
+  letter-spacing: .08em;
+  margin-top: 14px;
+}
+
+/* =====================================
+   STATIC DECORATIONS
+===================================== */
+
+.oos-holiday-static,
+.oos-holiday-particles {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  user-select: none;
+}
+
+.oos-holiday-static {
+  z-index: 1;
+}
+
+.oos-holiday-symbol {
+  position: absolute;
+  display: block;
+  width: var(--symbol-size, 48px);
+  height: var(--symbol-size, 48px);
+  left: var(--symbol-x);
+  top: var(--symbol-y);
+  opacity: var(--symbol-opacity, .85);
+  transform: translate(-50%, -50%)
+             rotate(var(--symbol-rotation, 0deg));
+}
+
+.oos-holiday-symbol svg,
+.oos-holiday-particle svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* =====================================
+   HOLIDAY ANIMATIONS
+===================================== */
+
+.oos-holiday-particles {
+  z-index: 0;
+}
+
+.oos-holiday-particle {
+  position: absolute;
+  left: var(--particle-x);
+  top: -35px;
+  width: var(--particle-size, 20px);
+  height: var(--particle-size, 20px);
+  opacity: 0;
+  animation: oos-holiday-drift
+             var(--particle-duration, 10s)
+             linear
+             var(--particle-delay, 0s)
+             infinite;
+}
+
+/* FALLING SNOW, LEAVES AND PETALS */
+
+@keyframes oos-holiday-drift {
+  0% {
+    transform: translate3d(0, -20px, 0) rotate(0deg);
+    opacity: 0;
+  }
+
+  15% {
+    opacity: .55;
+  }
+
+  85% {
+    opacity: .45;
+  }
+
+  100% {
+    transform: translate3d(
+      var(--particle-drift, 45px),
+      310px,
+      0
+    ) rotate(160deg);
+    opacity: 0;
+  }
+}
+
+/* TWINKLING STARS AND SPARKLES */
+
+.oos-holiday[data-effect="sparkle"]
+.oos-holiday-particle {
+  top: var(--particle-y);
+  animation-name: oos-holiday-twinkle;
+}
+
+@keyframes oos-holiday-twinkle {
+  0%, 100% {
+    opacity: .12;
+    transform: scale(.75);
+  }
+
+  50% {
+    opacity: .85;
+    transform: scale(1.15);
+  }
+}
+
+/* INDEPENDENCE DAY FIREWORKS */
+
+.oos-holiday[data-effect="fireworks"]
+.oos-holiday-particle {
+  top: var(--particle-y);
+  animation-name: oos-holiday-firework;
+}
+
+@keyframes oos-holiday-firework {
+  0%, 100% {
+    opacity: 0;
+    transform: scale(.3);
+  }
+
+  40% {
+    opacity: .75;
+    transform: scale(1.1);
+  }
+
+  85% {
+    opacity: 0;
+    transform: scale(1.7);
+  }
+}
+
+/* GENTLY WAVING AMERICAN FLAGS */
+
+.oos-holiday[data-effect="wave"]
+.oos-holiday-particles {
+  display: none;
+}
+
+.oos-holiday[data-effect="wave"]
+.oos-holiday-symbol[data-symbol="flag"],
+.oos-holiday[data-holiday="independence"]
+.oos-holiday-symbol[data-symbol="flag"],
+.oos-holiday[data-holiday="labor"]
+.oos-holiday-symbol[data-symbol="flag"] {
+  animation: oos-holiday-wave 5s ease-in-out infinite;
+}
+
+@keyframes oos-holiday-wave {
+  0%, 100% {
+    transform: translate(-50%, -50%) skewY(0deg);
+  }
+
+  50% {
+    transform: translate(-50%, -50%) skewY(5deg);
+  }
+}
+
+/* CHRISTMAS LIGHTS AND GLOWING DECORATIONS */
+
+.oos-holiday[data-holiday="christmas"]
+.oos-holiday-symbol[data-symbol="ornament"],
+.oos-holiday[data-holiday="christmas"]
+.oos-holiday-symbol[data-symbol="star"],
+.oos-holiday[data-holiday="christmas"]
+.oos-holiday-symbol[data-symbol="lights"] {
+  animation: oos-holiday-glow 4s ease-in-out infinite;
+}
+
+/* GLOWING HALLOWEEN PUMPKINS */
+
+.oos-holiday[data-holiday="halloween"]
+.oos-holiday-symbol[data-symbol="jack"] {
+  animation: oos-holiday-glow 5s ease-in-out infinite;
+}
+
+@keyframes oos-holiday-glow {
+  0%, 100% {
+    filter: brightness(.95);
+  }
+
+  50% {
+    filter: brightness(1.22);
+  }
+}
+
+/* HALLOWEEN BATS */
+
+.oos-holiday[data-holiday="halloween"]
+.oos-holiday-symbol[data-symbol="bat"] {
+  animation: oos-holiday-bat 8s ease-in-out infinite;
+}
+
+@keyframes oos-holiday-bat {
+  0%, 100% {
+    transform: translate(-50%, -50%) rotate(-8deg);
+  }
+
+  50% {
+    transform: translate(-35%, -70%) rotate(8deg);
+  }
+}
+
+/* =====================================
+   SMALL ACCENTS FOR SECONDARY PAGES
+===================================== */
+
+.oos-holiday-accent-only {
+  min-height: 36px;
+  height: 36px;
+  border-bottom-width: 3px;
+}
+
+.oos-holiday-accent-only .oos-holiday-content,
+.oos-holiday-accent-only .oos-holiday-particles,
+.oos-holiday-accent-only .oos-holiday-motion {
+  display: none;
+}
+
+.oos-holiday-accent-only .oos-holiday-symbol {
+  width: 23px;
+  height: 23px;
+  top: 50%;
+  animation-duration: 4s !important;
+  animation-iteration-count: 1 !important;
+}
+
+/* =====================================
+   PATRIOTIC BORDER
+===================================== */
+
+.oos-holiday[data-holiday="memorial"],
+.oos-holiday[data-holiday="independence"],
+.oos-holiday[data-holiday="labor"],
+.oos-holiday[data-holiday="veterans"] {
+  border-image: linear-gradient(
+    90deg,
+    #A63D45 0%,
+    #A63D45 33.33%,
+    #F7F3E9 33.33%,
+    #F7F3E9 66.66%,
+    #426B9C 66.66%,
+    #426B9C 100%
+  ) 1;
+}
+
+/* =====================================
+   ANIMATION ACCESSIBILITY CONTROL
+===================================== */
+
+.oos-holiday-motion {
+  position: absolute;
+  z-index: 3;
+  right: 10px;
+  bottom: 6px;
+  border: 1px solid var(--holiday-gold);
+  background: var(--holiday-bg);
+  color: var(--holiday-text);
+  padding: 5px 9px;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 10px;
+  cursor: pointer;
+}
+
+.oos-holiday-motion:hover {
+  text-decoration: underline;
+}
+
+.oos-holiday-motion:focus-visible {
+  outline: 2px solid var(--holiday-gold);
+  outline-offset: 2px;
+}
+
+.oos-holiday[data-motion="off"]
+.oos-holiday-particles {
+  display: none;
+}
+
+.oos-holiday[data-motion="off"]
+.oos-holiday-symbol {
+  animation: none !important;
+}
+
+/* =====================================
+   MOBILE RESPONSIVENESS
+===================================== */
+
+@media (max-width: 800px) {
+
+  .oos-holiday-full {
+    padding: 24px 12% 38px;
+    min-height: 175px;
+  }
+
+  .oos-holiday-full .oos-holiday-symbol {
+    width: calc(var(--symbol-size) * .72);
+    height: calc(var(--symbol-size) * .72);
+  }
+
+  .oos-holiday-kicker {
+    font-size: 10px;
+    letter-spacing: .12em;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .oos-holiday-full {
+    padding: 22px 11% 40px;
+  }
+
+  .oos-holiday-title {
+    font-size: 27px;
+  }
+
+  .oos-holiday-message {
+    font-size: 13px;
+  }
+
+  .oos-holiday-signature {
+    font-size: 10px;
+  }
+
+  .oos-holiday-full .oos-holiday-symbol {
+    width: calc(var(--symbol-size) * .48);
+    height: calc(var(--symbol-size) * .48);
+  }
+
+  .oos-holiday-accent-only {
+    height: 30px;
+    min-height: 30px;
+  }
+
+}
+
+/* =====================================
+   RESPECT VISITOR ACCESSIBILITY
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .oos-holiday *,
+  .oos-holiday *::before,
+  .oos-holiday *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .oos-holiday-particles,
+  .oos-holiday-motion {
+    display: none !important;
+  }
+
+}
+
+/* =====================================
+   REMOVE DECORATIONS WHEN PRINTING
+===================================== */
+
+@media print {
+
+  .oos-holiday {
+    display: none !important;
+  }
+
+}
+
+/* END OF OOS HOLIDAY STYLESHEET */
