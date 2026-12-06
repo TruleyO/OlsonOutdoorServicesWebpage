@@ -3,6 +3,10 @@
    OLSON OUTDOOR SERVICES LLC
    AUTOMATIC HOLIDAY DECORATIONS
    Shared stylesheet — holidays.css
+
+   VERSION 2.0
+   Enhanced Christmas Design
+   All 11 Holiday Themes Retained
 ========================================================= */
 
 .oos-holiday {
@@ -29,9 +33,9 @@
   box-sizing: border-box;
 }
 
-/* =====================================
+/* =========================================================
    HOLIDAY COLOR THEMES
-===================================== */
+========================================================= */
 
 /* NEW YEAR'S */
 
@@ -124,9 +128,9 @@
   --holiday-accent: #527B5A;
 }
 
-/* =====================================
-   FULL HOMEPAGE HOLIDAY BANNER
-===================================== */
+/* =========================================================
+   STANDARD HOMEPAGE HOLIDAY BANNER
+========================================================= */
 
 .oos-holiday-full {
   min-height: 190px;
@@ -175,9 +179,9 @@
   margin-top: 14px;
 }
 
-/* =====================================
-   STATIC DECORATIONS
-===================================== */
+/* =========================================================
+   STANDARD STATIC HOLIDAY DECORATIONS
+========================================================= */
 
 .oos-holiday-static,
 .oos-holiday-particles {
@@ -200,6 +204,7 @@
   left: var(--symbol-x);
   top: var(--symbol-y);
   opacity: var(--symbol-opacity, .85);
+
   transform: translate(-50%, -50%)
              rotate(var(--symbol-rotation, 0deg));
 }
@@ -211,9 +216,9 @@
   height: 100%;
 }
 
-/* =====================================
-   HOLIDAY ANIMATIONS
-===================================== */
+/* =========================================================
+   STANDARD HOLIDAY ANIMATIONS
+========================================================= */
 
 .oos-holiday-particles {
   z-index: 0;
@@ -226,6 +231,7 @@
   width: var(--particle-size, 20px);
   height: var(--particle-size, 20px);
   opacity: 0;
+
   animation: oos-holiday-drift
              var(--particle-duration, 10s)
              linear
@@ -236,6 +242,7 @@
 /* FALLING SNOW, LEAVES AND PETALS */
 
 @keyframes oos-holiday-drift {
+
   0% {
     transform: translate3d(0, -20px, 0) rotate(0deg);
     opacity: 0;
@@ -255,8 +262,10 @@
       310px,
       0
     ) rotate(160deg);
+
     opacity: 0;
   }
+
 }
 
 /* TWINKLING STARS AND SPARKLES */
@@ -268,6 +277,7 @@
 }
 
 @keyframes oos-holiday-twinkle {
+
   0%, 100% {
     opacity: .12;
     transform: scale(.75);
@@ -277,6 +287,7 @@
     opacity: .85;
     transform: scale(1.15);
   }
+
 }
 
 /* INDEPENDENCE DAY FIREWORKS */
@@ -288,6 +299,7 @@
 }
 
 @keyframes oos-holiday-firework {
+
   0%, 100% {
     opacity: 0;
     transform: scale(.3);
@@ -302,6 +314,7 @@
     opacity: 0;
     transform: scale(1.7);
   }
+
 }
 
 /* GENTLY WAVING AMERICAN FLAGS */
@@ -313,14 +326,17 @@
 
 .oos-holiday[data-effect="wave"]
 .oos-holiday-symbol[data-symbol="flag"],
+
 .oos-holiday[data-holiday="independence"]
 .oos-holiday-symbol[data-symbol="flag"],
+
 .oos-holiday[data-holiday="labor"]
 .oos-holiday-symbol[data-symbol="flag"] {
   animation: oos-holiday-wave 5s ease-in-out infinite;
 }
 
 @keyframes oos-holiday-wave {
+
   0%, 100% {
     transform: translate(-50%, -50%) skewY(0deg);
   }
@@ -328,14 +344,17 @@
   50% {
     transform: translate(-50%, -50%) skewY(5deg);
   }
+
 }
 
-/* CHRISTMAS LIGHTS AND GLOWING DECORATIONS */
+/* STANDARD CHRISTMAS DECORATIONS */
 
 .oos-holiday[data-holiday="christmas"]
 .oos-holiday-symbol[data-symbol="ornament"],
+
 .oos-holiday[data-holiday="christmas"]
 .oos-holiday-symbol[data-symbol="star"],
+
 .oos-holiday[data-holiday="christmas"]
 .oos-holiday-symbol[data-symbol="lights"] {
   animation: oos-holiday-glow 4s ease-in-out infinite;
@@ -349,6 +368,7 @@
 }
 
 @keyframes oos-holiday-glow {
+
   0%, 100% {
     filter: brightness(.95);
   }
@@ -356,6 +376,7 @@
   50% {
     filter: brightness(1.22);
   }
+
 }
 
 /* HALLOWEEN BATS */
@@ -366,6 +387,7 @@
 }
 
 @keyframes oos-holiday-bat {
+
   0%, 100% {
     transform: translate(-50%, -50%) rotate(-8deg);
   }
@@ -373,11 +395,367 @@
   50% {
     transform: translate(-35%, -70%) rotate(8deg);
   }
+
 }
 
-/* =====================================
-   SMALL ACCENTS FOR SECONDARY PAGES
-===================================== */
+/* =========================================================
+   ENHANCED CHRISTMAS DESIGN
+
+   Approved OOS design:
+   Balanced, elegant and festive.
+   Draped evergreen garland.
+   Warm white and gold lights.
+   Red and green lighting accents.
+   Red and gold hanging ornaments.
+   Layered evergreen tree groupings.
+========================================================= */
+
+.oos-holiday-full[data-holiday="christmas"]
+[data-enhanced="true"] {
+  pointer-events: none;
+}
+
+/* ENHANCED CHRISTMAS BANNER */
+
+.oos-holiday-full[data-holiday="christmas"][data-enhanced="true"] {
+  min-height: 265px;
+  padding: 76px 23% 40px;
+
+  background:
+    radial-gradient(
+      ellipse at 50% 45%,
+      rgba(50, 88, 132, .25),
+      transparent 75%
+    ),
+    linear-gradient(
+      160deg,
+      #0B203D 0%,
+      #102C54 55%,
+      #0C2445 100%
+    );
+
+  border-bottom: 4px solid #527B5A;
+
+  box-shadow:
+    inset 0 -2px 0 rgba(232, 196, 117, .25);
+}
+
+/* KEEP THE CHRISTMAS GREETING CLEAR */
+
+.oos-holiday-full[data-holiday="christmas"][data-enhanced="true"]
+.oos-holiday-content {
+  position: relative;
+  z-index: 4;
+  max-width: 850px;
+}
+
+.oos-holiday-full[data-holiday="christmas"][data-enhanced="true"]
+.oos-holiday-kicker {
+  color: #E8C475;
+  font-size: 11px;
+  letter-spacing: .2em;
+  margin-bottom: 10px;
+}
+
+.oos-holiday-full[data-holiday="christmas"][data-enhanced="true"]
+.oos-holiday-title {
+  font-size: clamp(34px, 4vw, 58px);
+  line-height: 1.15;
+  margin-bottom: 13px;
+
+  text-shadow:
+    0 2px 8px rgba(0, 0, 0, .25);
+}
+
+.oos-holiday-full[data-holiday="christmas"][data-enhanced="true"]
+.oos-holiday-message {
+  max-width: 680px;
+  font-size: clamp(14px, 1.25vw, 17px);
+  line-height: 1.65;
+
+  text-shadow:
+    0 1px 4px rgba(0, 0, 0, .35);
+}
+
+.oos-holiday-full[data-holiday="christmas"][data-enhanced="true"]
+.oos-holiday-signature {
+  margin-top: 17px;
+  color: #E8C475;
+  letter-spacing: .1em;
+}
+
+/* REMOVE ORIGINAL CHRISTMAS ICONS
+   WHEN THE ENHANCED GRAPHICS ARE ACTIVE */
+
+.oos-holiday-full[data-holiday="christmas"][data-enhanced="true"]
+.oos-holiday-static,
+
+.oos-holiday-full[data-holiday="christmas"][data-enhanced="true"]
+.oos-holiday-particles {
+  display: none;
+}
+
+/* CHRISTMAS ARTWORK CONTAINER */
+
+.oos-christmas-art {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  overflow: hidden;
+  pointer-events: none;
+  user-select: none;
+}
+
+.oos-christmas-art svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* =========================================================
+   FULL-WIDTH DRAPED EVERGREEN GARLAND
+========================================================= */
+
+.oos-christmas-garland {
+  position: absolute;
+  top: -7px;
+  left: 0;
+  width: 100%;
+  height: 100px;
+  z-index: 3;
+
+  filter:
+    drop-shadow(0 5px 5px rgba(0, 0, 0, .22));
+}
+
+.oos-christmas-garland svg {
+  overflow: visible;
+}
+
+/* =========================================================
+   CHRISTMAS TREE GROUPINGS
+========================================================= */
+
+.oos-christmas-trees {
+  position: absolute;
+  bottom: -3px;
+  width: 23%;
+  max-width: 440px;
+  height: 84%;
+  z-index: 1;
+}
+
+.oos-christmas-trees-left {
+  left: 0;
+}
+
+.oos-christmas-trees-right {
+  right: 0;
+}
+
+.oos-christmas-trees svg {
+  overflow: visible;
+}
+
+/* SUBTLE SNOW COVERED GROUND */
+
+.oos-christmas-ground {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 18px;
+  z-index: 0;
+
+  background:
+    linear-gradient(
+      to top,
+      rgba(197, 218, 232, .16),
+      transparent
+    );
+}
+
+/* =========================================================
+   CHRISTMAS LIGHTING
+
+   Most lights glow continuously.
+   Selected lights gently brighten and dim.
+   No rapid flashing effects.
+========================================================= */
+
+.oos-christmas-bulb {
+  opacity: .95;
+}
+
+.oos-christmas-bulb-warm {
+  color: #FFF0BF;
+}
+
+.oos-christmas-bulb-gold {
+  color: #F3C56B;
+}
+
+.oos-christmas-bulb-red {
+  color: #DB6666;
+}
+
+.oos-christmas-bulb-green {
+  color: #8ED3A4;
+}
+
+.oos-christmas-light-glow {
+  opacity: .55;
+}
+
+.oos-christmas-twinkle {
+  animation:
+    oos-christmas-light-twinkle
+    var(--light-duration, 5s)
+    ease-in-out
+    var(--light-delay, 0s)
+    infinite;
+}
+
+@keyframes oos-christmas-light-twinkle {
+
+  0%, 100% {
+    opacity: .58;
+  }
+
+  50% {
+    opacity: 1;
+  }
+
+}
+
+/* CHRISTMAS TREE STARS */
+
+.oos-christmas-tree-star {
+  filter:
+    drop-shadow(0 0 4px rgba(255, 215, 128, .6));
+}
+
+/* =========================================================
+   FULL-HOMEPAGE CHRISTMAS SNOWFALL
+
+   This independent decorative overlay covers
+   the visible browser window as the visitor scrolls.
+
+   It cannot intercept mouse clicks, touch events,
+   navigation links or estimate form controls.
+========================================================= */
+
+.oos-christmas-snowfall {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  z-index: 120;
+
+  pointer-events: none !important;
+  user-select: none;
+}
+
+.oos-christmas-snowfall * {
+  pointer-events: none !important;
+}
+
+.oos-christmas-snowflake {
+  position: absolute;
+  display: block;
+  top: -30px;
+  left: var(--snow-x, 50%);
+
+  width: var(--snow-size, 4px);
+  height: var(--snow-size, 4px);
+
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, .95);
+
+  box-shadow:
+    0 0 2px rgba(255, 255, 255, .5),
+    0 0 1px rgba(16, 44, 84, .35);
+
+  opacity: 0;
+
+  animation:
+    oos-christmas-snow-fall
+    var(--snow-duration, 16s)
+    linear
+    var(--snow-delay, 0s)
+    infinite;
+
+  will-change: transform, opacity;
+}
+
+/* SNOWFLAKE DEPTH */
+
+.oos-christmas-snowflake[data-depth="far"] {
+  filter: blur(.3px);
+}
+
+.oos-christmas-snowflake[data-depth="near"] {
+  filter: blur(.6px);
+}
+
+/* NATURAL FALLING AND SIDEWAYS DRIFT */
+
+@keyframes oos-christmas-snow-fall {
+
+  0% {
+    transform: translate3d(0, -20px, 0);
+    opacity: 0;
+  }
+
+  8% {
+    opacity: var(--snow-opacity, .55);
+  }
+
+  28% {
+    transform: translate3d(
+      var(--snow-drift, 24px),
+      28vh,
+      0
+    );
+  }
+
+  55% {
+    transform: translate3d(
+      calc(var(--snow-drift, 24px) * -.4),
+      55vh,
+      0
+    );
+  }
+
+  80% {
+    transform: translate3d(
+      var(--snow-drift, 24px),
+      80vh,
+      0
+    );
+  }
+
+  90% {
+    opacity: var(--snow-opacity, .55);
+  }
+
+  100% {
+    transform: translate3d(
+      calc(var(--snow-drift, 24px) * .4),
+      calc(100vh + 70px),
+      0
+    );
+
+    opacity: 0;
+  }
+
+}
+
+/* =========================================================
+   SMALL HOLIDAY ACCENTS FOR SECONDARY PAGES
+========================================================= */
 
 .oos-holiday-accent-only {
   min-height: 36px;
@@ -395,18 +773,20 @@
   width: 23px;
   height: 23px;
   top: 50%;
+
   animation-duration: 4s !important;
   animation-iteration-count: 1 !important;
 }
 
-/* =====================================
+/* =========================================================
    PATRIOTIC BORDER
-===================================== */
+========================================================= */
 
 .oos-holiday[data-holiday="memorial"],
 .oos-holiday[data-holiday="independence"],
 .oos-holiday[data-holiday="labor"],
 .oos-holiday[data-holiday="veterans"] {
+
   border-image: linear-gradient(
     90deg,
     #A63D45 0%,
@@ -416,22 +796,26 @@
     #426B9C 66.66%,
     #426B9C 100%
   ) 1;
+
 }
 
-/* =====================================
+/* =========================================================
    ANIMATION ACCESSIBILITY CONTROL
-===================================== */
+========================================================= */
 
 .oos-holiday-motion {
   position: absolute;
-  z-index: 3;
+  z-index: 5;
   right: 10px;
   bottom: 6px;
+
   border: 1px solid var(--holiday-gold);
   background: var(--holiday-bg);
   color: var(--holiday-text);
+
   padding: 5px 9px;
   border-radius: 4px;
+
   font-family: inherit;
   font-size: 10px;
   cursor: pointer;
@@ -446,6 +830,8 @@
   outline-offset: 2px;
 }
 
+/* DISABLE STANDARD ANIMATIONS */
+
 .oos-holiday[data-motion="off"]
 .oos-holiday-particles {
   display: none;
@@ -456,9 +842,45 @@
   animation: none !important;
 }
 
-/* =====================================
-   MOBILE RESPONSIVENESS
-===================================== */
+/* DISABLE ENHANCED CHRISTMAS ANIMATIONS */
+
+.oos-holiday[data-motion="off"]
+.oos-christmas-twinkle {
+  animation: none !important;
+  opacity: .95;
+}
+
+.oos-christmas-snowfall[data-motion="off"],
+.oos-christmas-snowfall[hidden] {
+  display: none !important;
+}
+
+body[data-oos-holiday-motion="off"]
+.oos-christmas-snowfall {
+  display: none !important;
+}
+
+/* =========================================================
+   TABLET RESPONSIVENESS
+========================================================= */
+
+@media (max-width: 1020px) {
+
+  .oos-holiday-full[data-holiday="christmas"][data-enhanced="true"] {
+    min-height: 255px;
+    padding: 70px 21% 38px;
+  }
+
+  .oos-christmas-garland {
+    height: 90px;
+  }
+
+  .oos-christmas-trees {
+    width: 22%;
+    height: 75%;
+  }
+
+}
 
 @media (max-width: 800px) {
 
@@ -477,7 +899,38 @@
     letter-spacing: .12em;
   }
 
+  /* ENHANCED CHRISTMAS TABLET */
+
+  .oos-holiday-full[data-holiday="christmas"][data-enhanced="true"] {
+    min-height: 245px;
+    padding: 65px 17% 40px;
+  }
+
+  .oos-christmas-garland {
+    height: 78px;
+  }
+
+  .oos-christmas-trees {
+    width: 18%;
+    height: 62%;
+  }
+
+  .oos-holiday-full[data-holiday="christmas"][data-enhanced="true"]
+  .oos-holiday-kicker {
+    font-size: 9px;
+    letter-spacing: .14em;
+  }
+
+  .oos-holiday-full[data-holiday="christmas"][data-enhanced="true"]
+  .oos-holiday-title {
+    font-size: clamp(29px, 5vw, 42px);
+  }
+
 }
+
+/* =========================================================
+   MOBILE RESPONSIVENESS
+========================================================= */
 
 @media (max-width: 480px) {
 
@@ -507,11 +960,59 @@
     min-height: 30px;
   }
 
+  /* ENHANCED CHRISTMAS MOBILE */
+
+  .oos-holiday-full[data-holiday="christmas"][data-enhanced="true"] {
+    min-height: 240px;
+    padding: 57px 10% 48px;
+  }
+
+  .oos-christmas-garland {
+    top: -4px;
+    height: 61px;
+  }
+
+  .oos-christmas-trees {
+    width: 12%;
+    height: 35%;
+    bottom: 5px;
+  }
+
+  .oos-holiday-full[data-holiday="christmas"][data-enhanced="true"]
+  .oos-holiday-kicker {
+    font-size: 8px;
+    letter-spacing: .11em;
+  }
+
+  .oos-holiday-full[data-holiday="christmas"][data-enhanced="true"]
+  .oos-holiday-title {
+    font-size: 32px;
+    margin-bottom: 10px;
+  }
+
+  .oos-holiday-full[data-holiday="christmas"][data-enhanced="true"]
+  .oos-holiday-message {
+    font-size: 13px;
+    line-height: 1.55;
+  }
+
+  .oos-holiday-full[data-holiday="christmas"][data-enhanced="true"]
+  .oos-holiday-signature {
+    font-size: 9px;
+    margin-top: 15px;
+  }
+
+  /* REDUCE SNOW DENSITY ON SMALL SCREENS */
+
+  .oos-christmas-snowflake:nth-child(3n) {
+    display: none;
+  }
+
 }
 
-/* =====================================
-   RESPECT VISITOR ACCESSIBILITY
-===================================== */
+/* =========================================================
+   RESPECT VISITOR ACCESSIBILITY PREFERENCES
+========================================================= */
 
 @media (prefers-reduced-motion: reduce) {
 
@@ -523,22 +1024,32 @@
   }
 
   .oos-holiday-particles,
-  .oos-holiday-motion {
+  .oos-holiday-motion,
+  .oos-christmas-snowfall {
     display: none !important;
+  }
+
+  .oos-christmas-twinkle {
+    animation: none !important;
+    opacity: .95;
   }
 
 }
 
-/* =====================================
-   REMOVE DECORATIONS WHEN PRINTING
-===================================== */
+/* =========================================================
+   REMOVE HOLIDAY DECORATIONS WHEN PRINTING
+========================================================= */
 
 @media print {
 
-  .oos-holiday {
+  .oos-holiday,
+  .oos-christmas-snowfall {
     display: none !important;
   }
 
 }
 
-/* END OF OOS HOLIDAY STYLESHEET */
+/* =========================================================
+   END OF OOS HOLIDAY STYLESHEET
+   VERSION 2.0 — ENHANCED CHRISTMAS
+========================================================= */
