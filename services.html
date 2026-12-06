@@ -15,6 +15,7 @@
     /* =====================================
        OOS BRAND COLORS
     ===================================== */
+
     :root {
       --cream: #F6EFE6;
       --navy: #102C54;
@@ -119,6 +120,7 @@
     /* =====================================
        SKIP LINK
     ===================================== */
+
     .skip-link {
       position: absolute;
       left: 15px;
@@ -137,6 +139,7 @@
     /* =====================================
        STICKY NAVIGATION
     ===================================== */
+
     .site-header {
       position: sticky;
       top: 0;
@@ -214,6 +217,7 @@
     /* =====================================
        BUTTONS
     ===================================== */
+
     .button {
       display: inline-flex;
       align-items: center;
@@ -281,6 +285,7 @@
     /* =====================================
        SPLIT HERO
     ===================================== */
+
     .hero {
       display: grid;
       grid-template-columns: 52% 48%;
@@ -342,6 +347,7 @@
     /* =====================================
        QUICK CATEGORY NAVIGATION
     ===================================== */
+
     .category-navigation {
       background: white;
       padding: 35px 6%;
@@ -383,6 +389,7 @@
     /* =====================================
        SERVICE SECTIONS
     ===================================== */
+
     .services-section {
       padding: 92px 7% 100px;
     }
@@ -432,6 +439,7 @@
     /* =====================================
        INDIVIDUAL SERVICE CARDS
     ===================================== */
+
     .service-card {
       display: flex;
       flex-direction: column;
@@ -506,6 +514,7 @@
     /* =====================================
        NOTES BELOW SERVICE CATEGORIES
     ===================================== */
+
     .section-note {
       max-width: 940px;
       margin: 42px auto 0;
@@ -528,6 +537,7 @@
     /* =====================================
        END-OF-SERVICES INVITATION
     ===================================== */
+
     .service-summary {
       background: var(--pale-sage);
       padding: 72px 7%;
@@ -559,6 +569,7 @@
     /* =====================================
        HOMEPAGE-STYLE CONTACT SECTION
     ===================================== */
+
     .contact-section {
       padding: 95px 7%;
       background: var(--navy);
@@ -628,6 +639,7 @@
     /* =====================================
        FOOTER
     ===================================== */
+
     footer {
       padding: 32px 6%;
       text-align: center;
@@ -650,7 +662,9 @@
     /* =====================================
        TABLET RESPONSIVENESS
     ===================================== */
+
     @media (max-width: 1100px) {
+
       .desktop-nav {
         gap: 16px;
       }
@@ -670,9 +684,11 @@
       .contact-inner {
         gap: 35px;
       }
+
     }
 
     @media (max-width: 850px) {
+
       .nav-inner {
         min-height: 82px;
         padding: 5px 5%;
@@ -755,12 +771,15 @@
       .contact-action-panel {
         max-width: 600px;
       }
+
     }
 
     /* =====================================
        MOBILE RESPONSIVENESS
     ===================================== */
+
     @media (max-width: 580px) {
+
       .hero-content p {
         font-size: 16px;
       }
@@ -835,9 +854,11 @@
       .contact-buttons .button:first-child {
         grid-column: auto;
       }
+
     }
 
     @media (prefers-reduced-motion: reduce) {
+
       html {
         scroll-behavior: auto;
       }
@@ -851,11 +872,23 @@
       .service-card:hover {
         transform: none;
       }
+
     }
+
   </style>
+
+  <!-- =====================================
+       AUTOMATIC RECURRING HOLIDAY SYSTEM
+       Shared OOS holiday files
+       Version 2.1 — Sitewide Christmas
+  ===================================== -->
+
+  <link rel="stylesheet" href="holidays.css">
+  <script src="holidays.js" defer></script>
+
 </head>
 
-<body id="top">
+<body id="top" data-oos-holidays="accent">
 
 <a class="skip-link" href="#main">
   Skip to main content
@@ -864,7 +897,9 @@
 <!-- =====================================
      HEADER
 ===================================== -->
+
 <header class="site-header">
+
   <div class="nav-inner">
 
     <a href="index.html"
@@ -939,13 +974,35 @@
     </details>
 
   </div>
+
 </header>
+
+<!-- =====================================
+     AUTOMATIC HOLIDAY DECORATIONS
+
+     holidays.js inserts decorations here.
+
+     Christmas:
+     Full-width illuminated evergreen garland.
+     Red and gold hanging ornaments.
+     Gently twinkling Christmas lights.
+     Moderate full-page animated snowfall.
+     Shared pause and resume preferences.
+
+     Other holidays:
+     Matching secondary-page decorations.
+
+     Decorations appear and disappear
+     automatically according to the approved
+     annual holiday schedule.
+===================================== -->
 
 <main id="main">
 
 <!-- =====================================
      SERVICES HERO
 ===================================== -->
+
 <section class="hero">
 
   <div class="hero-content">
@@ -1016,6 +1073,7 @@
 <!-- =====================================
      CATEGORY JUMP LINKS
 ===================================== -->
+
 <nav class="category-navigation"
      id="service-categories"
      aria-label="Service categories">
@@ -1042,6 +1100,7 @@
      SECTION ONE
      LAWN AND LANDSCAPE CARE
 ===================================== -->
+
 <section class="services-section section-white"
          id="lawn-landscape">
 
@@ -1075,13 +1134,16 @@
       <!-- =================================
            CARD 1 — LAWN MOWING
       ================================= -->
+
       <article class="service-card">
 
         <div class="card-photo">
+
           <img
             src="https://c.pxhere.com/photos/44/8e/grass_lawn_green_mown_mowed_stripes_garden_strips-1003609.jpg!d"
             alt="Freshly mowed green lawn with visible mowing stripes"
             loading="lazy">
+
         </div>
 
         <div class="card-content">
@@ -1112,26 +1174,32 @@
           </p>
 
           <div class="card-actions">
+
             <a class="button button-primary"
                href="request-estimate.html"
                aria-label="Request an estimate for lawn mowing and trimming">
               Request an Estimate
             </a>
+
           </div>
 
         </div>
+
       </article>
 
       <!-- =================================
            CARD 2 — LANDSCAPE BEDS
       ================================= -->
+
       <article class="service-card">
 
         <div class="card-photo">
+
           <img
             src="https://images.pexels.com/photos/13834298/pexels-photo-13834298.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1000"
             alt="Gardener tending an established planting bed"
             loading="lazy">
+
         </div>
 
         <div class="card-content">
@@ -1162,26 +1230,32 @@
           </p>
 
           <div class="card-actions">
+
             <a class="button button-primary"
                href="request-estimate.html"
                aria-label="Request an estimate for landscape bed and light landscape maintenance">
               Request an Estimate
             </a>
+
           </div>
 
         </div>
+
       </article>
 
       <!-- =================================
            CARD 3 — SHRUB TRIMMING
       ================================= -->
+
       <article class="service-card">
 
         <div class="card-photo">
+
           <img
             src="Hedge Trimmer in Action.png"
             alt="Hedge trimmer actively cutting a green evergreen shrub with no person visible"
             loading="lazy">
+
         </div>
 
         <div class="card-content">
@@ -1211,25 +1285,30 @@
           </p>
 
           <div class="card-actions">
+
             <a class="button button-primary"
                href="request-estimate.html"
                aria-label="Request an estimate for shrub and hedge trimming">
               Request an Estimate
             </a>
+
           </div>
 
         </div>
+
       </article>
 
     </div>
 
   </div>
+
 </section>
 
 <!-- =====================================
      SECTION TWO
      SEASONAL CLEANUP
 ===================================== -->
+
 <section class="services-section section-cream"
          id="seasonal-cleanup">
 
@@ -1264,13 +1343,16 @@
       <!-- =================================
            CARD 4 — SPRING CLEANUP
       ================================= -->
+
       <article class="service-card">
 
         <div class="card-photo">
+
           <img
             src="https://cdn.pixabay.com/photo/2021/07/29/13/31/wheelbarrow-6507240_1280.jpg"
             alt="Wheelbarrow, rake and garden tools resting on grass beneath a flowering spring tree"
             loading="lazy">
+
         </div>
 
         <div class="card-content">
@@ -1300,26 +1382,32 @@
           </p>
 
           <div class="card-actions">
+
             <a class="button button-primary"
                href="request-estimate.html"
                aria-label="Request an estimate for spring cleanup">
               Request an Estimate
             </a>
+
           </div>
 
         </div>
+
       </article>
 
       <!-- =================================
            CARD 5 — FALL CLEANUP
       ================================= -->
+
       <article class="service-card">
 
         <div class="card-photo">
+
           <img
             src="https://images.unsplash.com/photo-1742093798436-bea70f40f187?auto=format&amp;fit=crop&amp;fm=jpg&amp;q=80&amp;w=1200"
             alt="Worker seen from behind using a backpack leaf blower to clear autumn leaves in a residential neighborhood"
             loading="lazy">
+
         </div>
 
         <div class="card-content">
@@ -1349,19 +1437,23 @@
           </p>
 
           <div class="card-actions">
+
             <a class="button button-primary"
                href="request-estimate.html"
                aria-label="Request an estimate for fall cleanup">
               Request an Estimate
             </a>
+
           </div>
 
         </div>
+
       </article>
 
     </div>
 
     <div class="section-note">
+
       <p>
         <strong>Cleanup and debris disposal:</strong>
         Depending on the property and approved
@@ -1371,15 +1463,18 @@
         subject to availability and will
         be addressed in the estimate.
       </p>
+
     </div>
 
   </div>
+
 </section>
 
 <!-- =====================================
      SECTION THREE
      SNOW AND ICE MANAGEMENT
 ===================================== -->
+
 <section class="services-section section-white"
          id="snow-ice">
 
@@ -1420,13 +1515,16 @@
       <!-- =================================
            CARD 6 — SNOW PLOWING
       ================================= -->
+
       <article class="service-card">
 
         <div class="card-photo">
+
           <img
             src="https://images.pexels.com/photos/36316442/pexels-photo-36316442.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200"
             alt="Heavy-duty pickup truck actively pushing snow with a front-mounted snowplow"
             loading="lazy">
+
         </div>
 
         <div class="card-content">
@@ -1456,26 +1554,32 @@
           </p>
 
           <div class="card-actions">
+
             <a class="button button-primary"
                href="request-estimate.html"
                aria-label="Request an estimate for snow plowing and clearing">
               Request an Estimate
             </a>
+
           </div>
 
         </div>
+
       </article>
 
       <!-- =================================
            CARD 7 — WALKWAY CLEARING
       ================================= -->
+
       <article class="service-card">
 
         <div class="card-photo">
+
           <img
             src="https://images.pexels.com/photos/6952452/pexels-photo-6952452.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1000"
             alt="Snow being cleared from an outdoor pedestrian walkway"
             loading="lazy">
+
         </div>
 
         <div class="card-content">
@@ -1506,26 +1610,32 @@
           </p>
 
           <div class="card-actions">
+
             <a class="button button-primary"
                href="request-estimate.html"
                aria-label="Request an estimate for sidewalk and walkway snow clearing">
               Request an Estimate
             </a>
+
           </div>
 
         </div>
+
       </article>
 
       <!-- =================================
            CARD 8 — DEICING
       ================================= -->
+
       <article class="service-card">
 
         <div class="card-photo">
+
           <img
             src="Winter Walkway Salt Spreading.png"
             alt="Winter maintenance worker spreading ice-melt salt by hand from a bucket onto a cleared townhome sidewalk"
             loading="lazy">
+
         </div>
 
         <div class="card-content">
@@ -1557,19 +1667,23 @@
           </p>
 
           <div class="card-actions">
+
             <a class="button button-primary"
                href="request-estimate.html"
                aria-label="Request an estimate for deicing and ice management">
               Request an Estimate
             </a>
+
           </div>
 
         </div>
+
       </article>
 
     </div>
 
     <div class="section-note">
+
       <p>
         <strong>Winter service availability:</strong>
         Seasonal service contracts are available
@@ -1579,14 +1693,17 @@
         conditions, existing commitments,
         location, and scheduling.
       </p>
+
     </div>
 
   </div>
+
 </section>
 
 <!-- =====================================
      SERVICE SUMMARY
 ===================================== -->
+
 <section class="service-summary">
 
   <div class="service-summary-inner">
@@ -1628,6 +1745,7 @@
      CONTACT SECTION
      MATCHES HOMEPAGE LANGUAGE
 ===================================== -->
+
 <section class="contact-section" id="contact">
 
   <div class="contact-inner">
@@ -1715,6 +1833,7 @@
 <!-- =====================================
      FOOTER
 ===================================== -->
+
 <footer>
 
   <p>
@@ -1726,10 +1845,12 @@
   </p>
 
   <p>
+
     <a href="index.html">Home</a>
     <a href="about-oos.html">About OOS</a>
     <a href="request-estimate.html">Request an Estimate</a>
     <a href="#top">Back to Top ↑</a>
+
   </p>
 
   <p>
@@ -1739,23 +1860,33 @@
 
 </footer>
 
+<!-- =====================================
+     EXISTING SERVICES PAGE FUNCTIONALITY
+===================================== -->
+
 <script>
 "use strict";
 
 /* Keep the copyright year current. */
+
 document.getElementById("year").textContent =
   new Date().getFullYear();
 
 /* Close mobile navigation after selecting a link. */
+
 document.querySelectorAll(".mobile-links a")
   .forEach(function(link) {
+
     link.addEventListener("click", function() {
+
       const menu = document.querySelector(".mobile-menu");
 
       if (menu) {
         menu.open = false;
       }
+
     });
+
   });
 </script>
 
